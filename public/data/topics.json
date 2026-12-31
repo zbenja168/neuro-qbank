@@ -54,6 +54,16 @@
       "name": "Session 2",
       "topics": [
         {
+          "id": "indirect-acting-sympathomimetics",
+          "name": "Indirect-acting Sympathomimetics",
+          "sourceFile": "Neuro Brick 5",
+          "coreCount": 12,
+          "extraCount": 0,
+          "questionCount": 12,
+          "hyCount": 2,
+          "hyCoreCount": 2
+        },
+        {
           "id": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
           "name": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
           "sourceFile": "Neuro Brick 6",
@@ -295,5 +305,5 @@
       "weekSubtitle": "Spinal Cord Pathways, Pain, Autonomics & Nerve Drugs"
     }
   ],
-  "totalQuestions": 864
+  "totalQuestions": 876
 }

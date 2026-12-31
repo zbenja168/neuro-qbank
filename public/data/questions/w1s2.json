@@ -3,6 +3,561 @@
   "categoryName": "Session 2",
   "questions": [
     {
+      "id": "nu05-001",
+      "stem": "An action potential reaches the terminal of a sympathetic postganglionic neuron. Which event most directly causes the stored transmitter to be discharged into the cleft?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcium entry through voltage-gated channels in the terminal"
+        },
+        {
+          "label": "B",
+          "text": "Chloride entry through ligand-gated channels in the terminal"
+        },
+        {
+          "label": "C",
+          "text": "Potassium exit through leak channels in the axon membrane"
+        },
+        {
+          "label": "D",
+          "text": "Sodium entry through voltage-gated channels in the target cell"
+        },
+        {
+          "label": "E",
+          "text": "Transmitter uptake through carrier proteins in the terminal"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Calcium influx through presynaptic voltage-gated calcium channels triggers vesicle fusion.",
+        "whyCorrect": "Depolarization of the terminal opens voltage-gated calcium channels, and the resulting calcium influx triggers synaptic vesicle fusion and neurotransmitter release.",
+        "whyWrongByChoice": {
+          "B": "Chloride entry would hyperpolarize the terminal and is not the trigger for vesicle fusion.",
+          "C": "Potassium efflux repolarizes the membrane; it does not trigger vesicle fusion.",
+          "D": "Sodium channels in the postsynaptic cell act after the transmitter has already been released.",
+          "E": "Reuptake ends the signal after release; it does not start release."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "synaptic transmission",
+        "calcium"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-002",
+      "stem": "A researcher studies the proteins that hold transmitter-filled vesicles in position near the membrane of the axon terminal before release. Which set of proteins makes up this complex?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Actin, myosin and tropomyosin"
+        },
+        {
+          "label": "B",
+          "text": "Clathrin, dynamin and adaptin"
+        },
+        {
+          "label": "C",
+          "text": "Kinesin, dynein and tubulin"
+        },
+        {
+          "label": "D",
+          "text": "Spectrin, ankyrin and band 3"
+        },
+        {
+          "label": "E",
+          "text": "Synaptobrevin, SNAP-25 and syntaxin"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The SNARE complex consists of synaptobrevin, SNAP-25 and syntaxin.",
+        "whyCorrect": "Vesicles near the terminal membrane are held by the proteins of the SNARE (SNAp REceptor) complex, which the lecture lists as synaptobrevin, SNAP-25 and syntaxin.",
+        "whyWrongByChoice": {
+          "A": "These are contractile and regulatory proteins of muscle, not the vesicle docking complex.",
+          "B": "These proteins act in endocytosis and vesicle recycling, not in the docking complex the lecture names.",
+          "C": "These carry cargo along microtubules in the axon; they are not the docking complex.",
+          "D": "These are membrane skeleton proteins, classically of the red cell."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "SNARE",
+        "vesicle"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-003",
+      "stem": "In an adrenergic nerve ending, newly made catecholamine must be moved from the cytoplasm into membrane-bound storage granules before it can be released. Which protein performs this step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Catechol-O-methyltransferase"
+        },
+        {
+          "label": "B",
+          "text": "Dopamine transporter"
+        },
+        {
+          "label": "C",
+          "text": "Monoamine oxidase"
+        },
+        {
+          "label": "D",
+          "text": "Norepinephrine transporter"
+        },
+        {
+          "label": "E",
+          "text": "Vesicular monoamine transporter-2"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "VMAT2 loads catecholamines into storage vesicles.",
+        "whyCorrect": "After tyrosine is converted to dopa and then to a catecholamine, the transmitter is stored in membrane-bound vesicles by vesicular monoamine transporter-2 (VMAT2).",
+        "whyWrongByChoice": {
+          "A": "COMT methylates catecholamines in surrounding tissues; it does not load vesicles.",
+          "B": "DAT moves dopamine from the cleft back into the terminal across the plasma membrane.",
+          "C": "MAO metabolizes monoamines; it does not load them into vesicles.",
+          "D": "NET moves norepinephrine from the cleft into the cytoplasm, not from cytoplasm into vesicles."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "VMAT2",
+        "catecholamine synthesis"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-004",
+      "stem": "After norepinephrine is released at a sympathetic neuroeffector junction, its action at the receptor must be ended. Which process in the nerve terminal membrane accomplishes this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Carrier-mediated transport back into the presynaptic neuron"
+        },
+        {
+          "label": "B",
+          "text": "Enzymatic hydrolysis by acetylcholinesterase in the cleft"
+        },
+        {
+          "label": "C",
+          "text": "Exocytosis of additional vesicles from the presynaptic neuron"
+        },
+        {
+          "label": "D",
+          "text": "Internalization of receptors on the postsynaptic membrane"
+        },
+        {
+          "label": "E",
+          "text": "Methylation by an enzyme inside the storage vesicle"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Reuptake by NET terminates norepinephrine's action in the cleft.",
+        "whyCorrect": "The norepinephrine transporter (NET) carries norepinephrine from the synaptic cleft into the cytoplasm of the terminal, and this reuptake terminates neurotransmitter activity in the cleft.",
+        "whyWrongByChoice": {
+          "B": "Acetylcholinesterase ends cholinergic, not adrenergic, transmission.",
+          "C": "More exocytosis would add transmitter to the cleft and prolong the signal.",
+          "D": "Receptor internalization is not the termination mechanism described for norepinephrine.",
+          "E": "Methylation by COMT occurs in surrounding tissues after the transmitter diffuses away, not inside vesicles."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "NET",
+        "reuptake"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-005",
+      "stem": "Some of the epinephrine released during stress diffuses out of the synapse and is inactivated in nearby tissues by transfer of a methyl group. Which enzyme catalyzes this reaction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Catechol-O-methyltransferase"
+        },
+        {
+          "label": "B",
+          "text": "Dopamine beta-hydroxylase"
+        },
+        {
+          "label": "C",
+          "text": "Monoamine oxidase"
+        },
+        {
+          "label": "D",
+          "text": "Phenylethanolamine N-methyltransferase"
+        },
+        {
+          "label": "E",
+          "text": "Tyrosine hydroxylase"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "COMT methylates catecholamines that diffuse away from the synapse.",
+        "whyCorrect": "Neurotransmitter that diffuses away from the synapse can be metabolized by catechol-O-methyltransferase (COMT) in surrounding tissues; COMT methylates norepinephrine, epinephrine and dopamine, inactivating them.",
+        "whyWrongByChoice": {
+          "B": "This enzyme converts dopamine to norepinephrine; it is synthetic, not degradative.",
+          "C": "MAO metabolizes monoamines by oxidative deamination, not by methylation.",
+          "D": "PNMT methylates norepinephrine to make epinephrine; it does not inactivate catecholamines.",
+          "E": "Tyrosine hydroxylase starts catecholamine synthesis from tyrosine."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "COMT",
+        "metabolism"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-006",
+      "stem": "A 24-year-old man is brought to the emergency department with chest pain, palpitations and severe anxiety after using cocaine at a party. He is agitated and diaphoretic, with a pulse of 128/min and a blood pressure of 188/104 mm Hg. Which action of the drug best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blockade of presynaptic monoamine reuptake carriers"
+        },
+        {
+          "label": "B",
+          "text": "Direct stimulation of postsynaptic alpha-1 receptors"
+        },
+        {
+          "label": "C",
+          "text": "Displacement of transmitter from storage vesicles"
+        },
+        {
+          "label": "D",
+          "text": "Inhibition of catechol-O-methyltransferase in tissues"
+        },
+        {
+          "label": "E",
+          "text": "Inhibition of mitochondrial monoamine oxidase"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Cocaine non-selectively blocks DAT, NET and SERT, so monoamines accumulate in the cleft.",
+        "whyCorrect": "Cocaine is an indirect-acting sympathomimetic that non-selectively blocks the dopamine, norepinephrine and serotonin transporters. Norepinephrine that cannot be taken back up accumulates and produces tachycardia, hypertension, mydriasis, diaphoresis and vasoconstriction.",
+        "whyWrongByChoice": {
+          "B": "The drug acts indirectly; it does not bind and activate adrenergic receptors itself.",
+          "C": "Vesicular displacement is the amphetamine mechanism, not this drug's.",
+          "D": "COMT inhibition is not the mechanism the lecture gives for this drug.",
+          "E": "MAO inhibition is described for amphetamines, not for this drug."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "cocaine",
+        "mechanism of action"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu05-007",
+      "stem": "An otolaryngologist applies a topical agent to the nasal mucosa that both numbs the tissue and shrinks its blood vessels. The numbing effect of this indirect-acting sympathomimetic is explained by which additional property?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Activation of inhibitory GABA-A receptors"
+        },
+        {
+          "label": "B",
+          "text": "Blockade of nicotinic receptors at the motor end plate"
+        },
+        {
+          "label": "C",
+          "text": "Blockade of voltage-gated calcium channels"
+        },
+        {
+          "label": "D",
+          "text": "Blockade of voltage-gated sodium channels"
+        },
+        {
+          "label": "E",
+          "text": "Opening of ATP-sensitive potassium channels"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Cocaine also blocks voltage-gated sodium channels: local anesthesia and part of its cardiotoxicity.",
+        "whyCorrect": "Besides blocking monoamine reuptake, cocaine blocks voltage-gated sodium channels. This property is responsible for its local anesthetic effect and for some of its cardiotoxicity.",
+        "whyWrongByChoice": {
+          "A": "GABA-A activation is not a property the lecture gives this drug.",
+          "B": "Nicotinic blockade causes paralysis, not sensory numbness.",
+          "C": "The lecture attributes the anesthetic effect to sodium, not calcium, channel blockade.",
+          "E": "Potassium channel opening is not the lecture's explanation for the anesthetic effect."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cocaine",
+        "sodium channel"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-008",
+      "stem": "A 30-year-old man who repeatedly uses a short-acting stimulant describes intense euphoria followed by a strong urge to take another dose. Accumulation of which transmitter in the pathway from the ventral tegmental area to the nucleus accumbens reinforces this behavior?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acetylcholine"
+        },
+        {
+          "label": "B",
+          "text": "Dopamine"
+        },
+        {
+          "label": "C",
+          "text": "Gamma-aminobutyric acid"
+        },
+        {
+          "label": "D",
+          "text": "Glutamate"
+        },
+        {
+          "label": "E",
+          "text": "Norepinephrine"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "DAT blockade raises dopamine in the mesolimbic reward pathway (VTA to nucleus accumbens).",
+        "whyCorrect": "Blocking the dopamine transporter lets dopamine accumulate in the mesolimbic reward pathway between the ventral tegmental area and the nucleus accumbens. The surge produces euphoria and reinforces drug taking; rapid onset and short duration encourage repeated dosing.",
+        "whyWrongByChoice": {
+          "A": "Acetylcholine is not the transmitter the lecture ties to the reward pathway.",
+          "C": "GABA is inhibitory and is not the reinforcing transmitter described.",
+          "D": "Glutamate is not the transmitter the lecture names for reinforcement.",
+          "E": "Norepinephrine accounts for the peripheral sympathetic effects, not for reward and reinforcement."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "abuse potential",
+        "dopamine"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-009",
+      "stem": "Two stimulants both raise synaptic catecholamine levels. Drug X only prevents transmitter from being carried back into the terminal. Drug Y is carried into the terminal, empties storage granules into the cytoplasm and slows enzymatic breakdown there. Which pairing is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Drug X is amphetamine; drug Y is cocaine"
+        },
+        {
+          "label": "B",
+          "text": "Drug X is cocaine; drug Y is amphetamine"
+        },
+        {
+          "label": "C",
+          "text": "Drug X is cocaine; drug Y is ephedrine"
+        },
+        {
+          "label": "D",
+          "text": "Drug X is ephedrine; drug Y is amphetamine"
+        },
+        {
+          "label": "E",
+          "text": "Drug X is ephedrine; drug Y is cocaine"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Cocaine blocks reuptake only; amphetamines also disrupt VMAT2 storage and inhibit MAO.",
+        "whyCorrect": "Cocaine increases synaptic monoamines by blocking reuptake transporters. Amphetamines enter the terminal through monoamine transporters, reduce reuptake, disrupt vesicular storage through VMAT2 so transmitter moves into the cytoplasm, and inhibit MAO.",
+        "whyWrongByChoice": {
+          "A": "This reverses the two: vesicular disruption and MAO inhibition belong to amphetamine.",
+          "C": "Ephedrine releases norepinephrine and directly stimulates receptors; the lecture does not give it VMAT2 or MAO effects.",
+          "D": "Ephedrine is not a pure reuptake blocker; it is mixed-acting.",
+          "E": "Neither assignment fits: cocaine does not empty vesicles or inhibit MAO."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "amphetamine",
+        "cocaine",
+        "mechanism of action"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu05-010",
+      "stem": "Compared with amphetamine, methamphetamine produces greater dopamine release in the brain and a longer duration of action. Which structural feature and consequence account for this difference?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A quaternary nitrogen that prevents renal excretion"
+        },
+        {
+          "label": "B",
+          "text": "A removed amino group that prevents hepatic metabolism"
+        },
+        {
+          "label": "C",
+          "text": "An added carboxyl group that raises water solubility"
+        },
+        {
+          "label": "D",
+          "text": "An added hydroxyl group that raises receptor affinity"
+        },
+        {
+          "label": "E",
+          "text": "An added methyl group that raises lipid solubility"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Methamphetamine's extra methyl group increases lipid solubility and blood-brain barrier penetration.",
+        "whyCorrect": "The added methyl group makes methamphetamine more lipid soluble than amphetamine, so it penetrates the blood-brain barrier better. The result is greater dopamine release, a longer duration of action and a higher risk of abuse and neurotoxicity.",
+        "whyWrongByChoice": {
+          "A": "A permanently charged nitrogen would keep a drug out of the brain.",
+          "B": "This is not the structural change the lecture describes.",
+          "C": "Greater water solubility would reduce, not increase, entry into the brain.",
+          "D": "The lecture attributes the difference to a methyl group and lipid solubility, not a hydroxyl group."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "methamphetamine",
+        "pharmacokinetics"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-011",
+      "stem": "A 35-year-old woman develops palpitations, tremor, insomnia and a blood pressure of 176/100 mm Hg after taking a ma huang weight-loss supplement. Which description of the responsible alkaloid's pharmacology is most accurate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blocks alpha and beta receptors and depletes stored norepinephrine"
+        },
+        {
+          "label": "B",
+          "text": "Blocks transporters for dopamine, norepinephrine and serotonin only"
+        },
+        {
+          "label": "C",
+          "text": "Inhibits monoamine oxidase and catechol-O-methyltransferase only"
+        },
+        {
+          "label": "D",
+          "text": "Stimulates alpha and beta receptors and releases stored norepinephrine"
+        },
+        {
+          "label": "E",
+          "text": "Stimulates muscarinic receptors and releases stored acetylcholine"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Ephedrine is mixed-acting: direct alpha/beta agonism plus norepinephrine release.",
+        "whyCorrect": "Ma huang contains ephedrine, a mixed-acting sympathomimetic. It directly stimulates alpha- and beta-adrenergic receptors and indirectly increases release of norepinephrine from nerve terminals. It crosses the blood-brain barrier, so insomnia, nervousness and tremor accompany the cardiovascular effects.",
+        "whyWrongByChoice": {
+          "A": "Receptor blockade and depletion would lower, not raise, heart rate and blood pressure.",
+          "B": "Pure transporter blockade describes cocaine, not this alkaloid.",
+          "C": "Enzyme inhibition is not how the lecture describes this alkaloid.",
+          "E": "Cholinergic stimulation would slow the heart and would not explain these findings."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ephedrine",
+        "mixed-acting"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu05-012",
+      "stem": "A 29-year-old man with long-term methamphetamine use has severe tooth decay with fractured and missing teeth. Which combination of drug-related factors does the lecture give for this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Excess salivation, gum overgrowth and vitamin C deficiency"
+        },
+        {
+          "label": "B",
+          "text": "Jaw osteonecrosis, enamel fluorosis and oral candidiasis"
+        },
+        {
+          "label": "C",
+          "text": "Recurrent vomiting, gastric reflux and enamel hypoplasia"
+        },
+        {
+          "label": "D",
+          "text": "Teeth grinding, dry mouth and poor oral hygiene"
+        },
+        {
+          "label": "E",
+          "text": "Tooth ischemia, septal perforation and nasal bleeding"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "'Meth mouth': decay, fracture and tooth loss from bruxism, dry mouth and poor oral hygiene.",
+        "whyCorrect": "Chronic methamphetamine use leads to 'meth mouth': tooth decay, fracture and loss with acid erosion, caused by bruxism (teeth grinding), dry mouth and poor oral hygiene over the course of use.",
+        "whyWrongByChoice": {
+          "A": "The drug causes dry mouth, not excess salivation, and gum overgrowth is not described.",
+          "B": "None of these is part of the lecture's explanation.",
+          "C": "Acid erosion is mentioned, but not as a result of vomiting or reflux.",
+          "E": "Septal perforation and nosebleeds are complications of snorted cocaine, not the cause of this dental finding."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "methamphetamine",
+        "adverse effects"
+      ],
+      "topicId": "indirect-acting-sympathomimetics",
+      "topicName": "Indirect-acting Sympathomimetics",
+      "tier": "core"
+    },
+    {
       "id": "nu06-001",
       "stem": "A 71-year-old woman has prolonged, profound hypotension during emergency repair of a ruptured aortic aneurysm. She never regains consciousness and dies 20 hours later. Sections of the cerebral cortex are examined at autopsy. Which of the following microscopic findings is the earliest marker of the irreversible injury most likely present?",
       "choices": [
