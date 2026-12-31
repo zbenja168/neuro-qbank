@@ -1,0 +1,2277 @@
+{
+  "categoryId": "w2s3",
+  "categoryName": "Session 3",
+  "questions": [
+    {
+      "id": "nu21-001",
+      "stem": "A 49-year-old woman has had 8 months of burning in both soles; even the bedsheet touching her feet hurts. Pinprick and temperature sensation are reduced over both feet. Vibration, proprioception, strength, and ankle reflexes are normal. Routine nerve conduction studies are normal. Which of the following tests is most likely to confirm the suspected diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lumbar puncture for cerebrospinal fluid protein"
+        },
+        {
+          "label": "B",
+          "text": "Repeat conduction studies with electromyography"
+        },
+        {
+          "label": "C",
+          "text": "Serum protein electrophoresis with immunofixation"
+        },
+        {
+          "label": "D",
+          "text": "Skin biopsy for epidermal nerve fiber density"
+        },
+        {
+          "label": "E",
+          "text": "Sural nerve biopsy for vessel wall inflammation"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Small-fiber neuropathy can have normal nerve conduction studies and is confirmed by skin biopsy (or autonomic testing).",
+        "whyCorrect": "Burning pain, allodynia, and impaired pinprick and temperature with preserved vibration, proprioception, strength, and reflexes indicate isolated small-fiber involvement. Routine nerve conduction studies assess large myelinated fibers, so they may be normal. A punch biopsy of skin, usually from the lower leg, showing reduced intraepidermal nerve fiber density supports the diagnosis.",
+        "whyWrongByChoice": {
+          "A": "CSF protein supports inflammatory polyradiculoneuropathies such as Guillain-Barre syndrome or CIDP, which cause weakness and areflexia, not isolated burning pain.",
+          "B": "Repeating a large-fiber test will not detect disease confined to thinly myelinated and unmyelinated fibers.",
+          "C": "This screens for a monoclonal protein as a cause; it does not establish that small fibers are the ones injured.",
+          "E": "Nerve biopsy is reserved for suspected vasculitis, amyloid, or infiltration when less invasive testing has failed; nothing here is multifocal or stepwise."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "small-fiber neuropathy",
+        "skin biopsy",
+        "fiber type"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu21-002",
+      "stem": "A 34-year-old man has 5 days of tingling in the feet followed by leg weakness that has now climbed to involve his arms. He had a flu-like illness 2 weeks ago. Knee and ankle reflexes are absent. A lumbar puncture is performed on hospital day 9. Which cerebrospinal fluid profile is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "High protein with a marked neutrophil count"
+        },
+        {
+          "label": "B",
+          "text": "High protein with a normal white cell count"
+        },
+        {
+          "label": "C",
+          "text": "Low glucose with a high white cell count"
+        },
+        {
+          "label": "D",
+          "text": "Normal protein with a high lymphocyte count"
+        },
+        {
+          "label": "E",
+          "text": "Normal protein with a normal white cell count"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Guillain-Barre syndrome classically shows elevated CSF protein with a normal or near-normal white cell count.",
+        "whyCorrect": "Rapidly progressive ascending bilateral weakness with areflexia after an infection is Guillain-Barre syndrome. CSF often shows elevated protein with a normal or near-normal white blood cell count, reflecting disruption of the blood-nerve barrier at the affected spinal nerve roots. The protein may be normal in the first week, but this sample was taken after that.",
+        "whyWrongByChoice": {
+          "A": "A neutrophilic pleocytosis points to infection, not the cell-poor profile of Guillain-Barre syndrome.",
+          "C": "Low glucose with many cells suggests infection rather than an immune polyradiculoneuropathy.",
+          "D": "Protein is characteristically raised, and a brisk cellular response is not expected.",
+          "E": "A fully normal profile can be seen in the first week, but by day 9 or later the protein is expected to be elevated."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "Guillain-Barre syndrome",
+        "CSF",
+        "diagnosis"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-003",
+      "stem": "A 41-year-old woman has 4 days of symmetric weakness that began in the legs and now involves the arms and face. Reflexes are absent throughout and she reports tingling in her hands. The clinical picture is convincing for an acute immune-mediated polyradiculoneuropathy. Electrodiagnostic testing is scheduled for tomorrow. Which of the following is the most appropriate treatment plan?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Begin pyridostigmine and observe"
+        },
+        {
+          "label": "B",
+          "text": "Give gabapentin and discharge home"
+        },
+        {
+          "label": "C",
+          "text": "Start high-dose corticosteroids now"
+        },
+        {
+          "label": "D",
+          "text": "Start intravenous immunoglobulin now"
+        },
+        {
+          "label": "E",
+          "text": "Wait for the conduction study results"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "In convincing Guillain-Barre syndrome, start IVIG or plasma exchange without waiting for confirmation; corticosteroids are ineffective.",
+        "whyCorrect": "When the clinical diagnosis of Guillain-Barre syndrome is convincing, intravenous immunoglobulin or plasma exchange should be started without waiting for diagnostic confirmation. Lumbar puncture and nerve conduction studies are supportive and can be normal early. The patient also needs cardiac rhythm, blood pressure, and serial forced vital capacity monitoring.",
+        "whyWrongByChoice": {
+          "A": "Pyridostigmine treats a neuromuscular junction disorder, which spares reflexes and sensation.",
+          "B": "Neuropathic pain agents do not treat the immune attack, and this disease can progress to respiratory failure.",
+          "C": "Corticosteroids are ineffective in Guillain-Barre syndrome, in contrast to CIDP.",
+          "E": "Treatment should not be delayed for confirmatory testing, which may be normal in the first week."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Guillain-Barre syndrome",
+        "treatment",
+        "IVIG"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-004",
+      "stem": "A 55-year-old man has had 7 months of numb hands and feet with trouble both climbing stairs and clearing his toes; he improved briefly at month 3 and then worsened again. Examination shows symmetric weakness of hip flexors and ankle dorsiflexors, reduced vibration sense, and absent reflexes. Nerve conduction studies show slowed velocities, conduction block, and temporal dispersion. Cerebrospinal fluid has high protein and no cells. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Charcot-Marie-Tooth disease, axonal type 2"
+        },
+        {
+          "label": "B",
+          "text": "Chronic inflammatory demyelinating polyneuropathy"
+        },
+        {
+          "label": "C",
+          "text": "Diabetic distal symmetric sensorimotor polyneuropathy"
+        },
+        {
+          "label": "D",
+          "text": "Guillain-Barre syndrome with axonal features"
+        },
+        {
+          "label": "E",
+          "text": "Vasculitic neuropathy (mononeuritis multiplex)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "CIDP: progressive or relapsing proximal and distal weakness with large-fiber sensory loss and areflexia for more than 8 weeks.",
+        "whyCorrect": "CIDP is an autoimmune polyradiculoneuropathy that progresses or relapses over more than 8 weeks. It causes symmetric proximal and distal weakness, large-fiber sensory loss, and reduced or absent reflexes, with slowed conduction, prolonged latencies, conduction block, or temporal dispersion on nerve conduction studies and elevated CSF protein with few or no cells. Proximal weakness and the long course set it apart from distal sensory polyneuropathy and from Guillain-Barre syndrome.",
+        "whyWrongByChoice": {
+          "A": "Charcot-Marie-Tooth disease is a lifelong, slowly progressive distal disorder with foot deformity, and type 2 is axonal rather than showing conduction block.",
+          "C": "Diabetic neuropathy is a distal, sensory-predominant axonal process without proximal weakness or conduction block.",
+          "D": "Guillain-Barre syndrome is acute, reaching its worst within 4 weeks; a 7-month relapsing course excludes it.",
+          "E": "Vasculitic neuropathy is painful, asymmetric, and stepwise in separate named nerves."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "CIDP",
+        "demyelinating neuropathy",
+        "time course"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-005",
+      "stem": "A 60-year-old woman with a systemic autoimmune disease had sudden, painful loss of right ankle dorsiflexion 3 weeks ago. Yesterday she abruptly developed pain and weakness of left wrist and finger extension. Sensation elsewhere and the opposite limbs are normal. Which of the following mechanisms best explains her deficits?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amyloid fibril injury to Schwann cells"
+        },
+        {
+          "label": "B",
+          "text": "Antibody attack on myelin at the nerve roots"
+        },
+        {
+          "label": "C",
+          "text": "Chronic compression at entrapment sites"
+        },
+        {
+          "label": "D",
+          "text": "Dose-dependent toxic injury to long axons"
+        },
+        {
+          "label": "E",
+          "text": "Ischemic injury from inflamed vasa nervorum"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Mononeuritis multiplex (painful, stepwise, asymmetric deficits in separate nerves) reflects vasculitis of the vasa nervorum.",
+        "whyCorrect": "Vasculitic neuropathy occurs when autoimmune disease or infection inflames the small vessels supplying peripheral nerves. Patchy narrowing or occlusion causes ischemic nerve injury, producing sudden or stepwise, painful, asymmetric deficits in different nerves, such as a foot drop followed by hand weakness. The pattern needs urgent evaluation, and corticosteroids are typically first-line for immune-mediated cases.",
+        "whyWrongByChoice": {
+          "A": "Amyloid causes a painful, length-dependent small-fiber and autonomic neuropathy, not stepwise named-nerve deficits.",
+          "B": "Root and nerve myelin attack describes Guillain-Barre syndrome or CIDP, which are symmetric.",
+          "C": "Entrapment causes a single mononeuropathy with gradual onset, not sequential painful infarcts of separate nerves.",
+          "D": "Toxic neuropathies are symmetric, length-dependent, and sensory-predominant."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mononeuritis multiplex",
+        "vasculitic neuropathy",
+        "anatomic pattern"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-006",
+      "stem": "A 66-year-old man with long-standing type 2 diabetes is seen for a routine visit. A 10-g monofilament is pressed against several plantar sites on each foot until it bends, and he cannot feel it at most sites. Which of the following is the best interpretation of this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Demyelination requiring a lumbar puncture"
+        },
+        {
+          "label": "B",
+          "text": "Early small-fiber injury with low ulcer risk"
+        },
+        {
+          "label": "C",
+          "text": "Impaired arterial perfusion of the forefoot"
+        },
+        {
+          "label": "D",
+          "text": "Lost protective sensation with ulcer risk"
+        },
+        {
+          "label": "E",
+          "text": "Upper motor neuron lesion of the spinal cord"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Failure to feel the 10-g monofilament means loss of protective sensation and increased risk of unnoticed injury and ulceration.",
+        "whyCorrect": "Monofilament testing is used in patients with diabetes or sensory loss. Failure to feel the filament indicates loss of protective sensation and a higher risk of unnoticed injury, ulceration, infection, and Charcot arthropathy, so regular foot examination and foot care follow.",
+        "whyWrongByChoice": {
+          "A": "A typical diabetic stocking pattern needs no lumbar puncture; that is for suspected inflammatory polyradiculoneuropathy.",
+          "B": "Monofilament testing may miss early neuropathy; an abnormal result signals established loss and real ulcer risk.",
+          "C": "Vascular disease often coexists and impairs healing, but the monofilament tests sensation, not perfusion.",
+          "E": "An upper motor neuron lesion gives hyperreflexia and other central signs, not isolated plantar sensory loss in a diabetic."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "diabetic neuropathy",
+        "monofilament",
+        "foot care"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu21-007",
+      "stem": "A 38-year-old woman who has followed a strict vegan diet for 6 years reports tingling feet and unsteadiness in the dark. Vibration and position sense are reduced at the toes, knee reflexes are brisk, and plantar responses are extensor. Hemoglobin and mean corpuscular volume are normal. Serum cobalamin is at the low end of the reference range. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Measure serum methylmalonic acid"
+        },
+        {
+          "label": "B",
+          "text": "Obtain a punch skin biopsy of the leg"
+        },
+        {
+          "label": "C",
+          "text": "Order nerve conduction studies only"
+        },
+        {
+          "label": "D",
+          "text": "Reassure her, as the blood count is normal"
+        },
+        {
+          "label": "E",
+          "text": "Recheck the blood count in six months"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A normal CBC does not exclude B12 deficiency; when the B12 level is borderline, an elevated methylmalonic acid confirms it.",
+        "whyCorrect": "Vitamin B12 deficiency can cause neurologic disease before anemia appears, here with dorsal column signs plus upper motor neuron signs from subacute combined degeneration. When the serum level is borderline or equivocal, methylmalonic acid testing helps: B12 is required for its metabolism, so deficiency raises it. Replacement then prevents further injury, though established deficits may not fully reverse.",
+        "whyWrongByChoice": {
+          "B": "Skin biopsy confirms small-fiber neuropathy; her deficits are large-fiber and spinal cord.",
+          "C": "Conduction studies would not explain the upper motor neuron signs or identify the treatable cause.",
+          "D": "Neurologic symptoms can precede anemia, so a normal blood count does not exclude deficiency.",
+          "E": "Delay risks irreversible neurologic injury, and anemia may never develop before deficits progress."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "vitamin B12",
+        "methylmalonic acid",
+        "subacute combined degeneration"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-008",
+      "stem": "A 57-year-old man with heavy long-term alcohol use has painful, numb feet in a symmetric stocking distribution. Nerve conduction studies show markedly reduced sensory response amplitudes. Conduction velocities and latencies are normal, and there is no conduction block. Which of the following conclusions do these results best support?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fewer axons remain to carry impulses"
+        },
+        {
+          "label": "B",
+          "text": "Myelin injury is blocking conduction"
+        },
+        {
+          "label": "C",
+          "text": "Only unmyelinated fibers are involved"
+        },
+        {
+          "label": "D",
+          "text": "The lesion lies in the dorsal columns"
+        },
+        {
+          "label": "E",
+          "text": "Transmission fails at the motor end plate"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Axonal neuropathy lowers response amplitudes; demyelination slows conduction, prolongs latency, or blocks conduction.",
+        "whyCorrect": "Axonal loss reduces response amplitudes because fewer nerve fibers can conduct impulses, while the surviving fibers conduct at normal speed. Alcohol, like most toxic and nutritional causes, produces a length-dependent axonopathy. Demyelination would instead show slowed conduction, prolonged latencies, conduction block, or temporal dispersion.",
+        "whyWrongByChoice": {
+          "B": "Myelin injury slows conduction or blocks it; velocities and latencies here are normal.",
+          "C": "Routine conduction studies test large fibers; an abnormal result means large fibers are affected.",
+          "D": "A dorsal column lesion is central and would not reduce peripheral sensory responses.",
+          "E": "A junction disorder causes weakness without sensory loss and would not reduce sensory amplitudes."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "axonal neuropathy",
+        "nerve conduction studies",
+        "alcohol"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu21-009",
+      "stem": "A 16-year-old boy has been clumsy and a slow runner since early childhood. He has high-arched feet, curled toes, thin lower legs, and bilateral foot drop with a high-stepping gait. Sensory loss is mild. His father has similarly shaped feet. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Charcot-Marie-Tooth disease"
+        },
+        {
+          "label": "B",
+          "text": "Guillain-Barre syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Leprosy neuropathy"
+        },
+        {
+          "label": "D",
+          "text": "Uremic polyneuropathy"
+        },
+        {
+          "label": "E",
+          "text": "Vitamin E deficiency"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Charcot-Marie-Tooth disease: slowly progressive distal weakness and atrophy from youth, pes cavus, clawed toes, mild sensory loss.",
+        "whyCorrect": "Charcot-Marie-Tooth disease is a group of inherited disorders of limb motor and sensory nerves that begins in childhood or adolescence with clumsiness or difficulty running. Slowly progressive distal weakness and atrophy cause foot drop and a high-stepping gait, and long-standing muscle imbalance produces pes cavus and clawed toes. Family history supports it; nerve conduction studies classify it and genetic testing confirms it.",
+        "whyWrongByChoice": {
+          "B": "Guillain-Barre syndrome is acute, evolving over days to weeks, not since childhood.",
+          "C": "Leprosy causes skin lesions with patchy sensory loss and thickened nerves, not a familial foot deformity.",
+          "D": "Uremic neuropathy needs advanced kidney failure and is an acquired adult disorder.",
+          "E": "Vitamin E deficiency follows fat malabsorption and causes incoordination with loss of vibration and position sense."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "Charcot-Marie-Tooth",
+        "hereditary neuropathy",
+        "pes cavus"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu21-010",
+      "stem": "A 45-year-old woman is referred for possible Guillain-Barre syndrome after 1 week of progressive bilateral leg weakness and numbness. Examination shows leg weakness, brisk knee reflexes, extensor plantar responses, loss of pinprick below the umbilicus on both sides, and urinary retention. Where is the lesion most likely located?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Distal peripheral axons"
+        },
+        {
+          "label": "B",
+          "text": "Neuromuscular junction"
+        },
+        {
+          "label": "C",
+          "text": "Skeletal muscle"
+        },
+        {
+          "label": "D",
+          "text": "Spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "Spinal nerve roots"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Hyperreflexia, a sensory level, and bladder dysfunction localize to the CNS, not the peripheral nerves.",
+        "whyCorrect": "Before classifying a neuropathy, confirm that the findings localize to peripheral nerves. Hyperreflexia is an upper motor neuron sign not expected in peripheral neuropathy, and a sensory level with bowel or bladder dysfunction indicates a central lesion. A sensory level or upper motor neuron signs are specifically listed as clues that an apparent Guillain-Barre presentation is really spinal cord disease.",
+        "whyWrongByChoice": {
+          "A": "A distal axonal process gives stocking-glove loss with reduced reflexes, not a truncal level.",
+          "B": "Junction disorders cause fluctuating ocular and bulbar weakness with preserved sensation.",
+          "C": "Myopathy causes proximal weakness without sensory loss.",
+          "E": "Root disease such as Guillain-Barre syndrome reduces or abolishes reflexes and gives no sensory level."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "localization",
+        "upper motor neuron signs",
+        "GBS mimics"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu21-011",
+      "stem": "A 63-year-old woman has 18 months of gradually progressive, symmetric numbness and tingling in both feet with reduced ankle reflexes. She has no diabetes, alcohol use, or relevant medications. Hemoglobin A1c, vitamin B12, thyroid-stimulating hormone, complete blood count, and metabolic panel are normal. Which of the following tests completes the routine initial laboratory screen?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abdominal fat biopsy with Congo red stain"
+        },
+        {
+          "label": "B",
+          "text": "Genetic panel for inherited neuropathies"
+        },
+        {
+          "label": "C",
+          "text": "Lumbar puncture for cerebrospinal fluid protein level"
+        },
+        {
+          "label": "D",
+          "text": "Serum protein electrophoresis with immunofixation"
+        },
+        {
+          "label": "E",
+          "text": "Sural nerve biopsy for amyloid deposition"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The initial screen for distal symmetric polyneuropathy: glucose or A1c, B12 (with MMA if borderline), SPEP with immunofixation, CBC, CMP, TSH.",
+        "whyCorrect": "A typical distal symmetric polyneuropathy is usually metabolic, nutritional, or toxic, so initial testing screens for common treatable causes. Along with glucose testing, vitamin B12, a blood count, a metabolic panel, and TSH, serum protein electrophoresis with immunofixation looks for a monoclonal protein.",
+        "whyWrongByChoice": {
+          "A": "Tissue or fat biopsy is directed testing for suspected amyloidosis, which nothing here suggests.",
+          "B": "Genetic testing is used when history, examination, and conduction pattern suggest an inherited disorder.",
+          "C": "Lumbar puncture is pattern-directed testing for suspected Guillain-Barre syndrome or CIDP, not routine screening.",
+          "E": "Nerve biopsy is reserved for cases in which less invasive testing has not established the diagnosis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "initial workup",
+        "SPEP",
+        "distal symmetric polyneuropathy"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu21-012",
+      "stem": "A 78-year-old man with painful diabetic neuropathy asks for medication to help him sleep through the foot pain. He has had two episodes of urinary retention, chronic constipation, and lightheadedness on standing. Which of the following first-line agents is least suitable for him?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amitriptyline"
+        },
+        {
+          "label": "B",
+          "text": "Duloxetine"
+        },
+        {
+          "label": "C",
+          "text": "Gabapentin"
+        },
+        {
+          "label": "D",
+          "text": "Pregabalin"
+        },
+        {
+          "label": "E",
+          "text": "Venlafaxine"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Tricyclic antidepressants carry anticholinergic effects and orthostatic hypotension, making them less suitable for older adults.",
+        "whyCorrect": "Amitriptyline and nortriptyline inhibit norepinephrine and serotonin reuptake to enhance descending pain inhibition, but they cause sedation, weight gain, anticholinergic effects (dry mouth, constipation, urinary retention), and orthostatic hypotension, and cardiac sodium-channel blockade can cause arrhythmias in overdose. That profile makes them less suitable for older adults, especially one who already has retention, constipation, and orthostasis.",
+        "whyWrongByChoice": {
+          "B": "Duloxetine is a first-line option without the tricyclic anticholinergic burden.",
+          "C": "Gabapentin is a first-line option whose common effects are sedation, dizziness, edema, and weight gain, not anticholinergic effects.",
+          "D": "Pregabalin shares gabapentin's profile and is not anticholinergic.",
+          "E": "Venlafaxine is a first-line option and lacks the anticholinergic effects that would worsen his retention."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "neuropathic pain",
+        "tricyclic antidepressants",
+        "adverse effects"
+      ],
+      "topicId": "peripheral-neuropathy",
+      "topicName": "Peripheral Neuropathy",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-001",
+      "stem": "A 22-year-old woman with a first episode of major depressive disorder is started on sertraline. Which of the following is the primary pharmacologic action of this drug?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Direct agonism at postsynaptic 5-HT receptors"
+        },
+        {
+          "label": "B",
+          "text": "Inhibition of monoamine oxidase in the terminal"
+        },
+        {
+          "label": "C",
+          "text": "Inhibition of the presynaptic transporter NET"
+        },
+        {
+          "label": "D",
+          "text": "Inhibition of the presynaptic transporter SERT"
+        },
+        {
+          "label": "E",
+          "text": "Reversal of monoamine transporter direction"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "SSRIs inhibit the serotonin transporter (SERT).",
+        "whyCorrect": "Sertraline is an SSRI. SSRIs inhibit SERT, reducing the return of serotonin from the synaptic cleft into the presynaptic neuron, so serotonin stays available longer to activate receptors.",
+        "whyWrongByChoice": {
+          "A": "SSRIs are reuptake inhibitors, not direct serotonin-receptor agonists.",
+          "B": "Monoamine oxidase inhibition is the MAOI mechanism, a different drug class.",
+          "C": "NET inhibition is the added action of SNRIs; an SSRI acts on SERT.",
+          "E": "SSRIs do not reverse monoamine transporters or empty vesicles; that broad release is a stimulant-type effect."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "SSRI",
+        "mechanism",
+        "SERT"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-002",
+      "stem": "A 45-year-old man with generalized anxiety disorder is switched from escitalopram to venlafaxine. Compared with his previous drug, the new drug additionally inhibits which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dopamine transporter (DAT)"
+        },
+        {
+          "label": "B",
+          "text": "Monoamine oxidase enzyme"
+        },
+        {
+          "label": "C",
+          "text": "Norepinephrine transporter (NET)"
+        },
+        {
+          "label": "D",
+          "text": "Serotonin transporter (SERT)"
+        },
+        {
+          "label": "E",
+          "text": "Voltage-gated calcium channel"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "SNRIs inhibit both SERT and NET; SSRIs inhibit SERT.",
+        "whyCorrect": "Venlafaxine is an SNRI. SNRIs inhibit both SERT and NET, reducing reuptake of serotonin and norepinephrine, whereas the SSRI escitalopram inhibits SERT.",
+        "whyWrongByChoice": {
+          "A": "DAT is not the target of either class.",
+          "B": "Neither class inhibits monoamine oxidase; that is the MAOI mechanism.",
+          "D": "Both escitalopram and venlafaxine inhibit SERT, so this is shared rather than additional.",
+          "E": "Calcium channels trigger vesicle fusion; they are not the target of these drugs."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "SNRI",
+        "mechanism",
+        "NET"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-003",
+      "stem": "A 34-year-old man started escitalopram 9 days ago for major depressive disorder. He takes it every day but says his mood is unchanged and asks whether the drug is \"doing anything yet.\" Which of the following best explains why his mood has not yet lifted?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Benefit depends on slow adaptations in autoreceptors and plasticity"
+        },
+        {
+          "label": "B",
+          "text": "Nine days without benefit establishes that treatment has failed"
+        },
+        {
+          "label": "C",
+          "text": "The drug must first deplete vesicular stores of the transmitter"
+        },
+        {
+          "label": "D",
+          "text": "The drug needs weeks to be converted to an active receptor agonist"
+        },
+        {
+          "label": "E",
+          "text": "Transporter blockade does not begin until about the fourth week"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Transporter inhibition is rapid, but clinical benefit takes several weeks of downstream adaptation.",
+        "whyCorrect": "Transporter inhibition begins soon after a dose, but meaningful improvement usually requires repeated treatment over several weeks. The lag is thought to reflect downstream adaptations in autoreceptors, receptor signaling, gene expression, and neural network plasticity.",
+        "whyWrongByChoice": {
+          "B": "A lack of benefit after only a few days does not establish treatment failure.",
+          "C": "These drugs do not empty synaptic vesicles.",
+          "D": "These drugs are reuptake inhibitors and never act as direct receptor agonists.",
+          "E": "Transporter inhibition begins soon after a dose is taken, not weeks later."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "delayed response",
+        "counseling",
+        "mechanism"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-004",
+      "stem": "A 27-year-old man began fluoxetine 10 mg daily 5 days ago for generalized anxiety disorder. He reports queasiness after each dose and two loose stools a day. He has no fever, confusion, tremor, or thoughts of self-harm, and his anxiety is unchanged. Which of the following is the most appropriate recommendation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Add a monoamine oxidase inhibitor to speed the response"
+        },
+        {
+          "label": "B",
+          "text": "Double the dose now to bring on the benefit sooner"
+        },
+        {
+          "label": "C",
+          "text": "Go to the emergency department for serotonin syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Stop the drug today because early effects predict failure"
+        },
+        {
+          "label": "E",
+          "text": "Take it with food and stay at the current dose for longer"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Early GI effects are expected and managed with food, slow titration, and follow-up, not by abandoning therapy.",
+        "whyCorrect": "Nausea and diarrhea are common when treatment is started and often appear before any benefit. Taking the dose with food, holding at a lower dose longer, and titrating slowly improve tolerability while the therapeutic effect develops over weeks.",
+        "whyWrongByChoice": {
+          "A": "MAOIs are contraindicated with SSRIs because of serotonin syndrome.",
+          "B": "Raising the dose would worsen GI effects; benefit lags because of slow downstream adaptation, not too little transporter inhibition.",
+          "C": "He has no autonomic, neuromuscular, or mental-status findings of serotonin syndrome.",
+          "D": "Early mild adverse effects do not predict failure, and the drug should not be stopped abruptly without a plan."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "GI adverse effects",
+        "management",
+        "counseling"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-005",
+      "stem": "A 58-year-old woman with type 2 diabetes mellitus has had 6 months of burning pain in both feet that is worse at night. For 2 months she has also had low mood, anhedonia, early-morning awakening, and poor concentration. Which single medication could plausibly treat both of her conditions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Citalopram"
+        },
+        {
+          "label": "B",
+          "text": "Duloxetine"
+        },
+        {
+          "label": "C",
+          "text": "Escitalopram"
+        },
+        {
+          "label": "D",
+          "text": "Fluvoxamine"
+        },
+        {
+          "label": "E",
+          "text": "Sertraline"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Duloxetine (SNRI) treats both major depressive disorder and diabetic peripheral neuropathic pain.",
+        "whyCorrect": "Duloxetine is an SNRI with indications for major depressive disorder and diabetic peripheral neuropathic pain, as well as fibromyalgia and chronic musculoskeletal pain. Serotonergic and noradrenergic signaling in descending pain pathways explains the analgesic role.",
+        "whyWrongByChoice": {
+          "A": "Citalopram is an SSRI without the neuropathic pain indication.",
+          "C": "Escitalopram is an SSRI without the pain indication.",
+          "D": "Fluvoxamine is an SSRI (notable for OCD) without the pain indication.",
+          "E": "Sertraline is an SSRI with broad psychiatric indications but not neuropathic pain."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "duloxetine",
+        "neuropathic pain",
+        "indications"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-006",
+      "stem": "A 61-year-old man with chronic musculoskeletal low back pain and no mood or anxiety disorder has less pain after 6 weeks of an SNRI. Which of the following best explains the analgesic effect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blockade of voltage-gated sodium channels in nociceptors"
+        },
+        {
+          "label": "B",
+          "text": "Direct agonism at mu-opioid receptors in the dorsal horn"
+        },
+        {
+          "label": "C",
+          "text": "Inhibition of prostaglandin synthesis in peripheral tissue"
+        },
+        {
+          "label": "D",
+          "text": "Relief of an unrecognized depression that amplified the pain"
+        },
+        {
+          "label": "E",
+          "text": "Strengthened descending inhibitory pathways to the spinal cord"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "SNRIs reduce pain by strengthening serotonin/norepinephrine descending inhibitory pain pathways.",
+        "whyCorrect": "Serotonin and norepinephrine participate in descending inhibitory pathways that modulate pain transmission in the spinal cord and brain. Selected SNRIs strengthen this signaling and reduce neuropathic and chronic musculoskeletal pain even without a mood disorder.",
+        "whyWrongByChoice": {
+          "A": "Sodium channel blockade is not the mechanism taught for SNRIs.",
+          "B": "SNRIs are reuptake inhibitors, not opioid receptor agonists.",
+          "C": "Prostaglandin synthesis inhibition is not an SNRI action.",
+          "D": "The analgesic effect occurs even when the patient has no mood disorder."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "SNRI",
+        "pain",
+        "descending pathways"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-007",
+      "stem": "A 66-year-old woman who has taken paroxetine for years is hospitalized for a resistant skin infection and started on linezolid. The next day she is agitated and confused. Temperature is 38.9 C, pulse is 124/min, and she is diaphoretic and flushed with brisk reflexes and ankle clonus. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antidepressant discontinuation syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Antidepressant-associated mania"
+        },
+        {
+          "label": "C",
+          "text": "Expected early SSRI activation"
+        },
+        {
+          "label": "D",
+          "text": "Hyponatremia from SIADH"
+        },
+        {
+          "label": "E",
+          "text": "Serotonin syndrome"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Adding a second serotonergic drug (linezolid) to an SSRI can cause serotonin syndrome: mental-status, autonomic, and neuromuscular findings.",
+        "whyCorrect": "Linezolid is a serotonergic product that raises risk when combined with an SSRI. Fever, diaphoresis, tachycardia, and flushing (autonomic) plus hyperreflexia and clonus (neuromuscular) with altered mental status are the urgent red flags; the causative drugs must be removed under supervision.",
+        "whyWrongByChoice": {
+          "A": "Discontinuation follows missed or stopped doses and does not cause fever or clonus.",
+          "B": "Mania presents with decreased need for sleep, grandiosity, and pressured speech, not fever and clonus.",
+          "C": "She has been on the drug for years; early activation is jitteriness and insomnia at initiation without fever.",
+          "D": "Hyponatremia causes headache, confusion, weakness, falls, or seizures, not hyperthermia with hyperreflexia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "serotonin syndrome",
+        "linezolid",
+        "interaction"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu22-008",
+      "stem": "A 40-year-old woman whose depression did not respond to fluoxetine stops taking it, and 6 days later she begins a monoamine oxidase inhibitor prescribed by another clinician. Two days afterward she has fever, diaphoresis, tremor, and inducible clonus. Which property of the first drug best explains this reaction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Additional inhibition of the norepinephrine transporter"
+        },
+        {
+          "label": "B",
+          "text": "Dose-dependent prolongation of the QT interval"
+        },
+        {
+          "label": "C",
+          "text": "Long half-life that extends the needed washout period"
+        },
+        {
+          "label": "D",
+          "text": "Reported hepatotoxicity that slows clearance of other drugs"
+        },
+        {
+          "label": "E",
+          "text": "Short half-life that causes abrupt withdrawal symptoms"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Fluoxetine's long half-life means interactions and the MAOI washout requirement persist longer after stopping.",
+        "whyCorrect": "MAOIs are contraindicated with SSRIs, and agent-specific washout periods must be followed. Because fluoxetine has a long half-life, drug interactions and the MAOI washout persist longer after discontinuation, so starting an MAOI within days produced serotonin syndrome.",
+        "whyWrongByChoice": {
+          "A": "Fluoxetine is an SSRI; NET inhibition is an SNRI feature.",
+          "B": "QT prolongation is the citalopram issue and does not explain this presentation.",
+          "D": "Hepatotoxicity is the reported duloxetine issue and is not the mechanism here.",
+          "E": "Fluoxetine's half-life is long; fever and clonus indicate serotonin syndrome, not withdrawal."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "fluoxetine",
+        "MAOI",
+        "washout",
+        "serotonin syndrome"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-009",
+      "stem": "A 31-year-old man taking paroxetine for social anxiety disorder forgets his pills on a 4-day camping trip. By the third day he has myalgias and chills, poor sleep, nausea, unsteadiness, and brief \"zapping\" sensations in his arms. He is afebrile with normal reflexes and no clonus. Which of the following is the most likely explanation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antidepressant discontinuation syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Early relapse of his social anxiety disorder"
+        },
+        {
+          "label": "C",
+          "text": "Hyponatremia from SIADH"
+        },
+        {
+          "label": "D",
+          "text": "Serotonin syndrome from drug accumulation"
+        },
+        {
+          "label": "E",
+          "text": "Unmasked bipolar disorder"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Missed doses of a short half-life agent (paroxetine, venlafaxine) cause discontinuation syndrome (FINISH).",
+        "whyCorrect": "Flu-like symptoms, Insomnia, Nausea, Imbalance, Sensory disturbances (electric-shock sensations), and Hyperarousal (FINISH) beginning within days of missed doses favor discontinuation syndrome. Paroxetine and venlafaxine are particularly associated with it.",
+        "whyWrongByChoice": {
+          "B": "Onset within days of missed doses with sensory disturbances favors withdrawal over immediate relapse.",
+          "C": "Hyponatremia does not produce electric-shock sensations and is not triggered by missed doses.",
+          "D": "He has missed doses, is afebrile, and has no hyperreflexia or clonus.",
+          "E": "There is no decreased need for sleep, grandiosity, or pressured speech."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "discontinuation syndrome",
+        "paroxetine",
+        "FINISH"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-010",
+      "stem": "A 79-year-old woman who weighs 46 kg and takes hydrochlorothiazide started sertraline 3 weeks ago. Her daughter reports 4 days of headache, new confusion, an unsteady gait, and two falls. Temperature is normal, and there is no tremor, clonus, or rigidity. Which of the following tests is most likely to reveal the cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Electrocardiogram for QT interval"
+        },
+        {
+          "label": "B",
+          "text": "Serum aminotransferases and bilirubin"
+        },
+        {
+          "label": "C",
+          "text": "Serum creatine kinase activity"
+        },
+        {
+          "label": "D",
+          "text": "Serum sodium concentration"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid-stimulating hormone level"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "SSRIs/SNRIs can cause hyponatremia/SIADH, especially in older, low-weight patients on diuretics.",
+        "whyCorrect": "Older adults, diuretic use, low body weight, volume depletion, and prior hyponatremia raise the risk of hyponatremia/SIADH. Headache, confusion, weakness, unsteadiness, falls, or seizures should prompt a sodium check.",
+        "whyWrongByChoice": {
+          "A": "QT prolongation is a citalopram concern and does not explain headache and confusion.",
+          "B": "Hepatotoxicity is a duloxetine concern and would present with jaundice or liver dysfunction.",
+          "C": "There is no rigidity or neuromuscular finding to suggest muscle injury.",
+          "E": "Thyroid disease is not the adverse effect taught for this scenario."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "hyponatremia",
+        "SIADH",
+        "older adults"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-011",
+      "stem": "A clinician reviewing the class boxed warning for antidepressants is deciding how closely to follow several patients for new suicidal thoughts or behaviors. Which patient warrants the closest follow-up for this effect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A 19-year-old woman in her first weeks of treatment"
+        },
+        {
+          "label": "B",
+          "text": "A 48-year-old woman on an unchanged dose for 8 months"
+        },
+        {
+          "label": "C",
+          "text": "A 55-year-old woman on an unchanged dose for 2 years"
+        },
+        {
+          "label": "D",
+          "text": "A 64-year-old man in remission on a stable dose for 3 years"
+        },
+        {
+          "label": "E",
+          "text": "A 72-year-old man on an unchanged dose for 5 years"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The boxed warning for suicidal thoughts/behaviors emphasizes pediatric and young adult patients early in treatment and at dose changes.",
+        "whyCorrect": "Clinical worsening or suicidal thoughts and behaviors are a risk during early treatment and dose changes, and the boxed warning emphasizes pediatric and young adult patients. Assess baseline risk, provide a safety plan, and arrange close follow-up.",
+        "whyWrongByChoice": {
+          "B": "No recent initiation or dose change, and she is not a young adult.",
+          "C": "A middle-aged adult on a stable dose is not in the highest-risk period.",
+          "D": "Stable long-term treatment in an older adult is not the emphasized setting.",
+          "E": "An older adult on a long-stable dose is outside the emphasized age group and time window."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "boxed warning",
+        "suicidality",
+        "young adults"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu22-012",
+      "stem": "A 24-year-old man started citalopram 2 weeks ago for a depressive episode. His roommate reports that for 4 days he has slept 2 hours a night without fatigue, talks rapidly, says he will \"revolutionize finance,\" and spent his savings on day trading. He is afebrile with normal reflexes. Which of the following is the most likely explanation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Akathisia that will settle with a slower titration"
+        },
+        {
+          "label": "B",
+          "text": "Antidepressant discontinuation syndrome from missed doses"
+        },
+        {
+          "label": "C",
+          "text": "Expected early activation that resolves with morning dosing"
+        },
+        {
+          "label": "D",
+          "text": "Mania from previously unrecognized bipolar disorder"
+        },
+        {
+          "label": "E",
+          "text": "Serotonin syndrome from rapid dose escalation"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Antidepressants can precipitate mania/hypomania in unrecognized bipolar disorder.",
+        "whyCorrect": "New decreased need for sleep, grandiosity, racing thoughts, pressured speech, or risky behavior after starting an antidepressant requires prompt evaluation for mania or hypomania. Patients should be screened for personal and family history of bipolar disorder before treatment.",
+        "whyWrongByChoice": {
+          "A": "Akathisia is motor restlessness and would not explain grandiosity and reduced need for sleep.",
+          "B": "Discontinuation follows missed or stopped doses and causes flu-like and sensory symptoms.",
+          "C": "Activation is jitteriness and trouble sleeping, not grandiosity, pressured speech, and risky spending.",
+          "E": "He has no fever, autonomic instability, hyperreflexia, or clonus."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "mania",
+        "bipolar disorder",
+        "warnings"
+      ],
+      "topicId": "ssri-snri-medications",
+      "topicName": "SSRI & SNRI Medications",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-001",
+      "stem": "A 24-year-old woman has a small forearm laceration closed after injection of lidocaine. She stays awake throughout and feels no pain at the wound. Which of the following best describes how this drug produces its effect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Activation of GABA-A chloride channels"
+        },
+        {
+          "label": "B",
+          "text": "Blockade of NMDA glutamate receptors"
+        },
+        {
+          "label": "C",
+          "text": "Blockade of voltage-gated calcium channels"
+        },
+        {
+          "label": "D",
+          "text": "Blockade of voltage-gated sodium channels"
+        },
+        {
+          "label": "E",
+          "text": "Opening of voltage-gated potassium channels"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Local anesthetics reversibly block voltage-gated sodium channels.",
+        "whyCorrect": "Local anesthetics bind voltage-gated sodium channels and decrease sodium conductance, so the neuron cannot depolarize and no action potential is generated. Sensory signals therefore never reach the CNS while the patient remains conscious.",
+        "whyWrongByChoice": {
+          "A": "The lecture attributes local anesthesia to sodium channel blockade, not to enhancement of chloride conductance.",
+          "B": "Glutamate receptor blockade is not the mechanism of local anesthetics.",
+          "C": "The channel bound by local anesthetics is the voltage-gated sodium channel, not a calcium channel.",
+          "E": "Local anesthetics prevent depolarization by blocking sodium entry, not by opening potassium channels."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "mechanism of action",
+        "sodium channel"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu23-002",
+      "stem": "A 58-year-old man is scheduled for a punch biopsy of a 4-mm pigmented lesion on his back in a dermatology office. He is otherwise healthy. Which anesthetic approach is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Epidural nerve block"
+        },
+        {
+          "label": "B",
+          "text": "Infiltration of a local anesthetic"
+        },
+        {
+          "label": "C",
+          "text": "Inhaled general anesthesia"
+        },
+        {
+          "label": "D",
+          "text": "Intravenous general anesthesia"
+        },
+        {
+          "label": "E",
+          "text": "Spinal anesthesia"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Local anesthesia is preferred for minor outpatient procedures; infiltration suits skin biopsies and suturing.",
+        "whyCorrect": "Infiltration anesthesia is an injection into the skin and subcutaneous tissue for local surgeries such as a skin biopsy. It numbs only the area involved and avoids the systemic effects and complication risk of general anesthesia.",
+        "whyWrongByChoice": {
+          "A": "An epidural is a neuraxial block targeting the spinal cord, far more than a small skin biopsy requires.",
+          "C": "General anesthesia causes unconsciousness and has systemic effects with more risk of complications, which is unnecessary for a minor office procedure.",
+          "D": "Intravenous general anesthesia also induces unconsciousness with systemic effects and is not needed for a small biopsy.",
+          "E": "Spinal anesthesia places drug in the subarachnoid space and is excessive for a superficial skin procedure."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "local vs general",
+        "infiltration"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-003",
+      "stem": "A 30-year-old man has a 5-cm scalp laceration that is bleeding briskly. The physician infiltrates lidocaine mixed with epinephrine. Which action of the added drug explains the longer duration of anesthesia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alpha-1 vasoconstriction slowing systemic absorption"
+        },
+        {
+          "label": "B",
+          "text": "Beta-2 vasodilation increasing local tissue delivery"
+        },
+        {
+          "label": "C",
+          "text": "Direct blockade of additional sodium channels"
+        },
+        {
+          "label": "D",
+          "text": "Inhibition of plasma pseudocholinesterase activity"
+        },
+        {
+          "label": "E",
+          "text": "Lowering of tissue pH to trap the anesthetic"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Epinephrine acts on alpha-1 receptors to vasoconstrict, reducing absorption of the anesthetic into the circulation.",
+        "whyCorrect": "Epinephrine stimulates alpha-1 receptors on surrounding vessels. The resulting vasoconstriction decreases absorption into the general circulation and so decreases local clearance, keeping the anesthetic at the nerve longer while also limiting bleeding.",
+        "whyWrongByChoice": {
+          "B": "Vasodilation would speed removal of the drug from the site and shorten its effect.",
+          "C": "Epinephrine prolongs anesthesia through vasoconstriction, not by blocking sodium channels itself.",
+          "D": "Epinephrine does not inhibit pseudocholinesterase, and lidocaine is an aminoamide cleared by the liver.",
+          "E": "An acidic environment keeps the anesthetic charged and reduces its efficacy rather than prolonging it."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "epinephrine",
+        "vasoconstriction"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-004",
+      "stem": "A physician is choosing between plain lidocaine and lidocaine with epinephrine for several patients. In which procedure should the epinephrine-containing preparation be avoided because of the risk of necrosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Biopsy of a lesion on the upper back"
+        },
+        {
+          "label": "B",
+          "text": "Closure of a forearm laceration"
+        },
+        {
+          "label": "C",
+          "text": "Closure of a scalp laceration"
+        },
+        {
+          "label": "D",
+          "text": "Excision of a cyst on the thigh"
+        },
+        {
+          "label": "E",
+          "text": "Repair of a fingertip laceration"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Avoid vasoconstrictors in distal regions with tenuous blood supply: fingers, nose, earlobes and penis.",
+        "whyCorrect": "Vasoconstrictors should be avoided when anesthesia is applied to distal body regions with a tenuous blood supply, such as the fingers, earlobes, nose and penis, because vasoconstriction there risks necrosis.",
+        "whyWrongByChoice": {
+          "A": "The back has a robust blood supply and is not a listed site of concern.",
+          "B": "The forearm is not one of the distal, poorly collateralized regions the lecture warns about.",
+          "C": "The scalp is well perfused; a vasoconstrictor there helps limit bleeding.",
+          "D": "The thigh is not a distal region with tenuous blood supply."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "epinephrine",
+        "contraindication"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-005",
+      "stem": "A 41-year-old woman needs excision of a lipoma on her shoulder. She developed a rash and delayed swelling after receiving procaine for a dental procedure years ago. Which agent is the most appropriate choice for her?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Benzocaine"
+        },
+        {
+          "label": "B",
+          "text": "Chloroprocaine"
+        },
+        {
+          "label": "C",
+          "text": "Cocaine"
+        },
+        {
+          "label": "D",
+          "text": "Mepivacaine"
+        },
+        {
+          "label": "E",
+          "text": "Tetracaine"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A patient allergic to an aminoester can receive an aminoamide; the two families do not cross-react.",
+        "whyCorrect": "Procaine is an aminoester, the class more often tied to allergic reactions. Mepivacaine is an aminoamide (its name has two Is), a chemically different family with no cross-reaction, and allergic reactions to aminoamides are extremely rare.",
+        "whyWrongByChoice": {
+          "A": "Benzocaine is an ester-family anesthetic, the same family as the drug that caused her reaction.",
+          "B": "Chloroprocaine is an aminoester and could cross-react with procaine.",
+          "C": "Cocaine is an aminoester, the same class as procaine.",
+          "E": "Tetracaine is an aminoester and belongs to the family she reacted to."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "amide vs ester",
+        "allergy"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu23-006",
+      "stem": "A 27-year-old man undergoes incision and drainage of a tense, erythematous axillary abscess. Despite infiltration with an adequate dose of lidocaine, he has substantial pain during the procedure. Which of the following best explains the poor effect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acidic tissue keeps the drug in its charged form"
+        },
+        {
+          "label": "B",
+          "text": "Bacterial enzymes cleave the drug's amide linkage"
+        },
+        {
+          "label": "C",
+          "text": "Inflamed pain fibers become large and myelinated"
+        },
+        {
+          "label": "D",
+          "text": "Pus binds the drug's lipophilic aromatic group"
+        },
+        {
+          "label": "E",
+          "text": "Rapid hydrolysis of the drug by plasma esterases"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Infected tissue is acidic, so the anesthetic is ionized and cannot enter the cell.",
+        "whyCorrect": "To cross the lipid membrane a local anesthetic must be uncharged and nonpolar. In an infection such as an abscess the environment is acidic, the drug stays in a charged form, enters the cell poorly, and its efficacy falls.",
+        "whyWrongByChoice": {
+          "B": "The lecture attributes reduced efficacy in infection to acidity and drug charge, not to bacterial breakdown.",
+          "C": "Infection does not change fiber size or myelination; the problem is drug entry into the cell.",
+          "D": "The lecture's explanation is that acidity ionizes the drug, not that pus sequesters it.",
+          "E": "Lidocaine is an aminoamide metabolized by the liver, not by plasma esterases, and that would not explain failure at the site."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "mechanism of action",
+        "infection",
+        "ionization"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-007",
+      "stem": "A 62-year-old man takes propranolol for hypertension. He receives lidocaine with epinephrine for excision of a facial skin lesion. Which complication is he at particular risk for?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hypoglycemia with diaphoresis"
+        },
+        {
+          "label": "B",
+          "text": "Methemoglobinemia with cyanosis"
+        },
+        {
+          "label": "C",
+          "text": "Severe hypertension with reflex bradycardia"
+        },
+        {
+          "label": "D",
+          "text": "Severe hypotension with reflex tachycardia"
+        },
+        {
+          "label": "E",
+          "text": "Tonic-clonic seizures with tinnitus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Epinephrine plus a nonselective beta-blocker leaves alpha-1 vasoconstriction unopposed.",
+        "whyCorrect": "Nonselective beta-blockers block beta-2 mediated vasodilation. Epinephrine's alpha-1 mediated vasoconstriction is then unopposed, producing severe hypertension and reflex bradycardia, so epinephrine-containing formulations are used cautiously.",
+        "whyWrongByChoice": {
+          "A": "Hypoglycemia is not the interaction the lecture describes for this pairing.",
+          "B": "Methemoglobinemia is linked to benzocaine and prilocaine with oxidizing drugs such as dapsone or nitrates, not to this combination.",
+          "D": "Unopposed alpha-1 stimulation raises blood pressure; it does not lower it.",
+          "E": "Seizures reflect CNS toxicity from high anesthetic levels, not the epinephrine and beta-blocker interaction."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "drug interaction",
+        "epinephrine",
+        "beta-blocker"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-008",
+      "stem": "A 45-year-old woman receives a peripheral nerve block before hand surgery. As the block sets in, her sensory modalities disappear in a predictable sequence. Which of the following is the expected order of loss, from first to last?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Pain, temperature, touch, pressure"
+        },
+        {
+          "label": "B",
+          "text": "Pain, touch, pressure, temperature"
+        },
+        {
+          "label": "C",
+          "text": "Pressure, touch, temperature, pain"
+        },
+        {
+          "label": "D",
+          "text": "Temperature, pain, pressure, touch"
+        },
+        {
+          "label": "E",
+          "text": "Touch, pressure, pain, temperature"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Order of sensation loss: pain, then temperature, then touch, then pressure.",
+        "whyCorrect": "Small fibers are blocked before large ones, and fiber size matters more than myelination. Pain fibers are the most sensitive, so sensation is lost in the order pain, temperature, touch and pressure.",
+        "whyWrongByChoice": {
+          "B": "Temperature is lost second, directly after pain and before touch.",
+          "C": "This is the reverse of the true order; pressure is the last sensation lost.",
+          "D": "Pain is lost before temperature, and touch is lost before pressure.",
+          "E": "Touch and pressure are carried by larger fibers and are lost after pain and temperature."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "order of sensation loss",
+        "nerve fibers"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-009",
+      "stem": "A 36-year-old woman receives a bupivacaine injection for a nerve block. Within a minute she reports light-headedness and ringing in her ears, and her facial muscles begin to twitch. Which of the following is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Allergic reaction to a metabolite"
+        },
+        {
+          "label": "B",
+          "text": "Direct intravascular injection"
+        },
+        {
+          "label": "C",
+          "text": "Injection into a nerve fascicle"
+        },
+        {
+          "label": "D",
+          "text": "Oxidation of hemoglobin iron"
+        },
+        {
+          "label": "E",
+          "text": "Slow absorption from the tissue"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Systemic toxicity usually follows direct intravascular injection; early CNS signs are light-headedness, tinnitus and twitching.",
+        "whyCorrect": "Light-headedness, tinnitus and muscle twitching are early neurotoxic signs of local anesthetic systemic toxicity. These toxic effects are usually the result of direct intravascular injection rather than absorption from the injection site.",
+        "whyWrongByChoice": {
+          "A": "True allergy presents with rash and delayed swelling and is tied to aminoesters, not to an aminoamide like bupivacaine.",
+          "C": "Injection into a fascicle raises the risk of local nerve injury, not immediate systemic CNS symptoms.",
+          "D": "Hemoglobin oxidation causes methemoglobinemia with cyanosis, and is linked to prilocaine and benzocaine.",
+          "E": "The lecture states that toxic levels usually come from intravascular injection rather than from absorption at the site."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "LAST",
+        "neurotoxicity"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core"
+    },
+    {
+      "id": "nu23-010",
+      "stem": "A 29-year-old pregnant woman receives an epidural anesthetic during labor. Shortly afterward she develops hypotension, sinus bradycardia, and then a ventricular dysrhythmia that is difficult to reverse. Which agent is most strongly associated with this complication?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bupivacaine"
+        },
+        {
+          "label": "B",
+          "text": "Chloroprocaine"
+        },
+        {
+          "label": "C",
+          "text": "Lidocaine"
+        },
+        {
+          "label": "D",
+          "text": "Prilocaine"
+        },
+        {
+          "label": "E",
+          "text": "Procaine"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Bupivacaine (and ropivacaine) carry increased cardiotoxicity; collapse is associated with pregnancy, acidosis and hypoxia.",
+        "whyCorrect": "Increased cardiotoxicity has been associated with the aminoamides bupivacaine and ropivacaine. The irreversible cardiovascular collapse is associated with pregnancy, acidosis and hypoxia, possibly because bupivacaine is more lipid soluble and dissociates slowly from sodium channels.",
+        "whyWrongByChoice": {
+          "B": "Chloroprocaine is a short-acting aminoester and is not the agent singled out for cardiotoxicity.",
+          "C": "Lidocaine is flagged for transient neurologic symptoms after subarachnoid injection, not for heightened cardiotoxicity.",
+          "D": "Prilocaine's signature toxicity is methemoglobinemia.",
+          "E": "Procaine is an aminoester whose notable adverse effect is allergic reaction."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "cardiotoxicity",
+        "bupivacaine"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu23-011",
+      "stem": "A 50-year-old man undergoes upper endoscopy after repeated applications of benzocaine throat spray. Twenty minutes later he is cyanotic and his skin looks gray. Which treatment is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Intravenous benzodiazepine"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous lipid emulsion"
+        },
+        {
+          "label": "C",
+          "text": "Methylene blue"
+        },
+        {
+          "label": "D",
+          "text": "Reduced-dose epinephrine"
+        },
+        {
+          "label": "E",
+          "text": "Sodium bicarbonate"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Benzocaine (and prilocaine) can cause methemoglobinemia, which is treated with methylene blue.",
+        "whyCorrect": "Overuse of benzocaine spray oxidizes hemoglobin iron to the ferric state, producing methemoglobinemia and cyanosis. For this hematologic toxicity the lecture names methylene blue as the treatment.",
+        "whyWrongByChoice": {
+          "A": "Benzodiazepines terminate seizures caused by CNS toxicity.",
+          "B": "Lipid emulsion is first-line for severe systemic (neurologic and cardiac) toxicity, not for methemoglobinemia.",
+          "D": "Reduced-dose epinephrine is part of resuscitation for cardiotoxicity and bradycardia.",
+          "E": "Sodium bicarbonate is used to manage ventricular arrhythmias from local anesthetic toxicity."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "methemoglobinemia",
+        "benzocaine",
+        "treatment"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu23-012",
+      "stem": "A 55-year-old woman develops seizures followed by a ventricular arrhythmia and hypotension immediately after a large-volume nerve block. Airway support and resuscitation are under way. Which therapy should be started promptly as first-line treatment of this severe systemic toxicity?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "High-dose epinephrine"
+        },
+        {
+          "label": "B",
+          "text": "Intravenous lipid emulsion"
+        },
+        {
+          "label": "C",
+          "text": "Intravenous methylene blue"
+        },
+        {
+          "label": "D",
+          "text": "Intravenous nitroglycerin"
+        },
+        {
+          "label": "E",
+          "text": "Intravenous propranolol"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "IV lipid emulsion is first-line for severe local anesthetic systemic toxicity.",
+        "whyCorrect": "IV lipid emulsion therapy should be initiated promptly in severe local anesthetic systemic toxicity. It is a first-line treatment that works by decreasing tissue binding of the local anesthetic.",
+        "whyWrongByChoice": {
+          "A": "When epinephrine is used for cardiotoxicity it is given at reduced doses from the ACLS protocol, not high doses.",
+          "C": "Methylene blue treats methemoglobinemia, not neurologic and cardiac toxicity.",
+          "D": "Nitroglycerin is a vasodilator and an oxidizing drug; it has no role here.",
+          "E": "A beta-blocker would worsen bradycardia and hypotension and is not a treatment for this toxicity."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "LAST",
+        "lipid emulsion",
+        "treatment"
+      ],
+      "topicId": "local-anesthetics",
+      "topicName": "Local Anesthetics",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-001",
+      "stem": "A 27-year-old man is brought to the emergency department after being stabbed in the back just to the left of the midline at the T8 level. MRI shows an injury confined to the left half of the spinal cord. Which of the following findings is most likely on examination?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Flaccid weakness of both legs with absent reflexes"
+        },
+        {
+          "label": "B",
+          "text": "Loss of pain and temperature sensation in the left leg"
+        },
+        {
+          "label": "C",
+          "text": "Loss of pain and temperature sensation in the right leg"
+        },
+        {
+          "label": "D",
+          "text": "Loss of vibration and position sense in the right leg"
+        },
+        {
+          "label": "E",
+          "text": "Spastic weakness of the right leg with a Babinski sign"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Hemisection (Brown-Sequard syndrome) gives ipsilateral motor and dorsal column loss with contralateral pain and temperature loss.",
+        "whyCorrect": "Spinothalamic fibers cross within the cord within one to two segments of entry, so a left hemicord lesion interrupts fibers that carry pain and temperature from the right side of the body. The corticospinal tract and dorsal columns have not yet crossed at cord level, so their deficits are on the left.",
+        "whyWrongByChoice": {
+          "A": "A hemisection spares the opposite corticospinal tract, and UMN rather than flaccid findings are expected below the lesion.",
+          "B": "Pain and temperature from the left leg ascend in the right spinothalamic tract, which is intact.",
+          "D": "Dorsal column fibers ascend ipsilaterally, so vibration and position sense are lost in the left leg, not the right.",
+          "E": "The lateral corticospinal tract crossed in the caudal medulla, so the weakness is ipsilateral (left leg)."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Brown-Sequard syndrome",
+        "spinothalamic tract",
+        "hemisection"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-002",
+      "stem": "A 68-year-old woman wakes from open repair of a descending aortic aneurysm unable to move her legs. She cannot feel a pinprick or a cold metal probe below the costal margin, and she has not been able to void. Which of the following is most likely to be intact in her feet?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Crude touch"
+        },
+        {
+          "label": "B",
+          "text": "Pain sensation"
+        },
+        {
+          "label": "C",
+          "text": "Temperature sensation"
+        },
+        {
+          "label": "D",
+          "text": "Vibration sense"
+        },
+        {
+          "label": "E",
+          "text": "Voluntary movement"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Anterior cord (anterior spinal artery) syndrome spares the dorsal columns.",
+        "whyCorrect": "Ischemia in the anterior spinal artery territory injures the anterior two-thirds of the cord: the corticospinal tracts, spinothalamic tracts and descending autonomic fibers. The dorsal columns are supplied by the posterior spinal arteries, so vibration, proprioception and fine discrimination are relatively preserved.",
+        "whyWrongByChoice": {
+          "A": "Crude touch travels with the spinothalamic system and is lost bilaterally below the lesion.",
+          "B": "Pain is carried by the spinothalamic tracts, which lie in the infarcted anterior two-thirds.",
+          "C": "Temperature is carried by the spinothalamic tracts and is lost bilaterally below the lesion.",
+          "E": "Corticospinal tract involvement produces bilateral weakness below the lesion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "anterior cord syndrome",
+        "anterior spinal artery",
+        "dorsal columns"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-003",
+      "stem": "A 44-year-old man has had 2 days of sharp, shooting pain from the low back down the back of the left leg after lifting furniture. He now has trouble starting his urinary stream. Examination shows weakness of plantar flexion that is worse on the left, absent ankle reflexes, reduced muscle tone, and numbness of the perineum. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cord syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Brown-Sequard syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Cauda equina syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Conus medullaris syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Transverse myelitis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Prominent radicular pain, LMN leg weakness, saddle anesthesia and bladder dysfunction point to cauda equina syndrome.",
+        "whyCorrect": "Compression of the lumbar and sacral nerve roots below the conus produces exclusively LMN deficits (flaccid weakness, low tone, diminished reflexes), prominent radicular pain from direct root irritation, and saddle anesthesia with bladder, bowel and sexual dysfunction from sacral root involvement.",
+        "whyWrongByChoice": {
+          "A": "Anterior cord syndrome gives bilateral UMN weakness and pain-temperature loss below a cord level, not radicular pain with areflexia.",
+          "B": "Brown-Sequard syndrome gives ipsilateral UMN weakness with contralateral pain and temperature loss.",
+          "D": "Conus medullaris syndrome has less radicular pain, more symmetric findings, and is more likely to show UMN signs.",
+          "E": "Transverse myelitis produces UMN findings with a sensory level on the trunk rather than root pain and areflexia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cauda equina syndrome",
+        "LMN signs",
+        "saddle anesthesia"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-004",
+      "stem": "A 58-year-old woman who has followed a strict vegan diet for 15 years has several months of unsteady walking and tingling feet. She sways and nearly falls when standing with her eyes closed. Leg tone is increased, and the plantar responses are extensor. Demyelination of which pair of structures best explains her findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior horns and lateral corticospinal tracts"
+        },
+        {
+          "label": "B",
+          "text": "Anterior horns and lateral spinothalamic tracts"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal columns and lateral corticospinal tracts"
+        },
+        {
+          "label": "D",
+          "text": "Dorsal columns and lateral spinothalamic tracts"
+        },
+        {
+          "label": "E",
+          "text": "Spinothalamic tracts and anterior white commissure"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Subacute combined degeneration (vitamin B12 deficiency) demyelinates the dorsal columns and lateral corticospinal tracts.",
+        "whyCorrect": "Dorsal column involvement causes loss of vibration and proprioception, sensory ataxia and a positive Romberg sign. Lateral corticospinal tract involvement adds UMN findings such as spasticity, hyperreflexia and a Babinski sign. The disorder results from vitamin B12 deficiency or its inactivation by nitrous oxide.",
+        "whyWrongByChoice": {
+          "A": "Anterior horn loss would give LMN wasting, and it would not explain the Romberg sign.",
+          "B": "Neither structure accounts for the proprioceptive loss or the UMN signs.",
+          "D": "The spinothalamic tracts are not the tracts targeted; pain and temperature loss is not the pattern.",
+          "E": "This combination describes the pain-temperature loss of a central syrinx, not her ataxia and spasticity."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "subacute combined degeneration",
+        "vitamin B12",
+        "dorsal columns"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-005",
+      "stem": "A 74-year-old man with long-standing neck stiffness trips and strikes his chin on a countertop, forcing his neck backward. He can lift both legs off the bed against resistance but can barely grip or raise his arms. Vibration sense is intact in all four limbs. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cord syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Brown-Sequard syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Central cord syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Complete spinal cord injury"
+        },
+        {
+          "label": "E",
+          "text": "Posterior cord syndrome"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Arm weakness out of proportion to leg weakness after cervical hyperextension in an older adult is central cord syndrome.",
+        "whyCorrect": "Central cord syndrome is defined clinically by disproportionately greater upper- than lower-extremity weakness, with dorsal column modalities usually relatively preserved. The traumatic form typically follows cervical hyperextension in older adults with preexisting cervical spinal stenosis.",
+        "whyWrongByChoice": {
+          "A": "Anterior cord syndrome weakens everything below the lesion bilaterally rather than selectively the arms.",
+          "B": "Brown-Sequard syndrome is a one-sided pattern with crossed sensory findings.",
+          "D": "A complete injury abolishes all movement and sensation below the level, including in the legs.",
+          "E": "Posterior cord syndrome causes isolated dorsal column loss with preserved strength."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "central cord syndrome",
+        "hyperextension",
+        "cervical stenosis"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-006",
+      "stem": "A 31-year-old woman has repeatedly burned her hands while cooking without noticing. Pinprick and cold are not felt over both arms, the shoulders, and the upper chest and back, but are felt normally over the face and legs. Light touch and joint position sense are normal throughout. MRI shows a fluid-filled cavity in the center of the cervical cord. Damage to which structure best explains the sensory loss?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior white commissure"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal columns"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal root ganglia"
+        },
+        {
+          "label": "D",
+          "text": "Lateral corticospinal tracts"
+        },
+        {
+          "label": "E",
+          "text": "Ventral horn motor neurons"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A cervical syrinx injures the crossing spinothalamic fibers in the anterior white commissure, giving bilateral upper-body pain and temperature loss.",
+        "whyCorrect": "Pain and temperature fibers cross within the cord near their level of entry. A centrally placed syrinx interrupts these crossing fibers at the involved segments only, producing bilateral loss over the upper extremities and upper trunk, front and back, while the already-crossed fibers from the legs and the dorsal columns are spared.",
+        "whyWrongByChoice": {
+          "B": "Dorsal column damage would impair vibration and position sense, which are normal here.",
+          "C": "Ganglion damage would remove all modalities in the affected dermatomes, including light touch.",
+          "D": "The corticospinal tracts are motor; their injury would not produce a dissociated sensory loss.",
+          "E": "These neurons explain the arm weakness of a syrinx, not the pain and temperature loss."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "syringomyelia",
+        "anterior white commissure",
+        "central cord syndrome"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu25-007",
+      "stem": "A 70-year-old retired carpenter has had 8 months of increasing trouble buttoning shirts and a stiff, unsteady gait. He has mild neck pain. Examination shows brisk knee reflexes, increased tone in the legs, and bilateral extensor plantar responses. Sensation is reduced in the fingertips of both hands. Which of the following is the most likely site of the lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cauda equina nerve roots"
+        },
+        {
+          "label": "B",
+          "text": "Cervical spinal cord"
+        },
+        {
+          "label": "C",
+          "text": "Conus medullaris"
+        },
+        {
+          "label": "D",
+          "text": "Lumbar nerve roots"
+        },
+        {
+          "label": "E",
+          "text": "Peripheral nerves of the hands"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Hand clumsiness plus gait impairment with UMN signs in the legs indicates compressive myelopathy from cervical spinal stenosis.",
+        "whyCorrect": "Cervical spinal stenosis compresses the cord itself. Involvement of descending motor pathways causes UMN findings below the level, upper-extremity involvement causes loss of fine motor control and hand clumsiness, and lower-extremity involvement impairs gait; sensory pathways and neck pain may also be involved.",
+        "whyWrongByChoice": {
+          "A": "Cauda equina compression produces LMN findings in the legs and cannot affect the hands.",
+          "C": "A conus lesion affects sacral function and the legs, not hand dexterity.",
+          "D": "Root compression gives LMN signs with diminished reflexes, not spasticity and Babinski signs.",
+          "E": "A neuropathy would not explain leg spasticity, hyperreflexia and extensor plantar responses."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cervical spinal stenosis",
+        "compressive myelopathy",
+        "UMN signs"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu25-008",
+      "stem": "A 69-year-old woman has buttock and calf pain with numbness whenever she stands in line or walks through a store. The symptoms ease within minutes when she sits or leans forward over a shopping cart, and she can ride a stationary bicycle without difficulty. Pedal pulses are full. Which of the following best explains why bending forward relieves her symptoms?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It improves arterial inflow to the lower limbs"
+        },
+        {
+          "label": "B",
+          "text": "It increases the space available for the nerve roots"
+        },
+        {
+          "label": "C",
+          "text": "It reduces the oxygen demand of the calf muscles"
+        },
+        {
+          "label": "D",
+          "text": "It relaxes spastic muscles of the lower back"
+        },
+        {
+          "label": "E",
+          "text": "It unloads the degenerated joints of the hips"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Neurogenic claudication of lumbar stenosis is posture dependent: extension narrows the canal, flexion opens it.",
+        "whyCorrect": "Standing or walking extends the lumbar spine and further narrows the canal, provoking pain, numbness or weakness in the buttocks or legs. Sitting or bending forward increases the room for the nerve roots. This postural dependence separates it from vascular claudication, which is triggered mainly by exertion.",
+        "whyWrongByChoice": {
+          "A": "Posture does not change arterial inflow; vascular claudication depends on exertion, and her pulses are full.",
+          "C": "Symptoms occur with standing alone and not with cycling, so muscle oxygen demand is not the trigger.",
+          "D": "Cauda equina compression gives LMN findings; spasticity is not the mechanism of her pain.",
+          "E": "Hip disease would not give posture-dependent numbness relieved by lumbar flexion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lumbar spinal stenosis",
+        "neurogenic claudication"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu25-009",
+      "stem": "A 22-year-old man is evaluated 3 hours after a motorcycle crash that caused a T4 fracture-dislocation. He has no movement or sensation below the nipple line. Both legs are limp, and the knee and ankle reflexes are absent. If the cord injury is complete, which of the following findings is most likely in his legs 2 months from now?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fasciculations with progressive atrophy and absent reflexes"
+        },
+        {
+          "label": "B",
+          "text": "Flaccid tone with absent reflexes and flexor plantar responses"
+        },
+        {
+          "label": "C",
+          "text": "Increased tone with brisk reflexes and extensor plantar responses"
+        },
+        {
+          "label": "D",
+          "text": "Normal tone with normal reflexes and returning voluntary movement"
+        },
+        {
+          "label": "E",
+          "text": "Rigidity with a resting tremor and normal plantar responses"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Spinal shock (flaccid, areflexic) gives way to UMN signs below a complete cord lesion.",
+        "whyCorrect": "Immediately after a complete injury, spinal shock may cause flaccid paralysis and absent reflexes below the lesion. As spinal shock resolves, the expected UMN picture of spasticity and hyperreflexia emerges, while voluntary movement and sensation remain absent.",
+        "whyWrongByChoice": {
+          "A": "This is an LMN picture; the anterior horn cells of the lumbar cord are below the injury and intact.",
+          "B": "Flaccid areflexia is the early spinal-shock phase and does not persist.",
+          "D": "A complete injury disrupts all descending motor pathways, so voluntary movement does not return.",
+          "E": "Rigidity and resting tremor are not consequences of cord transection."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "complete spinal cord injury",
+        "spinal shock",
+        "UMN signs"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu25-010",
+      "stem": "A 36-year-old woman falls from a ladder and sustains an L1 burst fracture. She has low back pain, cannot sense bladder fullness, and has symmetric numbness of the perineum and inner buttocks. Leg strength is nearly normal, she has no radiating leg pain, and the ankle reflexes are brisk with extensor plantar responses. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cord syndrome"
+        },
+        {
+          "label": "B",
+          "text": "Brown-Sequard syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Cauda equina syndrome"
+        },
+        {
+          "label": "D",
+          "text": "Central cord syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Conus medullaris syndrome"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Early sphincter dysfunction, symmetric saddle anesthesia, little radicular pain and UMN signs after a thoracolumbar fracture indicate conus medullaris syndrome.",
+        "whyCorrect": "The conus contains the sacral cord segments that control bladder, bowel and sexual function, so these fail early. Back pain and symmetric saddle anesthesia are characteristic, and because cord pathways are involved, UMN findings are more likely than in cauda equina syndrome. Thoracolumbar fractures and herniated discs are the classic causes.",
+        "whyWrongByChoice": {
+          "A": "Anterior cord syndrome causes bilateral paralysis with pain-temperature loss below a level, not isolated saddle findings.",
+          "B": "A hemicord lesion gives one-sided weakness with crossed pain-temperature loss.",
+          "C": "Cauda equina syndrome is a root lesion: exclusively LMN signs and more prominent radicular pain.",
+          "D": "Central cord syndrome is a cervical pattern with arm weakness exceeding leg weakness."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "conus medullaris syndrome",
+        "saddle anesthesia",
+        "UMN vs LMN"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu25-011",
+      "stem": "A 29-year-old woman develops leg weakness over 36 hours, with a tight band-like sensation around her chest and inability to urinate. She has bilateral leg weakness with brisk reflexes and reduced sensation below T6. Spinal MRI shows no compressive lesion but an intrinsic signal abnormality spanning two cord segments. Cerebrospinal fluid has an increased white blood cell count and elevated protein. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Epidural abscess"
+        },
+        {
+          "label": "B",
+          "text": "Posterior cord syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Subacute combined degeneration"
+        },
+        {
+          "label": "D",
+          "text": "Syringomyelia"
+        },
+        {
+          "label": "E",
+          "text": "Transverse myelitis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Acute or subacute bilateral motor, sensory-level and sphincter dysfunction with inflammatory CSF and no compression is transverse myelitis.",
+        "whyCorrect": "Transverse myelitis is an inflammatory cord disorder evolving over hours to days with bilateral UMN weakness, a definable sensory level, bladder or bowel dysfunction, and sometimes back pain or a band-like truncal sensation. MRI is essential to exclude compression, and CSF may show increased white cells and elevated protein.",
+        "whyWrongByChoice": {
+          "A": "An abscess is a compressive lesion, which MRI has excluded.",
+          "B": "Posterior cord syndrome spares motor function and does not produce this inflammatory picture.",
+          "C": "B12-related degeneration is a slower tract disorder without a sharp sensory level or inflammatory CSF.",
+          "D": "A syrinx is a chronic fluid-filled cavity giving arm weakness and upper-body pain-temperature loss."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "transverse myelitis",
+        "sensory level",
+        "CSF"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu25-012",
+      "stem": "A 52-year-old man who injects drugs has had 4 days of fever and severe pain in the middle of his back. Since yesterday his legs have become progressively weak, and he has had difficulty urinating. Examination shows bilateral leg weakness and brisk knee reflexes. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Electromyography with nerve conduction studies"
+        },
+        {
+          "label": "B",
+          "text": "Physical therapy with reassessment in 2 weeks"
+        },
+        {
+          "label": "C",
+          "text": "Plain radiographs with outpatient follow-up"
+        },
+        {
+          "label": "D",
+          "text": "Serum vitamin B12 and methylmalonic acid levels"
+        },
+        {
+          "label": "E",
+          "text": "Urgent MRI of the spine"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Acute or progressive deficits suggesting cord compression need urgent MRI because ongoing compression causes irreversible injury.",
+        "whyCorrect": "A spinal epidural abscess can cause rapidly progressive compression over days. MRI is the imaging modality for suspected cord compression because it shows the location, extent and cause, and management (surgical decompression, antimicrobial therapy) depends on prompt diagnosis.",
+        "whyWrongByChoice": {
+          "A": "This tests peripheral nerve and muscle and would delay diagnosis of a cord lesion.",
+          "B": "Progressive weakness with bladder involvement cannot be observed for weeks.",
+          "C": "Radiographs do not show the cord or epidural space, and delay risks permanent deficits.",
+          "D": "A metabolic myelopathy does not present with fever, back pain and deficits evolving over a day."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "epidural abscess",
+        "compressive myelopathy",
+        "MRI"
+      ],
+      "topicId": "spinal-cord-lesions",
+      "topicName": "Spinal Cord Lesions",
+      "tier": "core"
+    }
+  ]
+}

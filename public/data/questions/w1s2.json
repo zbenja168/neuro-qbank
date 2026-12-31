@@ -1,0 +1,2274 @@
+{
+  "categoryId": "w1s2",
+  "categoryName": "Session 2",
+  "questions": [
+    {
+      "id": "nu06-001",
+      "stem": "A 71-year-old woman has prolonged, profound hypotension during emergency repair of a ruptured aortic aneurysm. She never regains consciousness and dies 20 hours later. Sections of the cerebral cortex are examined at autopsy. Which of the following microscopic findings is the earliest marker of the irreversible injury most likely present?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Flame-shaped basophilic inclusions within neuronal cytoplasm"
+        },
+        {
+          "label": "B",
+          "text": "Globular eosinophilic protein deposits in long-standing gliosis"
+        },
+        {
+          "label": "C",
+          "text": "Plump GFAP-positive cells with abundant bright pink cytoplasm"
+        },
+        {
+          "label": "D",
+          "text": "Shrunken cell bodies with pyknotic nuclei and pink cytoplasm"
+        },
+        {
+          "label": "E",
+          "text": "Small clusters of rod-shaped cells with elongated dark nuclei"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The red neuron is the earliest marker of acute, irreversible neuronal injury.",
+        "whyCorrect": "Global hypoxia/ischemia produces red neurons: shrinkage of the cell body and nucleus (pyknosis), disappearance of the nucleolus, loss of Nissl substance, and pronounced cytoplasmic eosinophilia. The lecture names this the earliest marker of acute, irreversible neuronal injury.",
+        "whyWrongByChoice": {
+          "A": "These are tau tangles, an abnormal protein accumulation of Alzheimer disease and other neurodegenerative diseases.",
+          "B": "These are Rosenthal fibers, which need long-standing reactive gliosis or a slow-growing neoplasm, not hours.",
+          "C": "This describes gemistocytic astrocytes, a reactive astrocyte morphology, not the earliest neuronal marker of irreversible injury.",
+          "E": "These are microglial nodules, an inflammatory pattern typical of certain viral infections."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "red neuron",
+        "hypoxia/ischemia",
+        "neuronal injury"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu06-002",
+      "stem": "A 49-year-old man is resuscitated after 12 minutes of pulseless ventricular fibrillation and dies 2 days later without waking. The neuropathologist wants to sample a cell population that is especially sensitive to this insult in order to look for red neurons. Which of the following is the best target?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Granular neurons of the cerebellar cortex"
+        },
+        {
+          "label": "B",
+          "text": "Granular neurons of the dentate gyrus"
+        },
+        {
+          "label": "C",
+          "text": "Motor neurons of the spinal cord"
+        },
+        {
+          "label": "D",
+          "text": "Pyramidal neurons of hippocampal CA1"
+        },
+        {
+          "label": "E",
+          "text": "Sensory neurons of the dorsal root ganglia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Hippocampal CA1 pyramidal neurons, cortical pyramidal neurons and Purkinje cells are especially sensitive to global hypoxia/ischemia.",
+        "whyCorrect": "All neurons are vulnerable to hypoxic/ischemic injury, but pyramidal neurons of the hippocampus (especially the CA1 region) and cerebral cortex, and the Purkinje cell layer of the cerebellum, are especially sensitive and are the useful places to look for red neurons.",
+        "whyWrongByChoice": {
+          "A": "In the cerebellum it is the Purkinje cell layer, not the granular layer, that is especially sensitive.",
+          "B": "Granular neurons are not among the especially sensitive populations the lecture lists; the pyramidal neurons of CA1 are.",
+          "C": "Spinal motor neurons are multipolar neurons but are not listed among the especially sensitive populations.",
+          "E": "These peripheral pseudounipolar neurons are not the populations singled out for global cerebral ischemia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "selective vulnerability",
+        "CA1",
+        "global ischemia"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-003",
+      "stem": "A 60-year-old man dies 3 months after a small cortical stroke. Tissue bordering the lesion shows star-shaped cells that are both more numerous and larger than normal, with long stellate processes highlighted by a GFAP immunostain. Which of the following best names this tissue response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Demyelinating plaque"
+        },
+        {
+          "label": "B",
+          "text": "Microglial nodule formation"
+        },
+        {
+          "label": "C",
+          "text": "Neuronophagia"
+        },
+        {
+          "label": "D",
+          "text": "Reactive gliosis"
+        },
+        {
+          "label": "E",
+          "text": "Wallerian degeneration"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Reactive gliosis, hyperplasia and hypertrophy of astrocytes, is the most important recognizable marker of CNS injury.",
+        "whyCorrect": "Gliosis is defined as an increase in both the number (hyperplasia) and size (hypertrophy) of astrocytes. GFAP highlights the enlarged cells and the extension of their stellate processes.",
+        "whyWrongByChoice": {
+          "A": "A plaque is an area of myelin loss shown by absent Luxol Fast Blue staining, as in multiple sclerosis.",
+          "B": "Microglial nodules are small aggregates of activated microglia, typical of certain viral infections.",
+          "C": "Neuronophagia is microglia surrounding and phagocytizing a dying neuronal cell body, not an astrocytic change.",
+          "E": "This is degeneration of the distal axon after a peripheral nerve axon is cut."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "reactive gliosis",
+        "astrocytes",
+        "GFAP"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu06-004",
+      "stem": "A researcher compares the myelin-forming cell of a spinal nerve with the myelin-forming cell of spinal cord white matter. Which of the following features is characteristic of the cell found in the spinal nerve?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It derives from the monocyte/macrophage lineage"
+        },
+        {
+          "label": "B",
+          "text": "It is supported by GFAP intermediate filaments"
+        },
+        {
+          "label": "C",
+          "text": "It lines the central canal and may bear cilia"
+        },
+        {
+          "label": "D",
+          "text": "It myelinates one segment of a single axon"
+        },
+        {
+          "label": "E",
+          "text": "It myelinates segments of several axons"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Schwann cells myelinate one segment of one PNS axon; oligodendrocytes myelinate multiple CNS axons.",
+        "whyCorrect": "In the PNS myelin is produced by Schwann cells, each of which wraps only one segment of one axon. Oligodendrocytes, the CNS myelin-forming cells, extend processes that blanket multiple axons.",
+        "whyWrongByChoice": {
+          "A": "That is the origin of microglia; Schwann cells derive from the neural crest.",
+          "B": "GFAP maintains the structure of astrocytes, which do not make myelin.",
+          "C": "That describes ependymal cells of the CNS.",
+          "E": "This is the oligodendrocyte of the CNS, whose processes form a blanket around multiple axons."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "Schwann cell",
+        "oligodendrocyte",
+        "myelin"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu06-005",
+      "stem": "A 27-year-old man sustains a deep forearm laceration that completely transects the median nerve. During repair 2 weeks later, a sample is taken from the nerve segment distal to the cut. Which of the following findings is most likely in this sample?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Enlarged satellite cells around neuronal cell bodies"
+        },
+        {
+          "label": "B",
+          "text": "Fragmented axons with myelin ovoids and macrophages"
+        },
+        {
+          "label": "C",
+          "text": "Haphazard nerve bundles embedded in dense collagen"
+        },
+        {
+          "label": "D",
+          "text": "Intact axons with selective loss of myelin sheaths"
+        },
+        {
+          "label": "E",
+          "text": "Shrunken eosinophilic cell bodies with pyknotic nuclei"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Wallerian degeneration: the axon distal to a transection fragments, its myelin breaks into ovoids, and macrophages clear the debris.",
+        "whyCorrect": "Portions of the axon distal to the transection are disconnected from the cell body and degenerate. The distal axons fragment, the myelin sheaths break into spherical myelin ovoids, and macrophages then remove axonal and myelin debris.",
+        "whyWrongByChoice": {
+          "A": "Satellite cells and neuronal cell bodies are found in ganglia, not in a forearm nerve trunk.",
+          "C": "This is a traumatic neuroma, which forms at the injury site when regrowth fails to reach the distal end.",
+          "D": "Axon retention with myelin loss is demyelination (as in an MS plaque), not the result of cutting the axon.",
+          "E": "These are red neurons, a change of neuronal cell bodies after hypoxia/ischemia or hypoglycemia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Wallerian degeneration",
+        "myelin ovoids",
+        "peripheral nerve injury"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu06-006",
+      "stem": "A 44-year-old woman has a firm, exquisitely tender nodule at the stump of a below-knee amputation performed 8 months ago. Excision shows a haphazard proliferation of small nerve bundles embedded in dense, reactive collagen. Which of the following best explains this lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Astrocytic scar formation walling off necrotic tissue"
+        },
+        {
+          "label": "B",
+          "text": "Autoimmune destruction of the peripheral myelin sheaths"
+        },
+        {
+          "label": "C",
+          "text": "Benign neoplasm arising from perineurial connective tissue"
+        },
+        {
+          "label": "D",
+          "text": "Disorganized axonal regrowth after failed reapproximation"
+        },
+        {
+          "label": "E",
+          "text": "Malignant neoplasm arising from peripheral Schwann cells"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A traumatic neuroma is a non-neoplastic pseudotumor of axons and Schwann cells that forms when regenerating nerve ends fail to meet.",
+        "whyCorrect": "If the transected nerve ends are not approximated, the sprouting axonal processes and associated Schwann cells form a haphazard pseudotumor, the traumatic neuroma, which presents as a painful nodule after nerve injury. It is disorganized growth and repair, not a true neoplasm.",
+        "whyWrongByChoice": {
+          "A": "Glial scars are a CNS response made by astrocytes, which are absent from peripheral nerve.",
+          "B": "Demyelination does not produce a haphazard mass of nerve bundles after an amputation.",
+          "C": "The lesion is a reactive pseudotumor of axons and Schwann cells, not a neoplasm of the sheath.",
+          "E": "Traumatic neuromas are explicitly not true neoplasms."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "traumatic neuroma",
+        "regeneration",
+        "pseudotumor"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu06-007",
+      "stem": "A 45-year-old man dies of encephalitis during a summer outbreak of a mosquito-borne arbovirus. Brain sections show small focal aggregates of cells with thin, elongated, dark nuclei next to areas of micro-necrosis. The cells forming these aggregates share their origin with which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "GFAP-positive stellate glia"
+        },
+        {
+          "label": "B",
+          "text": "Monocytes and macrophages"
+        },
+        {
+          "label": "C",
+          "text": "Myelin-forming glia of white matter"
+        },
+        {
+          "label": "D",
+          "text": "Neural crest-derived Schwann cells"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular lining epithelium"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Microglia are phagocytic, antigen-presenting cells of monocyte/macrophage origin; microglial nodules typify certain viral infections.",
+        "whyCorrect": "The aggregates are microglial nodules, a common inflammatory pattern in response to viral infections such as arboviruses. Microglia are small phagocytic cells of monocyte/macrophage origin that develop elongated nuclei when activated.",
+        "whyWrongByChoice": {
+          "A": "Astrocytes respond with gliosis; the rod-like cells with elongated dark nuclei are microglia.",
+          "C": "Oligodendrocytes have round nuclei with perinuclear halos and are not phagocytic.",
+          "D": "Neural crest gives rise to Schwann cells of the PNS, not to microglia.",
+          "E": "Ependymal cells line the ventricles; they do not form these inflammatory aggregates."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "microglia",
+        "microglial nodule",
+        "viral encephalitis"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-008",
+      "stem": "A 19-year-old college student dies of acute bacterial meningitis. At autopsy, a thick white membrane is peeled away with forceps, revealing yellow-green pus over the surface of the brain. In which of the following locations has the exudate accumulated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Central canal of the cord"
+        },
+        {
+          "label": "B",
+          "text": "Deep to the pia mater"
+        },
+        {
+          "label": "C",
+          "text": "Dural venous sinuses"
+        },
+        {
+          "label": "D",
+          "text": "Subarachnoid space"
+        },
+        {
+          "label": "E",
+          "text": "Within the neuropil"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "In purulent meningitis pus fills the subarachnoid space, the CSF-containing cavity around the arachnoid trabeculae.",
+        "whyCorrect": "The arachnoid mater has loosely arranged trabeculae, and CSF is contained in the sponge-like cavity around them, the subarachnoid space. Acute purulent meningitis shows yellow-green discoloration of this pus-filled space beneath the thick, white dura mater.",
+        "whyWrongByChoice": {
+          "A": "The central canal is lined by ependymal cells and is not where the surface exudate sits.",
+          "B": "The pia adheres closely to the CNS surface and separates CNS tissue from the CSF space above it.",
+          "C": "These blood-filled channels lie within the dura mater and hold venous blood, not the exudate.",
+          "E": "Neuropil is the web of neuronal and glial processes inside the parenchyma, not a meningeal space."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "meningitis",
+        "subarachnoid space",
+        "meninges"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-009",
+      "stem": "A 34-year-old woman undergoes resection of a brain cyst that has been stable for years. The compressed tissue around it contains no tumor but shows numerous brightly eosinophilic, globular protein deposits inside GFAP-positive cells. These deposits are also a classic histologic clue to which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alzheimer disease"
+        },
+        {
+          "label": "B",
+          "text": "Arboviral encephalitis"
+        },
+        {
+          "label": "C",
+          "text": "Multiple sclerosis"
+        },
+        {
+          "label": "D",
+          "text": "Pilocytic astrocytoma"
+        },
+        {
+          "label": "E",
+          "text": "Traumatic neuroma"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Rosenthal fibers occur in long-standing reactive gliosis and are a classic clue to slow-growing neoplasms such as pilocytic astrocytoma.",
+        "whyCorrect": "Rosenthal fibers are intracellular protein accumulations seen as globular deposits in long-standing reactive gliosis. Although they occur in non-neoplastic gliosis, they are also a classic histologic clue in slow-growing CNS neoplasms such as pilocytic astrocytoma.",
+        "whyWrongByChoice": {
+          "A": "Alzheimer disease shows tau tangles: slightly basophilic, flame-like accumulations inside neurons.",
+          "B": "Viral encephalitis is typified by microglial nodules.",
+          "C": "MS plaques are defined by myelin loss on Luxol Fast Blue with retained axons.",
+          "E": "This is a haphazard proliferation of peripheral nerve bundles in collagen, with no such deposits."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "Rosenthal fibers",
+        "pilocytic astrocytoma",
+        "gliosis"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-010",
+      "stem": "A 31-year-old woman who had two episodes of neurologic deficits affecting different body regions, months apart, dies in a motor vehicle collision. Her brain contains irregular gray-tan lesions that show no blue staining with Luxol Fast Blue. Which of the following additional findings would best support her underlying disease rather than an old infarct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Destruction of myelin and nerve fibers alike"
+        },
+        {
+          "label": "B",
+          "text": "Flame-shaped tau tangles in the lesion"
+        },
+        {
+          "label": "C",
+          "text": "Myelin ovoids in digestion chambers"
+        },
+        {
+          "label": "D",
+          "text": "Preserved axons within the lesion"
+        },
+        {
+          "label": "E",
+          "text": "Red neurons at the lesion edge"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Demyelination (MS plaque) loses myelin but retains axons; necrosis or infarct destroys both.",
+        "whyCorrect": "Multiple sclerosis is an autoimmune demyelinating disorder with episodes separated in time and space. Loss of Luxol Fast Blue staining shows the myelin loss, and proving retention of axons supports demyelination over necrosis or infarct, which destroys both myelin and axons.",
+        "whyWrongByChoice": {
+          "A": "Loss of both is what necrosis or infarct shows, the alternative being excluded.",
+          "B": "Tau tangles mark Alzheimer disease and other neurodegenerative diseases, not MS plaques.",
+          "C": "These belong to Wallerian degeneration of a peripheral nerve after axonal transection.",
+          "E": "Red neurons indicate acute hypoxic/ischemic or hypoglycemic neuronal injury."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "multiple sclerosis",
+        "Luxol Fast Blue",
+        "demyelination"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-011",
+      "stem": "A hand surgeon repairing a lacerated ulnar nerve identifies the connective tissue sheath that surrounds each group of axons, with their Schwann cells, and bundles the group into a fascicle. Which of the following layers is this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arachnoid mater"
+        },
+        {
+          "label": "B",
+          "text": "Endoneurium"
+        },
+        {
+          "label": "C",
+          "text": "Epineurium"
+        },
+        {
+          "label": "D",
+          "text": "Perineurium"
+        },
+        {
+          "label": "E",
+          "text": "Pia mater"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Perineurium is the intermediate layer that bundles axons, Schwann cells and endoneurium into fascicles.",
+        "whyCorrect": "Large peripheral nerves have three connective tissue layers. The perineurium is the intermediate layer surrounding groups of axons with their Schwann cells and endoneurium, bundling them into fascicles.",
+        "whyWrongByChoice": {
+          "A": "Arachnoid mater is a meningeal layer of delicate trabeculae around the CNS.",
+          "B": "Endoneurium is the thin layer immediately around individual Schwann cells.",
+          "C": "Epineurium is the most superficial dense coat that fills the space between fascicles.",
+          "E": "Pia mater is the innermost meningeal layer on the CNS surface, not a nerve sheath."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "perineurium",
+        "peripheral nerve",
+        "connective tissue layers"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu06-012",
+      "stem": "A 52-year-old woman with burning pain in a band around the trunk undergoes biopsy of a dorsal root ganglion. Each large ganglion cell is closely surrounded by a thin sheath of small cells. Which of the following is a function of the cells forming this sheath?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Laying down the interstitial connective tissue fibers"
+        },
+        {
+          "label": "B",
+          "text": "Myelinating one segment of a single peripheral axon"
+        },
+        {
+          "label": "C",
+          "text": "Presenting antigen and phagocytosing dying neurons"
+        },
+        {
+          "label": "D",
+          "text": "Regulating the microenvironment of the neuronal soma"
+        },
+        {
+          "label": "E",
+          "text": "Secreting and ultrafiltering the cerebrospinal fluid"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Satellite cells are PNS glia that ensheath neuronal cell bodies in ganglia, insulating, nourishing and regulating their microenvironment.",
+        "whyCorrect": "Satellite cells form thin cellular sheaths around neuronal cell bodies in peripheral ganglia. They provide trophic support and insulate, nourish and regulate the microenvironment of the cell body.",
+        "whyWrongByChoice": {
+          "A": "Fibroblasts are interspersed in the connective tissue of the ganglion rather than forming the sheath.",
+          "B": "That is the Schwann cell, which tends to axons and is not a significant population within ganglia.",
+          "C": "That describes microglia, which are CNS cells.",
+          "E": "That is the role of the modified ependymal cells of the choroid plexus."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "satellite cells",
+        "peripheral ganglion",
+        "PNS glia"
+      ],
+      "topicId": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+      "topicName": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-001",
+      "stem": "A 32-year-old man has an MRI showing inflammatory demyelinating plaques in the cerebral white matter and the spinal cord. Which cell normally forms the sheath that is damaged in these plaques?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Astrocyte"
+        },
+        {
+          "label": "B",
+          "text": "Microglial cell"
+        },
+        {
+          "label": "C",
+          "text": "Oligodendrocyte"
+        },
+        {
+          "label": "D",
+          "text": "Satellite cell"
+        },
+        {
+          "label": "E",
+          "text": "Schwann cell"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Oligodendrocytes form myelin in the central nervous system.",
+        "whyCorrect": "The brain and spinal cord are central nervous system tissue, where myelin is formed by oligodendrocytes. Schwann cells do the same job only in the peripheral nervous system.",
+        "whyWrongByChoice": {
+          "A": "Astrocytes are not the myelin-forming cells of the central nervous system.",
+          "B": "Microglial cells do not form myelin.",
+          "D": "Satellite cells do not form central myelin; the lecture assigns that role to oligodendrocytes.",
+          "E": "Schwann cells form myelin around peripheral axons, not axons in the brain and spinal cord."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "myelin",
+        "glia",
+        "CNS"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-002",
+      "stem": "Two unmyelinated axons are identical except that one has twice the diameter of the other. Which property of the wider axon best explains its faster action potential conduction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Higher density of Na+ channels at each node"
+        },
+        {
+          "label": "B",
+          "text": "Higher effective capacitance of its membrane"
+        },
+        {
+          "label": "C",
+          "text": "Lower internal resistance to longitudinal current"
+        },
+        {
+          "label": "D",
+          "text": "Lower membrane resistance along the entire axon length"
+        },
+        {
+          "label": "E",
+          "text": "Shorter spacing between its nodes of Ranvier"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "A larger axon diameter lowers internal resistance, so more local current spreads downstream.",
+        "whyCorrect": "A wider axon gives current a larger cross-sectional area of axoplasm to flow through, which decreases internal resistance. More local current spreads longitudinally, downstream membrane depolarizes sooner, and conduction is faster.",
+        "whyWrongByChoice": {
+          "A": "These axons are unmyelinated and have no nodes; diameter acts through axoplasmic resistance.",
+          "B": "A higher membrane capacitance means more charge is needed to change the voltage, which slows conduction.",
+          "D": "A lower membrane resistance would let more current leak out and would slow conduction.",
+          "E": "Unmyelinated axons have no nodes of Ranvier."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "axon diameter",
+        "conduction velocity",
+        "internal resistance"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu07-003",
+      "stem": "In a culture dish, a glial cell wraps a previously bare segment of axon in a compact multilayered sheath. Compared with before wrapping, how have the passive electrical properties of that segment's membrane changed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Resistance decreased; effective capacitance decreased"
+        },
+        {
+          "label": "B",
+          "text": "Resistance decreased; effective capacitance increased"
+        },
+        {
+          "label": "C",
+          "text": "Resistance increased; effective capacitance decreased"
+        },
+        {
+          "label": "D",
+          "text": "Resistance increased; effective capacitance increased"
+        },
+        {
+          "label": "E",
+          "text": "Resistance unchanged; effective capacitance increased"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Myelin raises membrane resistance and lowers effective membrane capacitance.",
+        "whyCorrect": "Myelin electrically insulates the internodal membrane, which increases membrane resistance and reduces loss of local current. It also reduces effective membrane capacitance, so less charge is needed to change the membrane potential. Both effects speed conduction.",
+        "whyWrongByChoice": {
+          "A": "Myelin increases, not decreases, membrane resistance.",
+          "B": "This pair describes demyelination, the reverse of what the sheath does.",
+          "D": "Resistance does rise, but capacitance falls rather than rises.",
+          "E": "Myelin changes both properties: resistance rises and capacitance falls."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "myelin",
+        "membrane resistance",
+        "capacitance"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu07-004",
+      "stem": "An action potential travels along a myelinated peripheral axon. A microelectrode sits in the middle of a sheath-covered segment, halfway between two gaps in the myelin. Which event carries the signal past the electrode?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ionic current conducted through the myelin layers"
+        },
+        {
+          "label": "B",
+          "text": "Outward K+ current that repolarizes the membrane"
+        },
+        {
+          "label": "C",
+          "text": "Passive spread of local current in the axoplasm"
+        },
+        {
+          "label": "D",
+          "text": "Regenerative opening of clustered Na+ channels"
+        },
+        {
+          "label": "E",
+          "text": "Sequential firing of adjacent membrane patches"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Across an internode the signal moves as passive local current; it is not regenerated there.",
+        "whyCorrect": "In a myelinated axon, local current from an active node spreads passively through the axoplasm across the internode. Myelin limits current loss and reduces capacitance, so the voltage change reaches the next node, where the action potential is regenerated.",
+        "whyWrongByChoice": {
+          "A": "Myelin insulates the membrane; it does not carry ionic current.",
+          "B": "K+ efflux repolarizes membrane behind the active region and does not carry the signal forward.",
+          "D": "Regeneration by clustered Na+ channels happens at the nodes, not in the middle of an internode.",
+          "E": "Regeneration at each adjacent patch describes an unmyelinated axon."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "saltatory conduction",
+        "internode",
+        "passive current"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu07-005",
+      "stem": "A myelinated axon is stained with a fluorescent antibody against voltage-gated Na+ channels. Where along the axon is the fluorescence most intense?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Along the full length of each internode"
+        },
+        {
+          "label": "B",
+          "text": "At the nodes of Ranvier between sheaths"
+        },
+        {
+          "label": "C",
+          "text": "Evenly along the entire axonal membrane"
+        },
+        {
+          "label": "D",
+          "text": "In the cell body of the myelinating cell"
+        },
+        {
+          "label": "E",
+          "text": "Within the outer layers of the myelin sheath"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Voltage-gated Na+ channels are concentrated at nodes of Ranvier.",
+        "whyCorrect": "Voltage-gated Na+ channels are concentrated at the nodes of Ranvier. When passive current depolarizes a node to threshold, these channels open and regenerate the action potential.",
+        "whyWrongByChoice": {
+          "A": "The action potential is not regenerated within the internode; the channels are clustered at nodes.",
+          "C": "An even distribution is not what a myelinated axon shows; the channels are concentrated at nodes.",
+          "D": "The channels that regenerate the impulse are in the axonal membrane, not the glial cell body.",
+          "E": "Myelin is an insulator and is not where the axon's Na+ channels sit."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "nodes of Ranvier",
+        "sodium channels"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu07-006",
+      "stem": "Before a fingertip laceration is repaired, a local anesthetic is injected around the digital nerves at the base of the finger. A pinprick at the fingertip is then not felt. Which statement best describes signaling in the sensory axons at this moment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Endings no longer transduce the stimulus into any signal"
+        },
+        {
+          "label": "B",
+          "text": "Endings still respond, but impulses die at the treated segment"
+        },
+        {
+          "label": "C",
+          "text": "Impulses are regenerated but travel back to the fingertip"
+        },
+        {
+          "label": "D",
+          "text": "Impulses cross the treated segment at a slower velocity"
+        },
+        {
+          "label": "E",
+          "text": "Impulses reach the spinal cord, but synapses there are blocked"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A local anesthetic stops propagation at the treated region; signaling on the stimulus side stays intact.",
+        "whyCorrect": "A local anesthetic reduces the availability of voltage-gated Na+ channels in nearby axons. The treated membrane cannot generate enough inward Na+ current to bring the next region to threshold, so the action potential fails there. Sensory transduction and electrical signaling on the stimulus side may remain intact.",
+        "whyWrongByChoice": {
+          "A": "Transduction at the endings is on the stimulus side of the block and may remain intact.",
+          "C": "The impulse fails to be regenerated at the treated membrane; it is not redirected.",
+          "D": "Sensation is lost because propagation fails at the treated segment, not because it is merely slowed.",
+          "E": "The failure is in the axon at the injected region, so impulses never reach the central nervous system normally."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "local anesthetic",
+        "sodium channels",
+        "propagation failure"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-007",
+      "stem": "A 41-year-old man has partial demyelination of a peripheral nerve. On a nerve conduction study, the muscle response has normal size but appears later than expected after the stimulus. Which change best explains the late response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Failure of affected nodes to reach threshold"
+        },
+        {
+          "label": "B",
+          "text": "Higher internal resistance of the axoplasm"
+        },
+        {
+          "label": "C",
+          "text": "Loss of Na+ channels from the affected nodes"
+        },
+        {
+          "label": "D",
+          "text": "Slower depolarization of each node to threshold"
+        },
+        {
+          "label": "E",
+          "text": "Smaller action potentials at each affected node"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Partial demyelination delays the charging of each node, so conduction is slowed but continues.",
+        "whyCorrect": "Loss of myelin lowers internodal membrane resistance and raises effective capacitance, which reduces the speed and distance of current spread toward the next node. If enough current still arrives, the node reaches threshold late and the action potential is regenerated after a delay.",
+        "whyWrongByChoice": {
+          "A": "Failure to reach threshold is conduction block, which would abolish rather than delay the response.",
+          "B": "Demyelination changes membrane resistance and capacitance, not the resistance of the axoplasm.",
+          "C": "The lecture attributes slowing to current leak and capacitance, not to loss of nodal channels.",
+          "E": "The action potential at each successfully activated node remains fully regenerative."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "demyelination",
+        "conduction slowing"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-008",
+      "stem": "In a healthy myelinated axon, the local current arriving at each node is several times larger than the minimum needed to trigger an action potential there. What is this margin of excess current called?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Absolute refractory period"
+        },
+        {
+          "label": "B",
+          "text": "Conduction safety factor"
+        },
+        {
+          "label": "C",
+          "text": "Membrane length constant"
+        },
+        {
+          "label": "D",
+          "text": "Membrane time constant"
+        },
+        {
+          "label": "E",
+          "text": "Threshold potential"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The safety factor is the margin by which available current exceeds the minimum needed for propagation.",
+        "whyCorrect": "The safety factor for conduction is the margin by which the current reaching the next node exceeds the minimum required to depolarize it to threshold. Demyelination shrinks this margin because more current is lost across the exposed internodal membrane.",
+        "whyWrongByChoice": {
+          "A": "A refractory period is a time interval, not a margin of excess current.",
+          "C": "This is not the lecture's term for the excess of available over required current.",
+          "D": "This is not the lecture's term for the excess of available over required current.",
+          "E": "Threshold is the voltage the node must reach, not the surplus of current available to reach it."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "safety factor",
+        "saltatory conduction"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-009",
+      "stem": "A 33-year-old woman has a demyelinating lesion in a spinal cord sensory pathway. Sensation in her left leg is normal most of the time, but during some activities the leg becomes numb for several minutes and then recovers fully. Which mechanism best explains these transient episodes?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Complete loss of Na+ channels at the affected nodes"
+        },
+        {
+          "label": "B",
+          "text": "Continuous regeneration of impulses within internodes"
+        },
+        {
+          "label": "C",
+          "text": "Nodal current that only marginally exceeds threshold"
+        },
+        {
+          "label": "D",
+          "text": "Permanent transection of the affected sensory axons"
+        },
+        {
+          "label": "E",
+          "text": "Remyelination that makes conduction faster than normal"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "A reduced safety factor lets a demyelinated axon conduct under some conditions and fail under others.",
+        "whyCorrect": "Demyelination reduces the safety factor because more current is lost across the exposed internode. Conduction still succeeds at baseline, but any further physiological change that limits current spread or nodal excitability can keep the next node from reaching threshold, so conduction becomes unreliable before it fails completely.",
+        "whyWrongByChoice": {
+          "A": "With no nodal channels the action potential could never be regenerated, so the deficit would be constant.",
+          "B": "Impulses are not regenerated within internodes, and this would not explain intermittent failure.",
+          "D": "A permanent loss of axons would give a fixed deficit, not one that comes and goes.",
+          "E": "Faster conduction would not interrupt sensory transmission."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "safety factor",
+        "demyelination",
+        "unreliable conduction"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-010",
+      "stem": "A 38-year-old man has acute weakness of the hand. Stimulating the median nerve at the elbow evokes no thumb muscle response, but stimulating the same nerve at the wrist evokes a normal response. A focal demyelinating lesion lies in the forearm. Which conclusion best fits these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The axon beyond the lesion has degenerated"
+        },
+        {
+          "label": "B",
+          "text": "The impulse fails only at the lesion itself"
+        },
+        {
+          "label": "C",
+          "text": "The muscle fibers have become inexcitable"
+        },
+        {
+          "label": "D",
+          "text": "The nerve conducts slowly along its whole length"
+        },
+        {
+          "label": "E",
+          "text": "The neuromuscular junction no longer transmits"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "In conduction block the signal cannot cross the demyelinated segment, but distal axon still works if stimulated directly.",
+        "whyCorrect": "With severe demyelination too little current reaches the next node, it does not reach threshold, and the action potential stops: conduction block. Structures distal to the block remain able to generate and conduct action potentials when stimulated directly, which is why wrist stimulation still works.",
+        "whyWrongByChoice": {
+          "A": "A degenerated distal axon could not carry the impulse evoked at the wrist.",
+          "C": "The muscle responds normally when the nerve is stimulated beyond the lesion.",
+          "D": "Uniform slowing would delay the response from the elbow, not abolish it.",
+          "E": "A normal response to wrist stimulation shows that transmission to the muscle is intact."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "conduction block",
+        "demyelination"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu07-011",
+      "stem": "A 36-year-old man has limb weakness that has progressed over 5 days. Nerve conduction studies show slowing and conduction block in multiple peripheral nerves, consistent with an acute immune-mediated demyelinating disorder. Which complication most warrants close monitoring?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decline in memory and attention"
+        },
+        {
+          "label": "B",
+          "text": "Failure of the breathing muscles"
+        },
+        {
+          "label": "C",
+          "text": "Inflammation of both optic nerves"
+        },
+        {
+          "label": "D",
+          "text": "Loss of hearing in both ears"
+        },
+        {
+          "label": "E",
+          "text": "Recurrent generalized seizures"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Guillain-Barre syndrome can progress to involve the muscles required for breathing.",
+        "whyCorrect": "This is Guillain-Barre syndrome, an acute immune-mediated disorder of peripheral nerves. When motor axons are affected, impaired conduction produces progressive weakness that may involve the muscles required for breathing.",
+        "whyWrongByChoice": {
+          "A": "This is a peripheral nerve disorder and does not act on the brain.",
+          "C": "The optic nerve is a central nervous system pathway; this disorder affects peripheral nerves.",
+          "D": "The lecture's concern in this disorder is motor weakness, including breathing muscles.",
+          "E": "This is a peripheral nerve disorder and does not act on the brain."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Guillain-Barre syndrome",
+        "peripheral demyelination"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core"
+    },
+    {
+      "id": "nu07-012",
+      "stem": "Two patients have the same inflammatory demyelinating disease of the central nervous system. One has loss of vision in one eye; the other has numbness of one leg. Which statement best explains why their deficits differ?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Capacitance rises in visual axons but falls in sensory axons"
+        },
+        {
+          "label": "B",
+          "text": "Myelin loss slows conduction in one and speeds it in the other"
+        },
+        {
+          "label": "C",
+          "text": "One has conduction block and the other has only slowing"
+        },
+        {
+          "label": "D",
+          "text": "One has lost oligodendrocytes and the other Schwann cells"
+        },
+        {
+          "label": "E",
+          "text": "The lesions lie in separate neural pathways"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The location of impaired conduction, not a different effect of myelin loss, determines the deficit.",
+        "whyCorrect": "Myelin loss has the same basic effects wherever it occurs. In multiple sclerosis the differing findings reflect dissemination across central nervous system pathways: an optic nerve lesion alters visual information, and a lesion in a somatosensory pathway alters sensation from the leg.",
+        "whyWrongByChoice": {
+          "A": "Demyelination raises effective membrane capacitance in any axon.",
+          "B": "Myelin loss never speeds conduction; its basic effect is the same in every pathway.",
+          "C": "The degree of slowing or block does not decide which function is lost; the affected pathway does.",
+          "D": "Both lesions are in the central nervous system, where oligodendrocytes form the myelin."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "multiple sclerosis",
+        "pathway localization"
+      ],
+      "topicId": "myelin-and-axonal-conduction",
+      "topicName": "Myelin and Axonal Conduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-001",
+      "stem": "A neuron has a membrane potential of -70 mV. A transmitter opens a postsynaptic channel whose reversal potential is -20 mV. Which of the following is the most likely immediate effect on the membrane potential?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Depolarization, beyond +60 mV"
+        },
+        {
+          "label": "B",
+          "text": "Depolarization, toward -20 mV"
+        },
+        {
+          "label": "C",
+          "text": "Hyperpolarization, away from -20 mV"
+        },
+        {
+          "label": "D",
+          "text": "Hyperpolarization, toward -90 mV"
+        },
+        {
+          "label": "E",
+          "text": "No change, with zero net current"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Opening a channel moves the membrane potential toward that channel's reversal potential.",
+        "whyCorrect": "The channel's reversal potential (-20 mV) is more positive than the membrane potential (-70 mV), so opening it produces net inward positive current and moves Vm in a positive direction toward -20 mV.",
+        "whyWrongByChoice": {
+          "A": "The current drives Vm toward the channel's own reversal potential (-20 mV), not past it to +60 mV.",
+          "C": "Vm moves toward, not away from, the reversal potential of the channel that opens.",
+          "D": "Hyperpolarization would require a reversal potential more negative than -70 mV.",
+          "E": "Zero net current occurs only when Vm equals the reversal potential; here they differ by 50 mV."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "reversal potential",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-002",
+      "stem": "An investigator applies glutamate to a neuron resting at -70 mV and records the current through its AMPA receptors, which have a reversal potential near 0 mV. Which of the following best describes ion movement through these receptors?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cl- influx exceeds K+ efflux, giving net outward current"
+        },
+        {
+          "label": "B",
+          "text": "K+ efflux exceeds Na+ influx, giving net outward current"
+        },
+        {
+          "label": "C",
+          "text": "Na+ efflux exceeds K+ influx, giving net outward current"
+        },
+        {
+          "label": "D",
+          "text": "Na+ influx equals K+ efflux, giving zero net current"
+        },
+        {
+          "label": "E",
+          "text": "Na+ influx exceeds K+ efflux, giving net inward current"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "At rest, AMPA receptor activation produces net inward positive current because inward Na+ current exceeds outward K+ current.",
+        "whyCorrect": "The AMPA receptor conducts both Na+ and K+. At -70 mV the membrane is far from the Na+ equilibrium potential and close to the K+ equilibrium potential, so inward Na+ current dominates and the net current is inward, depolarizing the cell toward the receptor's reversal potential near 0 mV.",
+        "whyWrongByChoice": {
+          "A": "The AMPA receptor conducts Na+ and K+, not Cl-.",
+          "B": "K+ driving force is small at -70 mV, so K+ efflux does not exceed Na+ influx.",
+          "C": "Na+ moves into the cell and K+ moves out at -70 mV, not the reverse.",
+          "D": "The two currents balance only at the AMPA receptor reversal potential, about 0 mV."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "AMPA receptor",
+        "driving force",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu08-003",
+      "stem": "In a voltage-clamp experiment, a neuron is held at 0 mV, the reversal potential of its AMPA receptors, while glutamate is applied. The receptors open, yet the recording shows a flat trace. Which of the following best explains this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Glutamate cannot bind its receptor at 0 mV"
+        },
+        {
+          "label": "B",
+          "text": "Inward Na+ current and outward K+ current are equal"
+        },
+        {
+          "label": "C",
+          "text": "Na+ and K+ both sit at equilibrium at 0 mV"
+        },
+        {
+          "label": "D",
+          "text": "Neither Na+ nor K+ has any driving force at 0 mV"
+        },
+        {
+          "label": "E",
+          "text": "The receptors desensitize and close at 0 mV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "At a multi-ion channel's reversal potential the permeant ions still move, but their opposing currents balance.",
+        "whyCorrect": "The reversal potential is the membrane potential at which an open channel carries no net current. For the AMPA receptor, which conducts Na+ and K+, this is where inward Na+ and outward K+ currents balance despite persistent ion-specific driving forces.",
+        "whyWrongByChoice": {
+          "A": "Binding is not the issue; the channels are open and carrying balanced currents.",
+          "C": "Neither ion is at its own equilibrium potential at 0 mV; only their combined current is zero.",
+          "D": "Each ion still has a driving force at 0 mV because 0 mV is far from both equilibrium potentials.",
+          "E": "The lecture describes open, glutamate-bound receptors at the reversal potential; the channels conduct but the currents cancel."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "AMPA receptor",
+        "reversal potential",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu08-004",
+      "stem": "A synapse uses a channel type with a reversal potential of 0 mV. Under which of the following conditions would the ionic current through these channels be greatest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 channels open, membrane potential -5 mV"
+        },
+        {
+          "label": "B",
+          "text": "10 channels open, membrane potential -70 mV"
+        },
+        {
+          "label": "C",
+          "text": "100 channels open, membrane potential -5 mV"
+        },
+        {
+          "label": "D",
+          "text": "100 channels open, membrane potential -70 mV"
+        },
+        {
+          "label": "E",
+          "text": "100 channels open, membrane potential 0 mV"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Current is greatest when conductance is high (many open channels) and Vm is far from the reversal potential.",
+        "whyCorrect": "Conductance and driving force jointly determine ionic current. One hundred open channels give the higher conductance, and -70 mV is the farthest of the listed potentials from the 0 mV reversal potential, so this combination yields the largest current.",
+        "whyWrongByChoice": {
+          "A": "Low conductance plus a small driving force gives the smallest current.",
+          "B": "The driving force is large, but the current is limited by the lower conductance.",
+          "C": "The conductance is high, but the current is limited by the small driving force.",
+          "E": "At the reversal potential there is no net current no matter how many channels open."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "conductance",
+        "driving force",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-005",
+      "stem": "A transmitter opens Cl- channels on a neuron whose membrane potential already equals the Cl- reversal potential. Applied alone, it causes no voltage change, but an excitatory input delivered at the same time now produces a much smaller depolarization than before. Which of the following best explains the smaller depolarization?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cl- efflux adds inward current that sums with the input"
+        },
+        {
+          "label": "B",
+          "text": "Hyperpolarization moves the membrane farther from threshold"
+        },
+        {
+          "label": "C",
+          "text": "Increased membrane conductance shunts the excitatory current"
+        },
+        {
+          "label": "D",
+          "text": "Passive decay removes the input before it reaches the soma"
+        },
+        {
+          "label": "E",
+          "text": "Reduced driving force on Na+ shrinks the excitatory current"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Shunting inhibition: an inhibitory conductance can reduce the effect of excitatory input without hyperpolarizing the membrane.",
+        "whyCorrect": "Opening Cl- channels increases total membrane conductance, so current crosses the membrane more readily and an excitatory input produces a smaller membrane-potential change. This inhibits firing even when Vm is at the Cl- reversal potential and no hyperpolarization occurs.",
+        "whyWrongByChoice": {
+          "A": "With Vm at the Cl- reversal potential there is no net Cl- current, and added inward current would enlarge, not shrink, the depolarization.",
+          "B": "The stem states that the transmitter alone causes no voltage change, so there is no hyperpolarization.",
+          "D": "Passive decay depends on location and spread, and was the same before the Cl- channels opened.",
+          "E": "Vm is unchanged by the Cl- conductance, so the Na+ driving force is not reduced."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "shunting inhibition",
+        "Cl- conductance",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-006",
+      "stem": "Two separate excitatory synapses on different dendrites of one neuron are activated at the same moment. Each alone depolarizes the trigger region by 3 mV; together they depolarize it by about 6 mV. Which of the following processes does this illustrate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Passive decay"
+        },
+        {
+          "label": "B",
+          "text": "Refractory recovery"
+        },
+        {
+          "label": "C",
+          "text": "Shunting inhibition"
+        },
+        {
+          "label": "D",
+          "text": "Spatial summation"
+        },
+        {
+          "label": "E",
+          "text": "Temporal summation"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Spatial summation combines postsynaptic potentials generated at different synapses.",
+        "whyCorrect": "Postsynaptic potentials generated at different synapses of a single postsynaptic neuron overlap and combine, so concurrent excitatory inputs produce a larger depolarization than either produces alone.",
+        "whyWrongByChoice": {
+          "A": "Passive decay describes the loss of amplitude as a potential spreads, not the combining of inputs.",
+          "B": "Refractory recovery concerns repeated action potentials, not the adding of graded potentials.",
+          "C": "Shunting inhibition reduces, rather than enlarges, the response to excitatory input.",
+          "E": "Temporal summation requires repeated activation of one synapse before the earlier response decays."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "spatial summation",
+        "LO2"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-007",
+      "stem": "A single excitatory synapse is stimulated first at 5 Hz and then at 100 Hz. At 5 Hz each EPSP returns to baseline before the next; at 100 Hz the depolarization builds to a much larger peak. Which of the following best explains the larger response at 100 Hz?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Additional synapses are recruited at high frequency"
+        },
+        {
+          "label": "B",
+          "text": "Each EPSP begins before the preceding one has decayed"
+        },
+        {
+          "label": "C",
+          "text": "Each EPSP has a larger driving force at high frequency"
+        },
+        {
+          "label": "D",
+          "text": "Passive decay along the dendrite is abolished"
+        },
+        {
+          "label": "E",
+          "text": "The reversal potential shifts to a more positive value"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Temporal summation occurs when one synapse is activated repeatedly and each new potential begins before the last has fully decayed.",
+        "whyCorrect": "As the interval between inputs decreases, successive postsynaptic potentials overlap more extensively and produce a larger combined membrane-potential change. Widely separated inputs, as at 5 Hz, produce mostly distinct responses.",
+        "whyWrongByChoice": {
+          "A": "Only one synapse is stimulated; recruiting other synapses would be spatial summation.",
+          "C": "Depolarization brings Vm closer to the excitatory reversal potential, which lowers rather than raises the driving force.",
+          "D": "Passive decay is not abolished by stimulation frequency.",
+          "E": "The channel's reversal potential is not changed by how often the synapse is activated."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "temporal summation",
+        "LO2"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-008",
+      "stem": "Two excitatory synapses produce identical local EPSPs. Synapse 1 lies on a distal dendrite; synapse 2 lies on the cell body next to the trigger region. Which of the following best predicts their effects at the trigger region?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Equal effects, since the local EPSPs are identical"
+        },
+        {
+          "label": "B",
+          "text": "Synapse 1 larger, since distal inputs avoid shunting"
+        },
+        {
+          "label": "C",
+          "text": "Synapse 1 larger, since EPSPs grow as they spread"
+        },
+        {
+          "label": "D",
+          "text": "Synapse 2 larger, since EPSPs decay as they spread"
+        },
+        {
+          "label": "E",
+          "text": "Synapse 2 larger, since proximal EPSPs are all-or-none"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Postsynaptic potentials decrease in amplitude as they spread, so otherwise similar inputs count for more when they begin closer to the trigger region.",
+        "whyCorrect": "Because postsynaptic potentials decay passively as they spread, the EPSP that starts next to the trigger region arrives with more of its amplitude than an identical EPSP that starts on a distal dendrite.",
+        "whyWrongByChoice": {
+          "A": "Identical local amplitude does not mean identical amplitude after spreading different distances.",
+          "B": "The lecture attributes the difference to passive decay; distal location does not give an advantage.",
+          "C": "Postsynaptic potentials shrink, not grow, as they spread.",
+          "E": "Synapse 2 does have the larger effect, but EPSPs are graded potentials wherever they arise."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "passive decay",
+        "input location",
+        "LO2"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu08-009",
+      "stem": "A neuron receives three excitatory synapses (E1, E2, E3) and one inhibitory synapse (I1) on its dendrites and cell body. Activating E1, E2 and E3 together elicits an action potential. Activating I1 along with the same three inputs elicits none. Which of the following best explains the difference?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I1 lowers the amplitude of any action potential fired"
+        },
+        {
+          "label": "B",
+          "text": "I1 lowers the number of active excitatory synapses"
+        },
+        {
+          "label": "C",
+          "text": "The excitatory reversal potential becomes more negative"
+        },
+        {
+          "label": "D",
+          "text": "The net response at the trigger region stays subthreshold"
+        },
+        {
+          "label": "E",
+          "text": "The refractory period is prolonged by the I1 response"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The net integrated response at the trigger region, not the number of active synapses, determines whether threshold is reached.",
+        "whyCorrect": "Simultaneous excitatory and inhibitory responses oppose one another. With I1 active, the integrated response of E1, E2 and E3 remains below threshold; without I1 the same three inputs reach threshold and initiate an action potential.",
+        "whyWrongByChoice": {
+          "A": "No action potential is fired at all; inhibition does not act by shrinking spike amplitude.",
+          "B": "All three excitatory synapses are still active; their combined effect is opposed, not their number.",
+          "C": "Inhibitory input does not change the reversal potential of excitatory channels.",
+          "E": "The neuron never fired in this condition, so refractoriness is not involved."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "integration",
+        "excitation-inhibition",
+        "LO3"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu08-010",
+      "stem": "A 52-year-old man has jaw stiffness, difficulty swallowing and painful generalized muscle spasms five days after a deep puncture wound of the foot sustained while gardening. He is alert, and sudden noises provoke the spasms. Which of the following best describes the action of the responsible toxin?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blocks acetylcholine release at the neuromuscular junction"
+        },
+        {
+          "label": "B",
+          "text": "Blocks K+ channels at the motor neuron trigger region"
+        },
+        {
+          "label": "C",
+          "text": "Increases glutamate release onto spinal motor neurons"
+        },
+        {
+          "label": "D",
+          "text": "Opens Cl- channels on the motor neuron membrane"
+        },
+        {
+          "label": "E",
+          "text": "Reduces transmitter release from inhibitory interneurons"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Tetanus toxin reduces inhibitory neurotransmitter release from inhibitory interneuron terminals onto motor neurons.",
+        "whyCorrect": "Trismus, dysphagia, generalized rigidity and stimulus-triggered spasms after a deep puncture wound are consistent with tetanus. With less inhibitory input, EPSPs contribute more to the integrated response, motor neurons reach threshold more readily and more often, and sustained rigidity and spasms result.",
+        "whyWrongByChoice": {
+          "A": "Blocking transmission to muscle would cause weakness, not rigidity and spasms.",
+          "B": "The lecture attributes the hyperexcitability to reduced inhibitory input, not to a channel block at the trigger region.",
+          "C": "Excitatory input is unchanged in tetanus; the defect is loss of inhibition.",
+          "D": "Opening Cl- channels on motor neurons would add inhibition and reduce firing."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "tetanus",
+        "disinhibition",
+        "LO3"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu08-011",
+      "stem": "A neuron receives steadily increasing sustained net excitatory input that stays within its firing limits. Which of the following changes in its action potential output is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Larger amplitude, unchanged frequency"
+        },
+        {
+          "label": "B",
+          "text": "Longer duration, lower frequency"
+        },
+        {
+          "label": "C",
+          "text": "Smaller amplitude, unchanged frequency"
+        },
+        {
+          "label": "D",
+          "text": "Unchanged amplitude, higher frequency"
+        },
+        {
+          "label": "E",
+          "text": "Unchanged amplitude, lower frequency"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Changes in net input are represented mainly by action potential timing and frequency rather than amplitude.",
+        "whyCorrect": "Within the neuron's firing limits, increasing sustained net excitation increases action potential frequency: the trigger region returns to threshold sooner after refractory recovery. Net input is coded by timing and frequency, not by spike amplitude.",
+        "whyWrongByChoice": {
+          "A": "Action potential amplitude does not grow with stronger input.",
+          "B": "More excitation raises, not lowers, frequency.",
+          "C": "Stronger input changes frequency; it does not shrink the spikes.",
+          "E": "Lower frequency is the expected result of more net inhibition, not more excitation."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "firing frequency",
+        "LO3"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu08-012",
+      "stem": "During glutamate application, injected current shifts a neuron's membrane potential from -70 mV to -90 mV. AMPA receptor conductance is unchanged. Which of the following best describes the net AMPA receptor current at -90 mV compared with -70 mV?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Larger inward current, as net driving force rises"
+        },
+        {
+          "label": "B",
+          "text": "Outward current, as K+ efflux now predominates"
+        },
+        {
+          "label": "C",
+          "text": "Smaller inward current, as Na+ driving force falls"
+        },
+        {
+          "label": "D",
+          "text": "Unchanged current, as conductance is unchanged"
+        },
+        {
+          "label": "E",
+          "text": "Zero current, as -90 mV is the reversal potential"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "With conductance fixed, hyperpolarization moves Vm farther from the AMPA reversal potential and increases net inward current.",
+        "whyCorrect": "The AMPA receptor reverses near 0 mV. Hyperpolarizing from -70 to -90 mV increases the separation between Vm and that reversal potential: Na+ driving force rises while K+ driving force falls, so net inward current increases even though conductance is unchanged.",
+        "whyWrongByChoice": {
+          "B": "K+ driving force shrinks at -90 mV, so K+ efflux becomes smaller, not dominant.",
+          "C": "Na+ driving force increases as Vm moves farther from the Na+ equilibrium potential.",
+          "D": "Current depends on driving force as well as conductance.",
+          "E": "The AMPA receptor reversal potential is about 0 mV, not -90 mV."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "AMPA receptor",
+        "driving force",
+        "LO1"
+      ],
+      "topicId": "neuronal-integration",
+      "topicName": "Neuronal Integration",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-001",
+      "stem": "A 29-year-old man develops double vision, slurred speech, and difficulty swallowing 18 hours after eating home-preserved peppers. Over the next day, symmetric weakness spreads from his face to his shoulders and arms. Sensation is normal throughout. Which step of synaptic transmission is most likely disrupted?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Binding of acetylcholine to muscle receptors"
+        },
+        {
+          "label": "B",
+          "text": "Degradation of acetylcholine in the synaptic cleft"
+        },
+        {
+          "label": "C",
+          "text": "Depolarization of the presynaptic nerve terminal"
+        },
+        {
+          "label": "D",
+          "text": "Fusion of vesicles with the presynaptic membrane"
+        },
+        {
+          "label": "E",
+          "text": "Opening of voltage-gated calcium channels"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Botulinum neurotoxin disrupts SNARE proteins, blocking vesicle fusion and acetylcholine release.",
+        "whyCorrect": "Cranial nerve findings with descending symmetric weakness after home-canned food indicate foodborne botulism. Botulinum neurotoxin disrupts the SNARE proteins required for synaptic vesicle fusion at peripheral cholinergic nerve terminals, so acetylcholine release falls and skeletal muscle is activated less.",
+        "whyWrongByChoice": {
+          "A": "The postsynaptic receptors are intact; they are simply exposed to less acetylcholine.",
+          "B": "Clearance is not the affected step; impaired clearance would prolong rather than reduce receptor activation.",
+          "C": "Action potentials still reach and depolarize the terminal in botulism.",
+          "E": "Ca2+ still enters through voltage-gated channels in botulism; the block is downstream of Ca2+ entry."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "botulism",
+        "SNARE",
+        "LO4"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu09-002",
+      "stem": "An action potential arrives at a presynaptic terminal and depolarizes it. Which event most directly triggers exocytosis of neurotransmitter?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcium influx through voltage-gated channels"
+        },
+        {
+          "label": "B",
+          "text": "Chloride influx through ionotropic receptors"
+        },
+        {
+          "label": "C",
+          "text": "Ionic current through gap-junction channels"
+        },
+        {
+          "label": "D",
+          "text": "Potassium efflux through membrane leak channels"
+        },
+        {
+          "label": "E",
+          "text": "Sodium influx through ligand-gated channels"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Terminal depolarization opens voltage-gated Ca2+ channels, and Ca2+ entry triggers vesicle exocytosis.",
+        "whyCorrect": "Depolarization of the presynaptic terminal opens voltage-gated Ca2+ channels located near the active zones. The resulting rise in intracellular Ca2+ triggers synaptic vesicles to fuse with the presynaptic membrane and release neurotransmitter.",
+        "whyWrongByChoice": {
+          "B": "Chloride flux through ionotropic receptors is a postsynaptic event that follows release.",
+          "C": "Gap-junction current is the mechanism of electrical synapses, which do not use vesicle release.",
+          "D": "Potassium efflux is not the signal that couples depolarization to vesicle fusion.",
+          "E": "Ligand-gated (ionotropic) channels belong to the postsynaptic response, not the release trigger."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "calcium",
+        "exocytosis",
+        "LO1"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu09-003",
+      "stem": "A neurotransmitter binds a postsynaptic receptor, and the membrane response begins almost immediately and ends quickly once the transmitter is gone. The receptor is best described as which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gap-junction channel formed by connexons"
+        },
+        {
+          "label": "B",
+          "text": "Ionotropic receptor containing an ion channel"
+        },
+        {
+          "label": "C",
+          "text": "Metabotropic receptor coupled to a G protein"
+        },
+        {
+          "label": "D",
+          "text": "Presynaptic transporter mediating reuptake"
+        },
+        {
+          "label": "E",
+          "text": "Voltage-gated calcium channel at an active zone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Ionotropic receptors contain an ion channel, so their responses are generally rapid and brief.",
+        "whyCorrect": "An ionotropic receptor contains an ion channel that opens or closes when the neurotransmitter binds, changing membrane conductance directly. Because no intermediate steps are needed, the response generally begins rapidly and is relatively brief.",
+        "whyWrongByChoice": {
+          "A": "Gap-junction channels are not opened by neurotransmitter binding.",
+          "C": "Metabotropic responses generally begin more slowly and often outlast transmitter binding.",
+          "D": "A reuptake transporter clears transmitter; it does not generate the postsynaptic response.",
+          "E": "Voltage-gated Ca2+ channels are presynaptic and open with depolarization, not transmitter binding."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "ionotropic",
+        "receptor type",
+        "LO3"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-004",
+      "stem": "A 34-year-old woman with depressed mood, anhedonia, and poor sleep for 2 months is started on sertraline. The therapeutic action of this drug is best explained by reduction of which process at serotonergic synapses?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcium-dependent fusion of synaptic vesicles"
+        },
+        {
+          "label": "B",
+          "text": "Enzymatic degradation within the synaptic cleft"
+        },
+        {
+          "label": "C",
+          "text": "G protein activation by postsynaptic receptors"
+        },
+        {
+          "label": "D",
+          "text": "Passive diffusion out of the synaptic cleft"
+        },
+        {
+          "label": "E",
+          "text": "Transporter-mediated reuptake into terminals"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "SSRIs inhibit the serotonin transporter on presynaptic terminals, reducing clearance by reuptake.",
+        "whyCorrect": "Selective serotonin reuptake inhibitors inhibit the serotonin transporter on presynaptic terminals. Serotonin therefore stays in the synaptic cleft longer, which increases and prolongs postsynaptic receptor exposure.",
+        "whyWrongByChoice": {
+          "A": "Reducing vesicle fusion would lower serotonin release, the opposite of the intended effect.",
+          "B": "SSRIs do not act by inhibiting an enzyme that breaks down serotonin.",
+          "C": "The drug does not block postsynaptic receptor signaling; receptor exposure actually increases.",
+          "D": "Diffusion is not the step targeted; the drug acts on a transporter protein."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "SSRI",
+        "clearance",
+        "LO4"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu09-005",
+      "stem": "In an experiment, a toxin selectively blocks voltage-gated Ca2+ channels in a motor nerve terminal. Action potentials are then evoked in the axon. Which event is the last one in the transmission sequence that remains intact?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Activation of receptors on the muscle"
+        },
+        {
+          "label": "B",
+          "text": "Depolarization of the terminal membrane"
+        },
+        {
+          "label": "C",
+          "text": "Fusion of vesicles at the active zones"
+        },
+        {
+          "label": "D",
+          "text": "Release of transmitter into the cleft"
+        },
+        {
+          "label": "E",
+          "text": "Rise in calcium inside the terminal"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A Ca2+ channel defect leaves terminal depolarization intact but reduces Ca2+ entry and everything downstream.",
+        "whyCorrect": "The action potential still reaches and depolarizes the terminal, but depolarization can no longer open the voltage-gated Ca2+ channels. Reduced Ca2+ entry after preserved terminal depolarization localizes the defect to Ca2+ channel function; fusion, release and the postsynaptic response all fall downstream.",
+        "whyWrongByChoice": {
+          "A": "Receptor activation falls because less transmitter is released.",
+          "C": "Vesicle fusion requires the Ca2+ entry that the toxin prevents.",
+          "D": "Transmitter release is downstream of Ca2+ entry and is reduced.",
+          "E": "The intracellular Ca2+ rise is the first event lost when the channels are blocked."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "localization",
+        "calcium channel",
+        "LO4"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-006",
+      "stem": "A single neuron releases the same neurotransmitter from two of its axon branches. The transmitter makes one target cell more likely to fire and the other target cell less likely to fire. Which of the following best explains the difference?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Different amounts of calcium entering the two terminals"
+        },
+        {
+          "label": "B",
+          "text": "Different clearance enzymes present in the two clefts"
+        },
+        {
+          "label": "C",
+          "text": "Different firing frequencies reaching the two terminals"
+        },
+        {
+          "label": "D",
+          "text": "Different receptors expressed by the two cells"
+        },
+        {
+          "label": "E",
+          "text": "Different SNARE proteins used by the two terminals"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The postsynaptic response is set by the receptor and its signaling mechanism, not by transmitter identity.",
+        "whyCorrect": "A neurotransmitter does not have one fixed effect. The response depends on the receptor expressed by the receiving cell, the signaling mechanism coupled to it, and the cellular conditions, so one transmitter can excite one cell and inhibit another.",
+        "whyWrongByChoice": {
+          "A": "Ca2+ entry changes how much transmitter is released, not the direction of the postsynaptic effect.",
+          "B": "Clearance changes how long signaling lasts, not whether it excites or inhibits.",
+          "C": "Firing frequency changes the amount released, not the type of response a receptor produces.",
+          "E": "SNARE proteins govern vesicle fusion, not the sign of the postsynaptic response."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "receptor type",
+        "same transmitter",
+        "LO3"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu09-007",
+      "stem": "A presynaptic neuron fires two action potentials 10 ms apart. The second impulse releases more neurotransmitter than the first, even though the two impulses are identical. Which of the following best explains this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Depletion of the release-ready vesicles"
+        },
+        {
+          "label": "B",
+          "text": "Desensitization of postsynaptic receptors"
+        },
+        {
+          "label": "C",
+          "text": "Recruitment of gap-junction channels"
+        },
+        {
+          "label": "D",
+          "text": "Residual calcium left in the terminal"
+        },
+        {
+          "label": "E",
+          "text": "Slowed clearance from the synaptic cleft"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Closely spaced action potentials leave residual Ca2+ that raises vesicle-fusion probability.",
+        "whyCorrect": "With closely spaced action potentials, intracellular Ca2+ can remain elevated between depolarizations. This residual Ca2+ increases the probability of vesicle fusion during subsequent activity, so the second impulse releases more.",
+        "whyWrongByChoice": {
+          "A": "Vesicle depletion would reduce, not increase, release with continued activity.",
+          "B": "Desensitization is a postsynaptic change and would not increase the amount released.",
+          "C": "Gap junctions belong to electrical synapses and play no part in vesicle release.",
+          "E": "Clearance affects how long transmitter stays in the cleft, not how much is released."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "frequency",
+        "residual calcium",
+        "LO2"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-008",
+      "stem": "A neurotransmitter produces a postsynaptic response that begins after a noticeable delay and continues well after the transmitter has dissociated from its receptor. Receptor binding most directly causes which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Activation of a G protein"
+        },
+        {
+          "label": "B",
+          "text": "Alignment of a connexon pair"
+        },
+        {
+          "label": "C",
+          "text": "Blockade of a reuptake carrier"
+        },
+        {
+          "label": "D",
+          "text": "Fusion of a synaptic vesicle"
+        },
+        {
+          "label": "E",
+          "text": "Opening of an intrinsic ion pore"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Metabotropic receptors activate a G protein and intracellular signaling, giving slower, longer-lasting responses.",
+        "whyCorrect": "A slow onset and persistence after the transmitter dissociates are the pattern of a metabotropic receptor. It has no ion channel; binding activates a G protein and an intracellular pathway that can amplify the signal and outlast receptor occupancy.",
+        "whyWrongByChoice": {
+          "B": "Connexons form gap-junction channels at electrical synapses.",
+          "C": "Blocking reuptake is a drug effect on clearance, not the result of receptor binding.",
+          "D": "Vesicle fusion is a presynaptic event triggered by Ca2+, not by postsynaptic receptor binding.",
+          "E": "An intrinsic pore is the ionotropic mechanism, which is rapid and brief."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "metabotropic",
+        "G protein",
+        "LO3"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu09-009",
+      "stem": "A neurotransmitter opens a postsynaptic channel and the membrane potential shifts slightly in the positive direction. Despite this, the postsynaptic neuron becomes less likely to reach threshold during the response. How is this postsynaptic potential best classified?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Desensitized receptor potential"
+        },
+        {
+          "label": "B",
+          "text": "Excitatory postsynaptic potential"
+        },
+        {
+          "label": "C",
+          "text": "Inhibitory postsynaptic potential"
+        },
+        {
+          "label": "D",
+          "text": "Metabotropic amplified potential"
+        },
+        {
+          "label": "E",
+          "text": "Presynaptic action potential"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Excitation and inhibition are defined by the change in firing probability, not by the direction of the voltage change alone.",
+        "whyCorrect": "An inhibitory postsynaptic potential is one that decreases the likelihood that the postsynaptic cell will initiate an action potential. The lecture stresses that this is defined by the effect on firing probability, not solely by whether the membrane depolarizes or hyperpolarizes.",
+        "whyWrongByChoice": {
+          "A": "Desensitization is reduced responsiveness after persistent exposure, not a class of postsynaptic potential.",
+          "B": "An excitatory potential must increase the likelihood of firing, which is not the case here.",
+          "D": "The response came from direct channel opening, the ionotropic mechanism; amplification is not the issue.",
+          "E": "The event is a graded postsynaptic response, not a presynaptic action potential."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "EPSP",
+        "IPSP",
+        "LO3"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-010",
+      "stem": "An investigator applies a drug that blocks the enzyme responsible for breaking down a neurotransmitter. The target cell's response is at first larger and longer, but with continued exposure it shrinks even though the transmitter concentration in the cleft stays high. Which of the following best explains the late decline?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acceleration of presynaptic reuptake"
+        },
+        {
+          "label": "B",
+          "text": "Closure of presynaptic calcium channels"
+        },
+        {
+          "label": "C",
+          "text": "Depletion of the presynaptic vesicle stores"
+        },
+        {
+          "label": "D",
+          "text": "Desensitization of postsynaptic receptors"
+        },
+        {
+          "label": "E",
+          "text": "Disassembly of the SNARE complex"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Persistent transmitter exposure from reduced clearance can desensitize receptors and reduce responsiveness.",
+        "whyCorrect": "Reduced clearance prolongs transmitter availability and receptor activation, but persistent exposure does not necessarily produce a continuously increasing response. Receptors can desensitize, so responsiveness falls while transmitter is still present.",
+        "whyWrongByChoice": {
+          "A": "Faster reuptake would lower the cleft concentration, contrary to the findings.",
+          "B": "Reduced Ca2+ entry would lower release, but cleft transmitter is still high.",
+          "C": "Transmitter in the cleft remains high, so a shortage of released transmitter is not the cause.",
+          "E": "Impaired fusion would lower cleft transmitter, which is not observed."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "clearance",
+        "desensitization",
+        "LO4"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-011",
+      "stem": "A cluster of neurons fires in near-perfect synchrony. Recordings show that ionic current passes directly from one cell to the next with essentially no delay. Which structure accounts for this coupling?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gap-junction channels"
+        },
+        {
+          "label": "B",
+          "text": "Ionotropic receptors"
+        },
+        {
+          "label": "C",
+          "text": "Metabotropic receptors"
+        },
+        {
+          "label": "D",
+          "text": "Presynaptic active zones"
+        },
+        {
+          "label": "E",
+          "text": "Reuptake transporters"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Electrical synapses use gap-junction channels for direct, rapid ionic coupling that synchronizes cells.",
+        "whyCorrect": "At an electrical synapse, gap-junction channels connect adjacent cells and let ionic current pass directly between them. This direct coupling transmits signals rapidly and synchronizes connected cells.",
+        "whyWrongByChoice": {
+          "B": "Ionotropic receptors respond to transmitter that has crossed a cleft; they do not join two cells.",
+          "C": "Metabotropic signaling is the slowest form of synaptic response.",
+          "D": "Active zones are vesicle release sites of chemical synapses, which introduce a brief delay.",
+          "E": "Transporters clear neurotransmitter and do not carry current between cells."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "electrical synapse",
+        "gap junction",
+        "LO1"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu09-012",
+      "stem": "In a nerve-muscle preparation, stimulating the nerve delivers a normal amount of neurotransmitter into the cleft, yet the target cell shows almost no response. The defect most likely involves which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Action potential conduction in the axon"
+        },
+        {
+          "label": "B",
+          "text": "Postsynaptic receptors or their signaling"
+        },
+        {
+          "label": "C",
+          "text": "Presynaptic voltage-gated calcium channels"
+        },
+        {
+          "label": "D",
+          "text": "Supply of release-ready vesicles"
+        },
+        {
+          "label": "E",
+          "text": "Synaptic vesicle fusion machinery"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Preserved release with a reduced response localizes the problem to receptor activation or downstream signaling.",
+        "whyCorrect": "Normal release shows that action potential arrival, Ca2+ entry, vesicle availability and fusion are all intact. When release is preserved but the postsynaptic response is reduced or absent, the dysfunction involves postsynaptic receptor activation or downstream signaling.",
+        "whyWrongByChoice": {
+          "A": "Failed conduction would prevent release altogether.",
+          "C": "A Ca2+ channel defect would reduce the amount of transmitter released.",
+          "D": "Too few release-ready vesicles would reduce release.",
+          "E": "Impaired fusion would reduce release, which is normal here."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "localization",
+        "postsynaptic",
+        "LO4"
+      ],
+      "topicId": "synaptic-transmission",
+      "topicName": "Synaptic Transmission",
+      "tier": "core"
+    }
+  ]
+}

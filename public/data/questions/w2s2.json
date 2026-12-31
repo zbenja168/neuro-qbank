@@ -1,0 +1,2274 @@
+{
+  "categoryId": "w2s2",
+  "categoryName": "Session 2",
+  "questions": [
+    {
+      "id": "nu17-001",
+      "stem": "A tracer injected into a paravertebral ganglion at the T6 level is carried backward along axons to their cell bodies, which are found in the lateral horn of the spinal cord. Which type of neuron has been labeled?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Postganglionic sympathetic neuron"
+        },
+        {
+          "label": "B",
+          "text": "Preganglionic parasympathetic neuron"
+        },
+        {
+          "label": "C",
+          "text": "Preganglionic sympathetic neuron"
+        },
+        {
+          "label": "D",
+          "text": "Somatic lower motor neuron"
+        },
+        {
+          "label": "E",
+          "text": "Visceral afferent neuron"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Sympathetic preganglionic cell bodies sit in the lateral horn (intermediolateral cell column) and project to autonomic ganglia.",
+        "whyCorrect": "A preganglionic neuron has its cell body in the CNS and sends its axon out to synapse in an autonomic ganglion. Cell bodies in the thoracic lateral horn (intermediolateral cell column) that project to a paravertebral ganglion are the first neuron of the sympathetic two-neuron chain.",
+        "whyWrongByChoice": {
+          "A": "Postganglionic cell bodies lie in the ganglion itself, not in the spinal cord, and their axons run on to the effector.",
+          "B": "Parasympathetic preganglionic cell bodies lie in brainstem nuclei and the S2-S4 cord, not the thoracic lateral horn.",
+          "D": "Somatic motor neurons run as a single neuron from the CNS to skeletal muscle and do not synapse in a ganglion.",
+          "E": "Visceral afferents carry sensory information toward the CNS; they are not the efferent input to a ganglion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "two-neuron chain",
+        "sympathetic",
+        "lateral horn"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-002",
+      "stem": "A degenerative disorder selectively destroys the cell bodies of sympathetic preganglionic neurons. Neuronal loss in the lateral horn would be expected across which span of spinal cord segments?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "C1-C4"
+        },
+        {
+          "label": "B",
+          "text": "T1-L2"
+        },
+        {
+          "label": "C",
+          "text": "S2-S4"
+        },
+        {
+          "label": "D",
+          "text": "L3-S1"
+        },
+        {
+          "label": "E",
+          "text": "C5-C8"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Sympathetic outflow is thoracolumbar: lateral horn of T1-L2(3).",
+        "whyCorrect": "Sympathetic preganglionic cell bodies lie in the intermediolateral cell column of the T1-L2(3) segments, which gives the division its thoracolumbar origin.",
+        "whyWrongByChoice": {
+          "A": "The upper cervical cord contains no sympathetic preganglionic neurons; the head is reached by fibers that ascend in the chain.",
+          "C": "S2-S4 is the sacral origin of parasympathetic, not sympathetic, preganglionic neurons.",
+          "D": "These segments lie below the lowest sympathetic segment, L2(3).",
+          "E": "The lower cervical cord lies above the first sympathetic segment, T1."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "sympathetic",
+        "thoracolumbar origin"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu17-003",
+      "stem": "A 54-year-old man is evaluated after a penetrating injury to the left side of the lower neck. The left pupil is smaller than the right, the left upper eyelid droops slightly, and the left side of the face is dry while the right side sweats. Eye movements are full. Interruption of which fibers best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left facial nerve fibers to the pterygopalatine ganglion"
+        },
+        {
+          "label": "B",
+          "text": "Left oculomotor fibers synapsing in the ciliary ganglion"
+        },
+        {
+          "label": "C",
+          "text": "Left sympathetic fibers ascending to cervical ganglia"
+        },
+        {
+          "label": "D",
+          "text": "Left vagal fibers descending to thoracic ganglia"
+        },
+        {
+          "label": "E",
+          "text": "Right sympathetic fibers ascending to cervical ganglia"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Horner syndrome (ipsilateral miosis, mild ptosis, anhidrosis) follows interruption of the sympathetic supply to one side of the head.",
+        "whyCorrect": "Sympathetic fibers for the head ascend in the sympathetic trunk to cervical ganglia before postganglionic fibers travel on to the eye and face. Interrupting them removes input to the pupillary dilator (miosis), the superior tarsal muscle (mild ptosis) and facial sweat glands (anhidrosis), all on the same side as the lesion.",
+        "whyWrongByChoice": {
+          "A": "CN VII parasympathetic fibers do not supply the pupillary dilator, the superior tarsal muscle or the sweat glands.",
+          "B": "These are parasympathetic fibers of CN III; their loss would not produce a small pupil with a dry face.",
+          "D": "Vagal fibers supply thoracic and abdominal organs, not the eye or facial sweat glands.",
+          "E": "The deficits are ipsilateral to the lesion, so a right-sided interruption would produce right-sided findings."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Horner syndrome",
+        "sympathetic",
+        "head and neck"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu17-004",
+      "stem": "During an operation for intractable upper abdominal pain, a surgeon divides a thoracic splanchnic nerve. Which autonomic efferent fibers are interrupted by this procedure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Postganglionic parasympathetic fibers bound for gut smooth muscle"
+        },
+        {
+          "label": "B",
+          "text": "Postganglionic sympathetic fibers bound for cutaneous sweat glands"
+        },
+        {
+          "label": "C",
+          "text": "Postganglionic sympathetic fibers bound for the cardiac plexus"
+        },
+        {
+          "label": "D",
+          "text": "Preganglionic parasympathetic fibers bound for an intramural ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Preganglionic sympathetic fibers bound for a prevertebral ganglion"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Thoracic, lumbar and sacral splanchnic nerves carry sympathetic preganglionic fibers that crossed the chain without synapsing.",
+        "whyCorrect": "Fibers for abdominopelvic viscera leave the sympathetic chain without synapsing and run in splanchnic nerves to prevertebral (collateral) ganglia such as the celiac, superior mesenteric and inferior mesenteric ganglia. Only after that synapse do postganglionic fibers follow periarterial plexuses to the organs.",
+        "whyWrongByChoice": {
+          "A": "Postganglionic parasympathetic fibers arise in ganglia near or within the organ wall and do not travel in splanchnic nerves.",
+          "B": "Fibers to sweat glands are postganglionic and leave the chain through gray communicating rami to rejoin spinal nerves.",
+          "C": "Cardiac fibers synapse in paravertebral ganglia and leave as direct visceral branches to the cardiac plexus.",
+          "D": "Parasympathetic preganglionic fibers reach abdominal organs in the vagus nerve, not in thoracic splanchnic nerves."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "splanchnic nerves",
+        "prevertebral ganglia",
+        "sympathetic"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu17-005",
+      "stem": "A 30-year-old woman sustains a burst fracture that destroys the S2-S4 spinal cord segments. The preganglionic autonomic fibers arising from the damaged segments normally reach their targets through which nerves?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gray communicating rami"
+        },
+        {
+          "label": "B",
+          "text": "Lumbar splanchnic nerves"
+        },
+        {
+          "label": "C",
+          "text": "Pelvic splanchnic nerves"
+        },
+        {
+          "label": "D",
+          "text": "Sacral splanchnic nerves"
+        },
+        {
+          "label": "E",
+          "text": "Vagus nerves"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The sacral parasympathetic outflow (S2-S4) travels in the pelvic splanchnic nerves.",
+        "whyCorrect": "Sacral parasympathetic preganglionic axons leave S2-S4 through the ventral roots, enter the sacral spinal nerves and anterior rami, and continue in the pelvic splanchnic nerves to the pelvic viscera and distal large intestine, where they synapse in terminal or intramural ganglia.",
+        "whyWrongByChoice": {
+          "A": "Gray rami carry postganglionic sympathetic fibers back to spinal nerves for the body wall and limbs.",
+          "B": "Lumbar splanchnic nerves carry sympathetic preganglionic fibers to prevertebral ganglia.",
+          "D": "Sacral splanchnic nerves carry sympathetic preganglionic fibers from the chain, not the S2-S4 parasympathetic outflow.",
+          "E": "The vagus carries the cranial parasympathetic outflow to thoracic and abdominal organs, arising from the brainstem."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "parasympathetic",
+        "sacral outflow",
+        "pelvic splanchnic"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-006",
+      "stem": "Preganglionic parasympathetic fibers that synapse in the pterygopalatine and submandibular ganglia leave the brainstem in which cranial nerve?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Facial nerve (CN VII)"
+        },
+        {
+          "label": "B",
+          "text": "Glossopharyngeal nerve (CN IX)"
+        },
+        {
+          "label": "C",
+          "text": "Oculomotor nerve (CN III)"
+        },
+        {
+          "label": "D",
+          "text": "Trigeminal nerve (CN V)"
+        },
+        {
+          "label": "E",
+          "text": "Vagus nerve (CN X)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "CN III - ciliary; CN VII - pterygopalatine and submandibular; CN IX - otic; CN X - ganglia near or in thoracic and abdominal organs.",
+        "whyCorrect": "The cranial parasympathetic outflow leaves the brainstem in cranial nerves III, VII, IX and X. The fibers of CN VII synapse in two head ganglia, the pterygopalatine and the submandibular.",
+        "whyWrongByChoice": {
+          "B": "CN IX preganglionic fibers synapse in the otic ganglion.",
+          "C": "CN III preganglionic fibers synapse in the ciliary ganglion.",
+          "D": "CN V is not one of the four cranial nerves (III, VII, IX, X) that carry preganglionic parasympathetic outflow from the brainstem.",
+          "E": "CN X fibers synapse in ganglia near or within thoracic and abdominal organs, not in the head ganglia."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "parasympathetic",
+        "cranial outflow",
+        "head ganglia"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-007",
+      "stem": "A healthy 25-year-old woman rises quickly from a supine position. Blood shifts toward the lower body, and venous return and arterial pressure fall briefly. Which set of reflex changes restores her arterial pressure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Baroreceptor firing decreased; sympathetic output decreased; parasympathetic output increased"
+        },
+        {
+          "label": "B",
+          "text": "Baroreceptor firing decreased; sympathetic output increased; parasympathetic output decreased"
+        },
+        {
+          "label": "C",
+          "text": "Baroreceptor firing decreased; sympathetic output increased; parasympathetic output increased"
+        },
+        {
+          "label": "D",
+          "text": "Baroreceptor firing increased; sympathetic output decreased; parasympathetic output increased"
+        },
+        {
+          "label": "E",
+          "text": "Baroreceptor firing increased; sympathetic output increased; parasympathetic output decreased"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Standing: less arterial stretch - less baroreceptor afferent firing - more sympathetic and less parasympathetic output.",
+        "whyCorrect": "Reduced arterial stretch lowers baroreceptor afferent firing to the CNS. Central autonomic circuits respond by increasing sympathetic and decreasing parasympathetic output: vessels constrict and venous return is supported, while heart rate rises to support cardiac output.",
+        "whyWrongByChoice": {
+          "A": "Withdrawing sympathetic output and raising parasympathetic output would lower pressure and heart rate further.",
+          "C": "Parasympathetic output to the heart is decreased, not increased, so that heart rate can rise.",
+          "D": "This is the pattern produced by a rise in arterial pressure, the opposite of standing.",
+          "E": "A fall in arterial pressure reduces arterial stretch, so baroreceptor firing falls rather than rises."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "baroreflex",
+        "visceral reflex",
+        "orthostasis"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu17-008",
+      "stem": "A nerve fiber carries information about bladder wall distension to the sacral spinal cord, running within the pelvic splanchnic nerves next to efferent fibers. How is this fiber best classified?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Postganglionic parasympathetic, arising in an intramural ganglion"
+        },
+        {
+          "label": "B",
+          "text": "Postganglionic sympathetic, arising in a prevertebral ganglion"
+        },
+        {
+          "label": "C",
+          "text": "Preganglionic parasympathetic, part of the sacral outflow"
+        },
+        {
+          "label": "D",
+          "text": "Somatic afferent, arising from a skeletal muscle spindle"
+        },
+        {
+          "label": "E",
+          "text": "Visceral afferent, belonging to neither autonomic division"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Visceral afferents are not sympathetic or parasympathetic, even though they travel with autonomic efferent fibers.",
+        "whyCorrect": "Visceral afferent neurons carry sensory information from organs to the CNS and form the afferent limb of autonomic reflexes. They are not classified as sympathetic or parasympathetic, although their fibers often run alongside autonomic efferents; some from pelvic viscera travel with the pelvic splanchnic nerves.",
+        "whyWrongByChoice": {
+          "A": "Postganglionic parasympathetic fibers are short efferents from an intramural ganglion to the effector.",
+          "B": "Postganglionic sympathetic fibers are efferent and do not carry distension signals to the cord.",
+          "C": "Preganglionic parasympathetic fibers are efferent, carrying signals away from the cord, not sensory information toward it.",
+          "D": "The fiber arises from a visceral organ wall, not from skeletal muscle, so it is visceral rather than somatic."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "visceral afferent",
+        "reflex afferent limb"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-009",
+      "stem": "Which structure serves as the primary integrative center for autonomic function, linking limbic and cortical influences to preganglionic neurons through descending pathways?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellum"
+        },
+        {
+          "label": "B",
+          "text": "Hypothalamus"
+        },
+        {
+          "label": "C",
+          "text": "Intermediolateral cell column"
+        },
+        {
+          "label": "D",
+          "text": "Superior cervical ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Thalamus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The hypothalamus is the primary integrative and control center of the ANS.",
+        "whyCorrect": "The hypothalamus receives visceral sensory and other homeostatic input, communicates with limbic and cortical regions, and influences sympathetic and parasympathetic preganglionic neurons through descending pathways to autonomic centers in the brainstem and spinal cord. This coordinates autonomic output with homeostatic, emotional and behavioral demands.",
+        "whyWrongByChoice": {
+          "A": "The cerebellum is not described as an autonomic integrative center.",
+          "C": "This column holds sympathetic preganglionic cell bodies; it receives the descending control rather than originating it.",
+          "D": "This is a peripheral sympathetic ganglion holding postganglionic cell bodies for the head and neck.",
+          "E": "The thalamus is not the structure that coordinates autonomic output with homeostatic and behavioral demands."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "hypothalamus",
+        "central integration"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu17-010",
+      "stem": "A 22-year-old man is brought to the emergency department after diving into shallow water. Imaging shows a C6 fracture-dislocation with cord injury. Blood pressure is 76/42 mm Hg and heart rate is 46/min; his skin is warm and there is no evidence of bleeding. Which mechanism best explains these vital signs?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lost baroreceptor afferent input with excessive sympathetic tone"
+        },
+        {
+          "label": "B",
+          "text": "Lost descending sympathetic control with intact vagal output"
+        },
+        {
+          "label": "C",
+          "text": "Lost postganglionic sympathetic neurons with absent vagal output"
+        },
+        {
+          "label": "D",
+          "text": "Lost sacral parasympathetic outflow with intact sympathetic tone"
+        },
+        {
+          "label": "E",
+          "text": "Lost vagal output with intact descending sympathetic control"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Neurogenic shock: hypotension plus bradycardia after a cervical or upper thoracic cord injury.",
+        "whyCorrect": "An acute cervical or upper thoracic cord injury interrupts descending control of the spinal sympathetic preganglionic neurons. Loss of vascular tone causes vasodilation and venous pooling, lowering systemic vascular resistance, venous return and arterial pressure. Cardiac sympathetic drive also falls while vagal parasympathetic input, which does not travel in the cord, remains intact, producing bradycardia.",
+        "whyWrongByChoice": {
+          "A": "Excessive sympathetic tone would raise blood pressure and heart rate rather than lower them.",
+          "C": "The injury is central; the peripheral postganglionic neurons survive, and vagal output is preserved rather than absent.",
+          "D": "The sacral outflow supplies pelvic viscera and distal large intestine; its loss does not explain hypotension with bradycardia.",
+          "E": "Loss of vagal output with preserved sympathetic control would raise heart rate and would not lower pressure."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "neurogenic shock",
+        "sympathetic tone",
+        "spinal cord injury"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-011",
+      "stem": "A 40-year-old woman notices that a small patch of skin on her forearm no longer sweats or forms goose bumps in the cold. Sweating elsewhere, blood pressure, heart rate, and pupils are normal. Where is the disruption most likely located?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Descending autonomic pathways in the cervical cord"
+        },
+        {
+          "label": "B",
+          "text": "Hypothalamic projections to brainstem autonomic nuclei"
+        },
+        {
+          "label": "C",
+          "text": "Postganglionic fibers in a distal peripheral branch"
+        },
+        {
+          "label": "D",
+          "text": "Preganglionic neurons across the thoracic lateral horn"
+        },
+        {
+          "label": "E",
+          "text": "Sympathetic trunk before its fibers diverge to targets"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The breadth of autonomic dysfunction reflects how many pathways cross the lesion site; a distal branch lesion affects only that branch's targets.",
+        "whyCorrect": "A postganglionic lesion interrupts autonomic input only to the targets supplied by the affected fibers and leaves more proximal circuitry intact. A deficit confined to the sweat glands and arrector pili muscles of one small skin area therefore points to a distal peripheral branch.",
+        "whyWrongByChoice": {
+          "A": "A descending lesion alters control of multiple downstream pathways and would not spare everything but one skin patch.",
+          "B": "A lesion of hypothalamic projections is central and would disturb many autonomic functions.",
+          "D": "Widespread loss of preganglionic neurons would affect many postganglionic neurons and many targets.",
+          "E": "A lesion before the pathways diverge affects multiple targets rather than a single small territory."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lesion localization",
+        "postganglionic",
+        "sympathetic"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu17-012",
+      "stem": "A 71-year-old woman reports dimming of vision whenever she gets out of bed. She is well hydrated and takes no medications. Supine blood pressure is 138/80 mm Hg with a heart rate of 66/min; after 3 minutes of standing, blood pressure is 104/62 mm Hg and heart rate is 69/min. Which conclusion is best supported by these findings alone?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Autonomic compensation is impaired; the lesion is hypothalamic"
+        },
+        {
+          "label": "B",
+          "text": "Autonomic compensation is impaired; the lesion is postganglionic"
+        },
+        {
+          "label": "C",
+          "text": "Autonomic compensation is impaired; the lesion site is not localized"
+        },
+        {
+          "label": "D",
+          "text": "Autonomic compensation is intact; vagal output is excessive"
+        },
+        {
+          "label": "E",
+          "text": "Autonomic compensation is intact; volume depletion explains the drop"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Orthostatic hypotension with a markedly blunted heart-rate rise and no non-neurogenic cause suggests neurogenic orthostatic hypotension, without localizing it.",
+        "whyCorrect": "A large fall in pressure on standing should trigger increased sympathetic and decreased parasympathetic output, raising vascular tone and heart rate. Here pressure stays low and heart rate rises by only 3/min, so compensation is inadequate. These findings identify impaired autonomic compensation but cannot by themselves place the dysfunction at a central, ganglionic or peripheral site.",
+        "whyWrongByChoice": {
+          "A": "The bedside findings show failed compensation but do not single out a central site.",
+          "B": "The bedside findings show failed compensation but do not single out a postganglionic site.",
+          "D": "A fall in pressure with almost no heart-rate response indicates failed, not intact, compensation.",
+          "E": "With intact reflexes a large pressure drop would be accompanied by a clear rise in heart rate, and she is well hydrated."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "orthostatic hypotension",
+        "baroreflex",
+        "lesion localization"
+      ],
+      "topicId": "functional-organization-of-the-autonomic-nervous-system",
+      "topicName": "Functional Organization of the Autonomic Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-001",
+      "stem": "A cutaneous mechanoreceptor fires readily when the skin is deformed but barely responds to warming of the same patch of skin. The form of energy to which a sensory receptor is most sensitive is termed its:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adequate stimulus"
+        },
+        {
+          "label": "B",
+          "text": "Labeled line"
+        },
+        {
+          "label": "C",
+          "text": "Receptive field"
+        },
+        {
+          "label": "D",
+          "text": "Receptor potential"
+        },
+        {
+          "label": "E",
+          "text": "Two-point threshold"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Each receptor responds most readily to its adequate stimulus.",
+        "whyCorrect": "The adequate stimulus is the form of stimulus energy to which a receptor is most sensitive, such as skin deformation for a cutaneous mechanoreceptor or temperature change for a thermoreceptor. This selectivity determines which receptor populations a stimulus activates, which begins to encode modality.",
+        "whyWrongByChoice": {
+          "B": "Labeled-line coding refers to identifying the type of sensation by which pathway is active.",
+          "C": "A receptive field is the area of skin where a stimulus can change a neuron's firing, not a form of energy.",
+          "D": "A receptor potential is the local graded depolarization produced by transduction.",
+          "E": "The two-point threshold is the smallest separation at which two contacts are felt as separate."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "adequate stimulus",
+        "receptor selectivity",
+        "LO1"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-002",
+      "stem": "An investigator records from a single cutaneous mechanoreceptive afferent while pressing on its receptive field with progressively greater force. Which of the following changes in the recording best signals the greater force?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Faster conduction of each action potential"
+        },
+        {
+          "label": "B",
+          "text": "Higher frequency of action potentials"
+        },
+        {
+          "label": "C",
+          "text": "Larger amplitude of each action potential"
+        },
+        {
+          "label": "D",
+          "text": "Lower voltage threshold at the trigger region"
+        },
+        {
+          "label": "E",
+          "text": "Shorter duration of each action potential"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Within one afferent, stimulus intensity is encoded by firing frequency, not spike size.",
+        "whyCorrect": "A stronger stimulus generally produces a larger receptor potential, and a larger or more sustained receptor potential increases the frequency or duration of firing. Action potentials are regenerative and do not grow as the stimulus gets stronger.",
+        "whyWrongByChoice": {
+          "A": "Stimulus strength is not encoded by how fast the action potential travels.",
+          "C": "Action potentials are regenerative; their amplitude does not increase with stimulus intensity.",
+          "D": "The voltage threshold is not what changes; a larger receptor potential simply reaches it more readily.",
+          "E": "Intensity is not signaled by a change in the shape of individual action potentials."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "intensity coding",
+        "firing rate",
+        "LO1"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu18-003",
+      "stem": "A tailor rests a fingertip motionless on a raised seam and continues to feel its sharp edge for as long as the finger stays in place. Sustained firing in afferents associated with which receptor best accounts for this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bulbous corpuscle (Ruffini ending)"
+        },
+        {
+          "label": "B",
+          "text": "Epithelial tactile complex (Merkel disc)"
+        },
+        {
+          "label": "C",
+          "text": "Hair-follicle receptor"
+        },
+        {
+          "label": "D",
+          "text": "Lamellar corpuscle (Pacinian corpuscle)"
+        },
+        {
+          "label": "E",
+          "text": "Tactile corpuscle (Meissner corpuscle)"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Epithelial tactile complexes (Merkel discs) are slowly adapting and signal sustained indentation and edges.",
+        "whyCorrect": "Epithelial tactile complexes signal sustained indentation and fine spatial features such as edges. Because they are slowly adapting, their afferents keep firing while the fingertip stays still, continuing to signal the indentation and the edge.",
+        "whyWrongByChoice": {
+          "A": "Bulbous corpuscles are also slowly adapting, but they respond to skin stretch rather than fine edges.",
+          "C": "Hair-follicle receptors are usually rapidly adapting and signal hair movement on hairy skin.",
+          "D": "Lamellar corpuscles are rapidly adapting and tuned to high-frequency vibration, so they would not fire during a static hold.",
+          "E": "Tactile corpuscles are rapidly adapting and signal changes in light contact and motion, not a maintained edge."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Merkel disc",
+        "slowly adapting",
+        "receptor identification",
+        "LO1",
+        "LO2"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-004",
+      "stem": "A blindfolded volunteer feels a soft brush being drawn lightly across a fingertip pad. The afferents under study fire briefly while the brush moves but fall silent when it stops and is held in place. With which receptor are these afferents most likely associated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bulbous corpuscle (Ruffini ending)"
+        },
+        {
+          "label": "B",
+          "text": "Epithelial tactile complex (Merkel disc)"
+        },
+        {
+          "label": "C",
+          "text": "Golgi tendon organ"
+        },
+        {
+          "label": "D",
+          "text": "Muscle spindle"
+        },
+        {
+          "label": "E",
+          "text": "Tactile corpuscle (Meissner corpuscle)"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Tactile corpuscles (Meissner corpuscles) are rapidly adapting and signal changes in light contact and motion across the skin.",
+        "whyCorrect": "Tactile corpuscles signal changes in light contact, motion across the skin, and low-frequency vibration. As rapidly adapting receptors they emphasize change, so firing stops when the contact becomes constant.",
+        "whyWrongByChoice": {
+          "A": "Bulbous corpuscles are slowly adapting and respond to skin stretch.",
+          "B": "Epithelial tactile complexes are slowly adapting and would continue to fire while the brush is held on the skin.",
+          "C": "Golgi tendon organs are proprioceptors that signal muscle tension, not skin contact.",
+          "D": "Muscle spindles are proprioceptors that signal muscle length and changes in length."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Meissner corpuscle",
+        "rapidly adapting",
+        "receptor identification",
+        "LO1",
+        "LO2"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-005",
+      "stem": "A 6-year-old boy has had joint contractures since birth and walks with a wide-based, unsteady gait. He cannot report the direction of passive toe movement, and he sways markedly when standing with his eyes closed. Genetic testing shows biallelic loss-of-function variants in PIEZO2. Which of the following is the most direct consequence of this defect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Disorganization of the cortical body map for the limbs"
+        },
+        {
+          "label": "B",
+          "text": "Failure of voltage-gated channels to regenerate action potentials"
+        },
+        {
+          "label": "C",
+          "text": "Loss of inhibitory interneurons between neighboring pathways"
+        },
+        {
+          "label": "D",
+          "text": "Slowed conduction along large myelinated afferents"
+        },
+        {
+          "label": "E",
+          "text": "Smaller receptor potentials in mechanosensory endings"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "PIEZO2 is a mechanically activated cation channel; losing it reduces receptor-potential generation and afferent firing to mechanical stimuli.",
+        "whyCorrect": "Mechanical deformation normally opens PIEZO2 channels, and the inward cation current depolarizes the receptive ending to generate a receptor potential. Reduced PIEZO2 function therefore decreases receptor potentials and afferent firing, impairing proprioception and touch (distal arthrogryposis with impaired proprioception and touch).",
+        "whyWrongByChoice": {
+          "A": "The primary problem is reduced peripheral transduction, not a change in somatotopic organization.",
+          "B": "Voltage-gated channel function is separate from the mechanically activated channel that is lost.",
+          "C": "Lateral inhibition circuitry is not what PIEZO2 provides; the channel acts at the receptive ending.",
+          "D": "The defect is in transduction at the receptive ending, not in conduction along the axon."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "PIEZO2",
+        "DAIPT",
+        "sensory transduction",
+        "proprioception",
+        "LO1"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-006",
+      "stem": "A blunt probe is pressed into the fingertip and held at a constant depth for 5 seconds. Which firing pattern is expected in an afferent associated with a slowly adapting receptor?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A brief burst at onset, then silence until removal"
+        },
+        {
+          "label": "B",
+          "text": "A rate that rises steadily for the full 5 seconds"
+        },
+        {
+          "label": "C",
+          "text": "A steady rate with progressively smaller spikes"
+        },
+        {
+          "label": "D",
+          "text": "Highest rate at onset, then a lower sustained rate"
+        },
+        {
+          "label": "E",
+          "text": "No firing during the hold, then a burst at removal"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Slowly adapting (tonic) afferents fire fastest at onset and then continue at a lower sustained rate while the stimulus is held.",
+        "whyCorrect": "Afferents of slowly adapting receptors keep firing while an effective stimulus is held constant. Their rate is usually highest at stimulus onset and then declines to a lower sustained rate, which signals that the stimulus is still present.",
+        "whyWrongByChoice": {
+          "A": "A burst at onset followed by silence describes a rapidly adapting (phasic) receptor.",
+          "B": "Adaptation is a decline, not a rise, in firing rate during a constant stimulus.",
+          "C": "The amplitude of individual action potentials does not decrease as firing rate falls.",
+          "E": "Slowly adapting afferents do fire during the hold; an isolated burst at removal is a feature of some rapidly adapting receptors."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "slowly adapting",
+        "tonic receptor",
+        "adaptation",
+        "LO2"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu18-007",
+      "stem": "A constant indentation is maintained on the skin, and the firing rate of the afferent supplying that spot gradually falls. Which of the following changes most likely accompanies this decline?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreased amplitude of individual action potentials"
+        },
+        {
+          "label": "B",
+          "text": "Decreased conduction velocity along the afferent"
+        },
+        {
+          "label": "C",
+          "text": "Decreased receptor potential at the receptive ending"
+        },
+        {
+          "label": "D",
+          "text": "Increased number of afferents recruited nearby"
+        },
+        {
+          "label": "E",
+          "text": "Increased voltage threshold at the trigger region"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Receptor adaptation reflects a smaller depolarizing receptor potential during a constant stimulus, not smaller action potentials.",
+        "whyCorrect": "Receptor adaptation is a decline in firing rate while the stimulus remains constant. A smaller depolarizing receptor potential lowers the firing rate, or stops firing if the trigger region no longer reaches threshold.",
+        "whyWrongByChoice": {
+          "A": "The amplitude of individual action potentials does not decrease as the firing rate falls.",
+          "B": "Adaptation describes a change in firing rate, not in how fast action potentials conduct.",
+          "D": "Recruitment of more afferents signals a stronger or more extensive stimulus, not adaptation.",
+          "E": "Adaptation is explained by a declining receptor potential, not by a shift in the threshold voltage."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "adaptation",
+        "receptor potential",
+        "LO2"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-008",
+      "stem": "Skin region X is supplied by densely packed touch afferents with small receptive fields; skin region Y is supplied by sparse afferents with large receptive fields. Two points at the same close spacing are applied simultaneously to each region. Which result is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "One point felt in X and one point felt in Y"
+        },
+        {
+          "label": "B",
+          "text": "One point felt in X and two points felt in Y"
+        },
+        {
+          "label": "C",
+          "text": "Two points felt in X and no contact felt in Y"
+        },
+        {
+          "label": "D",
+          "text": "Two points felt in X and one point felt in Y"
+        },
+        {
+          "label": "E",
+          "text": "Two points felt in X and two points felt in Y"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "High receptor density and small receptive fields give a lower two-point threshold.",
+        "whyCorrect": "When many afferents with small receptive fields sample a region, two nearby touches are more likely to produce distinguishable patterns of activity. This is why the fingertips have a lower two-point threshold than the forearm: at the same close spacing, touches feel distinct on a fingertip but like one on the forearm.",
+        "whyWrongByChoice": {
+          "A": "Region X has the organization that favors resolving two nearby contacts.",
+          "B": "This reverses the relationship; small fields and high density improve spatial discrimination.",
+          "C": "Large receptive fields reduce spatial precision; they do not prevent detection of contact.",
+          "E": "Large, sparse receptive fields in Y make two close contacts likely to be felt as one."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "two-point discrimination",
+        "receptive field",
+        "LO3"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu18-009",
+      "stem": "Second-order neuron P receives synapses from a dozen primary touch afferents that sample different patches of skin. Second-order neuron Q receives input from a single primary afferent. Compared with Q, activity in P is expected to provide which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Better detection of weak touch and less precise localization"
+        },
+        {
+          "label": "B",
+          "text": "Better detection of weak touch and more precise localization"
+        },
+        {
+          "label": "C",
+          "text": "Equal detection of weak touch and equal precision of localization"
+        },
+        {
+          "label": "D",
+          "text": "Poorer detection of weak touch and less precise localization"
+        },
+        {
+          "label": "E",
+          "text": "Poorer detection of weak touch and more precise localization"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Convergence improves detection of weak stimuli but reduces spatial precision.",
+        "whyCorrect": "With convergence, a weak touch can activate several afferents whose combined input makes the second-order neuron fire even when no single input is strong enough. Because those afferents sample different patches of skin, the neuron's firing alone does not identify which patch was touched.",
+        "whyWrongByChoice": {
+          "B": "Pooling inputs from different patches loses, rather than sharpens, information about location.",
+          "C": "The two wiring patterns differ in both sensitivity and spatial precision.",
+          "D": "Detection improves with convergence; only spatial precision suffers.",
+          "E": "Summed input from many afferents makes detection of weak touch easier, not harder."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "convergence",
+        "spatial discrimination",
+        "LO3"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu18-010",
+      "stem": "In an experiment, a drug suppresses the inhibitory interneurons that link neighboring touch pathways, while firing in the primary afferents is unchanged. Which of the following findings is most likely on testing of the fingertip?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Touch felt as cooling, with an unchanged two-point threshold"
+        },
+        {
+          "label": "B",
+          "text": "Touch no longer felt, with a smaller two-point threshold"
+        },
+        {
+          "label": "C",
+          "text": "Touch no longer felt, with an unchanged two-point threshold"
+        },
+        {
+          "label": "D",
+          "text": "Touch still felt, with a larger two-point threshold"
+        },
+        {
+          "label": "E",
+          "text": "Touch still felt, with a smaller two-point threshold"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Weakened lateral inhibition leaves touch detectable but increases the spacing needed to feel two points.",
+        "whyCorrect": "Lateral inhibition reduces activity between two response peaks, making them easier to distinguish. If inhibition is weakened while peripheral input stays the same, touch may still be felt, but the contacts must be farther apart to be perceived as two.",
+        "whyWrongByChoice": {
+          "A": "The type of sensation depends on which pathway is active, which the drug does not change.",
+          "B": "Detection is preserved and discrimination worsens; neither part of this choice fits.",
+          "C": "Peripheral input is unchanged, so touch is still detected.",
+          "E": "Less inhibition means less suppression between peaks, so discrimination worsens rather than improves."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lateral inhibition",
+        "two-point discrimination",
+        "LO3"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu18-011",
+      "stem": "In a research study, an investigator electrically stimulates a single afferent that normally responds to non-noxious cooling of the fingertip. Increasing the stimulation frequency, with no change in skin temperature or contact, would most likely cause the subject to report which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A sensation of coolness spreading up the forearm"
+        },
+        {
+          "label": "B",
+          "text": "A sensation of pressure replacing the coolness"
+        },
+        {
+          "label": "C",
+          "text": "A sensation of warmth replacing the coolness"
+        },
+        {
+          "label": "D",
+          "text": "A stronger sensation of coolness at the same site"
+        },
+        {
+          "label": "E",
+          "text": "No change, because the skin itself is unchanged"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Which pathway is active signals the type of sensation; firing rate within that pathway signals intensity.",
+        "whyCorrect": "In labeled-line coding, the central nervous system identifies the type of sensation by which sensory pathway is active. Firing rate alone does not identify the type of sensation; in any pathway, a higher rate can signal a stronger stimulus.",
+        "whyWrongByChoice": {
+          "A": "Perceived location depends on where activity falls in the somatotopic map, which is not changed by firing rate.",
+          "B": "Pressure is signaled by activity in mechanoreceptive afferents; a faster rate in a cooling pathway does not change modality.",
+          "C": "Warming is signaled by a separate thermoreceptor population, not by the rate in the cooling pathway.",
+          "E": "Perception follows activity in the pathway; a higher firing rate can signal a stronger stimulus even without a skin change."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "labeled line",
+        "intensity coding",
+        "thermoreceptors",
+        "LO4"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu18-012",
+      "stem": "A man with a spinal cord injury has an electrode array placed over the hand representation of his primary somatosensory cortex. Stimulation at one site makes him feel a touch on the index finger although nothing contacts his hand. Moving the stimulation to a different site within the same representation would most likely change which aspect of the evoked sensation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "How long the sensation is felt"
+        },
+        {
+          "label": "B",
+          "text": "How quickly the sensation fades"
+        },
+        {
+          "label": "C",
+          "text": "How strong the sensation feels"
+        },
+        {
+          "label": "D",
+          "text": "What type of sensation is felt"
+        },
+        {
+          "label": "E",
+          "text": "Where on the hand it is felt"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The location of activity within the somatotopic map of primary somatosensory cortex determines where on the body a sensation is felt.",
+        "whyCorrect": "Somatotopy is the orderly representation of body regions in the nervous system. Direct stimulation of the hand representation evoked touch without skin contact, and stimulating different sites in that cortical map shifted where on the hand the touch was felt.",
+        "whyWrongByChoice": {
+          "A": "Duration is signaled by the timing of afferent firing, not by the stimulated map site.",
+          "B": "How firing declines over time reflects adaptation, not somatotopic position.",
+          "C": "Intensity is conveyed by firing rate and recruitment, not by which site in the map is active.",
+          "D": "The type of sensation depends on which sensory pathway is active (labeled lines), not on map position."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "somatotopy",
+        "primary somatosensory cortex",
+        "cortical stimulation",
+        "LO4"
+      ],
+      "topicId": "somatosensory-encoding-and-perception",
+      "topicName": "Somatosensory Encoding and Perception",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-001",
+      "stem": "A 22-year-old man steps barefoot on a thumbtack. He feels an immediate, sharp, well-localized jab in the sole of his foot, followed a moment later by a dull ache. Which afferent fibers contribute most to the initial sensation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Heavily myelinated A-alpha fibers"
+        },
+        {
+          "label": "B",
+          "text": "Heavily myelinated A-beta fibers"
+        },
+        {
+          "label": "C",
+          "text": "Thinly myelinated A-delta fibers"
+        },
+        {
+          "label": "D",
+          "text": "Unmyelinated C fibers of small diameter"
+        },
+        {
+          "label": "E",
+          "text": "Unmyelinated fibers of large diameter"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "First (fast) pain is carried by thinly myelinated A-delta fibers.",
+        "whyCorrect": "A-delta fibers have a larger diameter than C fibers and are thinly myelinated, so they conduct more rapidly. They contribute the earlier, sharp, better-localized sensation called first or fast pain, while C fibers contribute the later ache.",
+        "whyWrongByChoice": {
+          "A": "The lecture assigns nociceptive signaling to A-delta and C fibers; heavily myelinated A-alpha fibers are not the afferents described for first pain.",
+          "B": "Nociceptive action potentials travel in A-delta or C fibers, not in heavily myelinated A-beta fibers.",
+          "D": "C fibers conduct slowly and contribute to the later dull, aching second pain, not the immediate sharp jab.",
+          "E": "The fast nociceptive afferents are thinly myelinated; the unmyelinated nociceptive fibers (C fibers) are the smaller and slower group."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "A-delta fibers",
+        "first pain",
+        "LO2"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu19-002",
+      "stem": "A 48-year-old woman has a small tumor compressing the left anterolateral white matter of the spinal cord at T8. Motor strength is normal. Where is pinprick sensation most likely to be reduced?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both legs equally"
+        },
+        {
+          "label": "B",
+          "text": "Left arm"
+        },
+        {
+          "label": "C",
+          "text": "Left leg"
+        },
+        {
+          "label": "D",
+          "text": "Right arm"
+        },
+        {
+          "label": "E",
+          "text": "Right leg"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "A unilateral anterolateral pathway lesion reduces pain on the contralateral side below the lesion.",
+        "whyCorrect": "Dorsal-horn projection axons cross the spinal midline and then ascend in the anterolateral pathway on the side opposite the stimulus. The left anterolateral pathway at T8 therefore carries nociceptive information that originated from the right side of the body below that level, such as the right leg.",
+        "whyWrongByChoice": {
+          "A": "The lesion is unilateral; only crossed axons from the opposite side run through the damaged left pathway.",
+          "B": "The left arm is above the lesion and is ipsilateral; its nociceptive information ascends on the right and enters above T8.",
+          "C": "Nociceptive input from the left leg crosses in the cord and ascends on the right, so a left-sided tract lesion spares it.",
+          "D": "Axons carrying information from the arm join the pathway above T8, so they do not pass through the lesion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "anterolateral pathway",
+        "contralateral deficit",
+        "LO4"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-003",
+      "stem": "An investigator records from a single cutaneous nociceptive afferent while applying a mild noxious heat stimulus and then a stronger one of equal duration. Both stimuli bring the trigger region to threshold. Compared with the mild stimulus, the recording during the stronger stimulus most likely shows which pattern?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Shorter spikes at a higher rate"
+        },
+        {
+          "label": "B",
+          "text": "Spikes of equal height at a higher rate"
+        },
+        {
+          "label": "C",
+          "text": "Spikes of equal height at a lower rate"
+        },
+        {
+          "label": "D",
+          "text": "Taller spikes at a higher rate"
+        },
+        {
+          "label": "E",
+          "text": "Taller spikes at an unchanged rate"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Stronger suprathreshold stimuli raise firing frequency, not action potential amplitude.",
+        "whyCorrect": "A stronger stimulus produces a larger receptor potential. Once threshold is crossed, greater or more sustained nociceptor activation increases the frequency or duration of action potential firing, but the amplitude of each action potential does not change.",
+        "whyWrongByChoice": {
+          "A": "Action potential amplitude does not fall as the stimulus strengthens.",
+          "C": "Greater nociceptor activation increases, not decreases, the afferent firing rate.",
+          "D": "The rate does rise, but the amplitude of individual action potentials stays the same.",
+          "E": "Individual action potentials do not grow with stimulus strength; intensity is signaled by firing rate, which changes."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "receptor potential",
+        "frequency coding",
+        "LO1"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu19-004",
+      "stem": "A 30-year-old woman has a sunburn on her shoulders. A warm shower that was comfortable last week now hurts where the skin is burned. Recordings in an experimental model of this state show that the same warm stimulus evokes a larger receptor potential at cutaneous afferent endings in the injured skin. Which process best explains her symptom?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A higher threshold at the afferent trigger region"
+        },
+        {
+          "label": "B",
+          "text": "Altered processing within central neural circuits"
+        },
+        {
+          "label": "C",
+          "text": "Failure of projection axons to cross the midline"
+        },
+        {
+          "label": "D",
+          "text": "Increased responsiveness of peripheral nociceptors"
+        },
+        {
+          "label": "E",
+          "text": "Loss of the thin myelin on fast afferent fibers"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Peripheral sensitization: after injury or inflammation, nociceptors respond more to the same stimulus.",
+        "whyCorrect": "After local tissue injury or inflammation, peripheral nociceptors become more responsive, so the same stimulus produces a larger receptor potential. A previously subthreshold stimulus can then reach threshold, increasing the nociceptive input delivered to the central nervous system. This is peripheral sensitization.",
+        "whyWrongByChoice": {
+          "A": "A higher threshold would make firing less likely, the opposite of what she experiences.",
+          "B": "The lecture defines this phenomenon as a change at the peripheral nociceptor, and the recorded change is at the afferent ending, not in central circuits.",
+          "C": "Crossing of projection axons determines the side of the pathway, not the responsiveness of injured skin.",
+          "E": "Loss of myelin would slow or block A-delta conduction; it would not enlarge the receptor potential at the ending."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "peripheral sensitization",
+        "LO1"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-005",
+      "stem": "A student traces a nociceptive signal from the right hand toward the thalamus. In the major ascending pathway, which axon crosses the midline, and where does it cross?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal-horn projection neuron axon, in the brainstem"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal-horn projection neuron axon, in the spinal cord"
+        },
+        {
+          "label": "C",
+          "text": "Primary afferent axon, in the brainstem"
+        },
+        {
+          "label": "D",
+          "text": "Primary afferent axon, within the dorsal root"
+        },
+        {
+          "label": "E",
+          "text": "Thalamic neuron axon, on its way to the cortex"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The second-order (projection) axon decussates within the spinal cord.",
+        "whyCorrect": "Primary nociceptive afferents terminate in the dorsal horn. The dorsal-horn projection neuron, the second-order neuron, sends its axon across the spinal midline within the cord, and it then ascends in the contralateral anterolateral pathway to the thalamus.",
+        "whyWrongByChoice": {
+          "A": "The correct neuron, but its axon crosses within the spinal cord before ascending.",
+          "C": "Primary nociceptive afferents end in the ipsilateral dorsal horn and do not ascend to cross in the brainstem.",
+          "D": "The primary afferent enters and terminates in the dorsal horn on the same side; it does not cross in the dorsal root.",
+          "E": "Thalamic neurons receive information that has already crossed at the spinal level."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "decussation",
+        "second-order neuron",
+        "LO3"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu19-006",
+      "stem": "A 41-year-old man has a small unilateral spinal cord lesion. Pinprick sensation is reduced over a band on the left hand and forearm. Pinprick is normal over the right arm, the trunk, and both legs. Which lesion site best accounts for this pattern?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left anterolateral pathway at cervical levels"
+        },
+        {
+          "label": "B",
+          "text": "Left dorsal horn at cervical levels"
+        },
+        {
+          "label": "C",
+          "text": "Right anterolateral pathway at cervical levels"
+        },
+        {
+          "label": "D",
+          "text": "Right anterolateral pathway at thoracic levels"
+        },
+        {
+          "label": "E",
+          "text": "Right dorsal horn at cervical levels"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Dorsal-horn disruption is before decussation: an ipsilateral deficit limited to the represented region.",
+        "whyCorrect": "Dorsal-horn circuitry processes nociceptive input before projection axons cross. A unilateral dorsal-horn lesion prevents primary afferent input from activating projection neurons, giving an ipsilateral deficit confined to the body region represented by the damaged circuitry. Normal pain in the legs argues against a lesion of the crossed ascending pathway.",
+        "whyWrongByChoice": {
+          "A": "This would predominantly reduce pain on the right side of the body below the lesion, including the right leg.",
+          "C": "This would reduce pain on the left side below the lesion, including the left trunk and left leg, which are normal here.",
+          "D": "A thoracic tract lesion would affect the left leg and spare the arm, the reverse of this pattern.",
+          "E": "A right dorsal-horn lesion acts before decussation and would reduce pain in the right arm region."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "dorsal horn lesion",
+        "ipsilateral deficit",
+        "LO4"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu19-007",
+      "stem": "A 19-year-old woman is deeply asleep when her hand slips against a hot radiator. She wakes abruptly. Which component of the anterolateral system carries nociceptive signals to the brainstem region that contributes to this arousal?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal column"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal root"
+        },
+        {
+          "label": "C",
+          "text": "Spinomesencephalic tract"
+        },
+        {
+          "label": "D",
+          "text": "Spinoreticular tract"
+        },
+        {
+          "label": "E",
+          "text": "Spinothalamic tract"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The spinoreticular tract projects to the reticular formation and contributes to arousal from noxious stimuli.",
+        "whyCorrect": "The anterolateral system includes the spinoreticular tract, which carries nociceptive signals to the brainstem reticular formation and contributes to arousal in response to noxious stimuli.",
+        "whyWrongByChoice": {
+          "A": "The dorsal column is not part of the anterolateral system and is not the nociceptive pathway described.",
+          "B": "The dorsal root carries primary afferents into the cord, not ascending output to the brainstem.",
+          "C": "This tract projects to midbrain regions involved in descending pain modulation.",
+          "E": "The spinothalamic tract carries nociceptive information to the thalamus for relay to cortex; arousal is attributed to a different component."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "spinoreticular tract",
+        "arousal",
+        "LO3"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-008",
+      "stem": "A 55-year-old man has a neuropathy that selectively destroys small unmyelinated afferent fibers while sparing thinly myelinated ones. He accidentally grasps a hot oven rack with the affected hand. Which experience is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Burning that precedes the sharp sting"
+        },
+        {
+          "label": "B",
+          "text": "Neither a sharp sting nor any burning"
+        },
+        {
+          "label": "C",
+          "text": "No sharp sting, delayed burning only"
+        },
+        {
+          "label": "D",
+          "text": "Normal sharp sting and normal later burning"
+        },
+        {
+          "label": "E",
+          "text": "Prompt sharp sting, little later burning"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Losing C fibers removes second (slow, burning) pain while sparing A-delta first pain.",
+        "whyCorrect": "The same noxious heat activates both fiber types. Faster, thinly myelinated A-delta fibers carry the initial sharp sting; slower, unmyelinated C fibers carry the later diffuse burning. Selective loss of unmyelinated fibers leaves the early sting and reduces the lingering burn.",
+        "whyWrongByChoice": {
+          "A": "C fibers conduct more slowly than A-delta fibers, so the diffuse component never arrives first.",
+          "B": "A-delta fibers remain functional, so the early sharp component is preserved.",
+          "C": "This is the pattern expected with loss of A-delta fibers, which are spared here.",
+          "D": "Loss of the unmyelinated C fibers reduces the later, diffuse burning component."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "C fibers",
+        "second pain",
+        "LO2"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-009",
+      "stem": "A 29-year-old woman has a lesion confined to the right anterolateral pathway at T6 and reduced pain sensation in the left leg. When her left foot is pricked with a pin, which event is most likely still normal?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cortical input about the location of the pinprick"
+        },
+        {
+          "label": "B",
+          "text": "Nociceptive input arriving at the right thalamus"
+        },
+        {
+          "label": "C",
+          "text": "Primary-afferent conduction into the left dorsal horn"
+        },
+        {
+          "label": "D",
+          "text": "Sharp sensation perceived from the left foot"
+        },
+        {
+          "label": "E",
+          "text": "Transmission through the right anterolateral pathway"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Find the first interrupted stage: events upstream of an anterolateral lesion remain intact.",
+        "whyCorrect": "Nociceptor activation and primary-afferent conduction in the left leg remain intact, and the afferents still enter the left dorsal horn. The first disrupted event is transmission through the right anterolateral pathway after the projection axons have crossed; reduced input to the thalamus and reduced pain are downstream consequences.",
+        "whyWrongByChoice": {
+          "A": "Higher regions depend on the interrupted ascending input, so they receive less information from the left foot.",
+          "B": "Less nociceptive information from the left leg reaches the thalamus because the crossed axons are interrupted.",
+          "D": "Reduced sharp sensation is the downstream consequence of the interrupted pathway.",
+          "E": "This is the first disrupted event; the lesion lies in this pathway."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "first disrupted stage",
+        "case connection",
+        "LO4"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-010",
+      "stem": "A 67-year-old man has a small cortical stroke. When a noxious stimulus is applied to his arm he grimaces, says it is very unpleasant, and pulls away, but he cannot say where on the arm it was applied or how strong it was. The damaged region most likely is which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Brainstem reticular formation"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal-horn local circuitry"
+        },
+        {
+          "label": "C",
+          "text": "Midbrain modulatory regions"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral A-delta afferents"
+        },
+        {
+          "label": "E",
+          "text": "Somatosensory cortex"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Somatosensory cortical processing gives pain its perceived location, intensity, and quality.",
+        "whyCorrect": "The thalamus relays nociceptive information to distributed cortical regions. Somatosensory cortical processing contributes to the perceived location, intensity, and quality of a noxious stimulus, while other regions process unpleasantness, attention, and protective behavior. Damage can therefore impair some features while others remain.",
+        "whyWrongByChoice": {
+          "A": "The reticular formation contributes to arousal; his deficit is in judging location and intensity.",
+          "B": "A dorsal-horn lesion would reduce transmission from the region; his unpleasantness and withdrawal are preserved, and the stroke is cortical.",
+          "C": "These regions take part in descending pain modulation, not in judging where a stimulus is.",
+          "D": "Loss of peripheral afferents would reduce the nociceptive input itself rather than selectively impair cortical judgments."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "somatosensory cortex",
+        "higher processing",
+        "LO4"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-011",
+      "stem": "During surgery under general anesthesia, a skin incision produces vigorous firing in cutaneous A-delta and C afferents, yet the unconscious patient has no experience of the incision. This situation is best described as which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Failure of sensory transduction"
+        },
+        {
+          "label": "B",
+          "text": "Nociception without pain"
+        },
+        {
+          "label": "C",
+          "text": "Pain without nociception"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral sensitization"
+        },
+        {
+          "label": "E",
+          "text": "Second pain without first pain"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Nociception is the neural detection and transmission of noxious stimuli; pain is the experience from central processing.",
+        "whyCorrect": "Nociception describes the neural processes that detect and transmit information about noxious stimuli. Pain is the experience that emerges through central processing of that information. Nociceptor activity can contribute to pain, but the peripheral signal and the experience are not identical.",
+        "whyWrongByChoice": {
+          "A": "The afferents fire vigorously, so the stimulus was transduced and action potentials were initiated.",
+          "C": "The reverse is occurring: noxious information is detected and transmitted, but no experience emerges.",
+          "D": "Sensitization is increased nociceptor responsiveness after injury or inflammation; it does not describe absent experience.",
+          "E": "Both fiber types are firing; the distinction here is between the neural signal and the experience."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "nociception vs pain",
+        "LO1"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu19-012",
+      "stem": "A 60-year-old man undergoes a procedure that interrupts the left anterolateral pathway in the upper thoracic cord to treat cancer pain in the right leg. Afterward the pain is much reduced but not abolished. Which statement best explains the incomplete relief?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A-delta fibers conduct too fast to be blocked"
+        },
+        {
+          "label": "B",
+          "text": "C fibers bypass the dorsal horn entirely"
+        },
+        {
+          "label": "C",
+          "text": "Nociceptive signals ascend by several routes"
+        },
+        {
+          "label": "D",
+          "text": "Primary afferents ascend directly to the thalamus"
+        },
+        {
+          "label": "E",
+          "text": "Projection axons cross again in the brainstem"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "An anterolateral lesion gives a predominant, not necessarily complete, contralateral deficit.",
+        "whyCorrect": "The predicted contralateral deficit is the predominant deficit rather than a complete loss. Nociceptive information ascends through multiple distributed and partly redundant routes, so disrupting one route reduces transmission without eliminating every component of the pain experience.",
+        "whyWrongByChoice": {
+          "A": "Conduction velocity of peripheral fibers has no bearing on interruption of a central tract.",
+          "B": "Both A-delta and C primary afferents terminate in the dorsal horn.",
+          "D": "Primary nociceptive afferents end in the dorsal horn; second-order projection neurons carry the output upward.",
+          "E": "The lecture describes a single crossing within the spinal cord; no second crossing restores the signal."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "redundant pathways",
+        "anterolateral pathway",
+        "LO4"
+      ],
+      "topicId": "nociception-and-ascending-pain-transmission",
+      "topicName": "Nociception and Ascending Pain Transmission",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-001",
+      "stem": "A 7-year-old boy bangs his shin on a coffee table. His mother presses firmly on the skin around the bruise and massages it, and within seconds he says it hurts less, although the bruise itself is unchanged. Increased activity in which of the following afferent populations best explains the relief?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A-beta low-threshold mechanoreceptive fibers"
+        },
+        {
+          "label": "B",
+          "text": "A-delta thinly myelinated nociceptive fibers"
+        },
+        {
+          "label": "C",
+          "text": "C unmyelinated polymodal nociceptive fibers"
+        },
+        {
+          "label": "D",
+          "text": "Descending noradrenergic brainstem fibers"
+        },
+        {
+          "label": "E",
+          "text": "Visceral afferent fibers of the same segment"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Touch and pressure input carried by large-diameter A-beta afferents recruits local dorsal-horn inhibition and reduces ascending nociceptive transmission.",
+        "whyCorrect": "Large-diameter, low-threshold A-beta mechanoreceptive afferents recruit local inhibitory circuitry in the dorsal horn. That inhibition lowers projection-neuron firing even though the noxious stimulus and the peripheral nociceptors remain active, which is why rubbing or pressing near an injury temporarily eases pain.",
+        "whyWrongByChoice": {
+          "B": "More nociceptive afferent activity would add excitation to projection neurons and increase pain.",
+          "C": "More C-fiber activity strengthens nociceptive excitation in the dorsal horn rather than gating it.",
+          "D": "Descending noradrenergic input does suppress transmission, but it is recruited by brainstem context, not by rubbing the skin.",
+          "E": "Visceral afferents converging on the segment explain referred pain, not relief from rubbing."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "segmental gating",
+        "A-beta afferents"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-002",
+      "stem": "In an experimental spinal cord preparation, an inhibitory interneuron is activated whose synapses end on the central terminal of a nociceptive primary afferent. The peripheral nociceptor continues to fire at an unchanged rate. Which of the following is the immediate consequence within the dorsal horn?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fewer action potentials arise in the nociceptor"
+        },
+        {
+          "label": "B",
+          "text": "Less excitatory transmitter leaves the afferent ending"
+        },
+        {
+          "label": "C",
+          "text": "Mechanoreceptive afferents lose their local influence"
+        },
+        {
+          "label": "D",
+          "text": "More excitatory transmitter leaves the afferent ending"
+        },
+        {
+          "label": "E",
+          "text": "The projection neuron reaches threshold more readily"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Presynaptic inhibition reduces excitatory neurotransmitter release from the nociceptive afferent's central terminal.",
+        "whyCorrect": "Presynaptic inhibition acts on the central terminal of the primary afferent and decreases the excitatory neurotransmitter it releases into dorsal-horn circuitry. The afferent's influence on projection-neuron output falls, so ascending transmission decreases even though the nociceptor keeps firing.",
+        "whyWrongByChoice": {
+          "A": "The peripheral nociceptor and primary afferent can remain fully active during segmental gating.",
+          "C": "Presynaptic inhibition of a nociceptive terminal does not remove mechanoreceptive input from the circuit.",
+          "D": "Greater release is what happens when presynaptic inhibition is reduced, not increased.",
+          "E": "Reaching threshold more readily follows reduced postsynaptic inhibition, the opposite kind of change."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "segmental gating",
+        "presynaptic inhibition"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-003",
+      "stem": "A drug that blocks inhibitory synapses is applied locally to the dorsal horn of an anesthetized animal. A fixed noxious heat stimulus is then delivered to the paw, and recordings confirm that primary-afferent discharge is identical to the pre-drug recording. Which of the following additional findings is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Afferent terminals release less transmitter"
+        },
+        {
+          "label": "B",
+          "text": "Peripheral nociceptors double their discharge"
+        },
+        {
+          "label": "C",
+          "text": "Projection neurons fire at a higher frequency"
+        },
+        {
+          "label": "D",
+          "text": "Projection neurons fire at a lower frequency"
+        },
+        {
+          "label": "E",
+          "text": "Projection neurons need stronger input to fire"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Reduced local inhibition facilitates nociceptive transmission without any increase in peripheral nociceptor activity.",
+        "whyCorrect": "When presynaptic inhibition falls, more excitatory transmitter is released; when postsynaptic inhibition falls, excitatory input has a greater effect on the projection neuron. Either way the projection neuron reaches threshold more readily and can fire at a higher frequency with no corresponding increase in peripheral input.",
+        "whyWrongByChoice": {
+          "A": "Removing presynaptic inhibition increases transmitter release from the afferent terminal.",
+          "B": "The recordings show afferent discharge is unchanged; the change is in dorsal-horn processing.",
+          "D": "Lower firing would follow increased, not blocked, inhibition.",
+          "E": "Loss of inhibition lets the projection neuron reach threshold more readily, not less."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "segmental gating",
+        "disinhibition"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-004",
+      "stem": "Investigators studying pain control describe a region that combines ascending nociceptive information with behavioral, cognitive and emotional context and then recruits brainstem pathways that regulate dorsal-horn processing. Which of the following structures are they describing?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal root ganglion"
+        },
+        {
+          "label": "B",
+          "text": "Locus coeruleus"
+        },
+        {
+          "label": "C",
+          "text": "Nucleus raphe magnus"
+        },
+        {
+          "label": "D",
+          "text": "Periaqueductal gray"
+        },
+        {
+          "label": "E",
+          "text": "Rostral ventromedial medulla"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The periaqueductal gray integrates nociceptive input with context and recruits descending brainstem pathways.",
+        "whyCorrect": "The PAG integrates ascending nociceptive information with behavioral, cognitive and emotional context, and uses it to recruit brainstem pathways that regulate the dorsal horn. It is the link between higher-order evaluation and descending control.",
+        "whyWrongByChoice": {
+          "A": "The dorsal root ganglion holds primary-afferent cell bodies and plays no role in integrating context.",
+          "B": "The locus coeruleus is a parallel, predominantly inhibitory noradrenergic output to the dorsal horn, not the integrator.",
+          "C": "The nucleus raphe magnus is part of the RVM output stage.",
+          "E": "The RVM provides bidirectional output to the dorsal horn after being recruited."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "descending modulation",
+        "PAG"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-005",
+      "stem": "An investigational drug selectively increases the activity of a brainstem nucleus whose neurons release norepinephrine onto circuits of the spinal dorsal horn. Which of the following correctly pairs this nucleus with its usual effect on nociceptive transmission?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Locus coeruleus; transmission is facilitated"
+        },
+        {
+          "label": "B",
+          "text": "Locus coeruleus; transmission is suppressed"
+        },
+        {
+          "label": "C",
+          "text": "Nucleus raphe magnus; transmission is suppressed"
+        },
+        {
+          "label": "D",
+          "text": "Periaqueductal gray; transmission is facilitated"
+        },
+        {
+          "label": "E",
+          "text": "Rostral ventromedial medulla; output is bidirectional"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The locus coeruleus is a parallel, predominantly inhibitory noradrenergic pathway to the dorsal horn.",
+        "whyCorrect": "Noradrenergic neurons of the locus coeruleus project to the spinal dorsal horn, where norepinephrine commonly suppresses nociceptive transmission. It runs in parallel with the RVM pathway and is predominantly inhibitory.",
+        "whyWrongByChoice": {
+          "A": "The nucleus is right, but norepinephrine in the dorsal horn commonly suppresses rather than facilitates transmission.",
+          "C": "The raphe magnus belongs to the RVM, whose signaling is associated with serotonin rather than norepinephrine.",
+          "D": "The PAG integrates context and recruits other pathways; it is not the noradrenergic projection.",
+          "E": "The RVM is bidirectional, but it is not the noradrenergic nucleus described."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "descending modulation",
+        "locus coeruleus"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-006",
+      "stem": "A 29-year-old firefighter sustains a deep forearm laceration while carrying a child out of a burning building. She notices almost no pain until she is seated in the ambulance, when the forearm begins to throb intensely. The wound has not changed in the interval. Which of the following best explains the low pain during the rescue?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Convergence mislocalized the nociceptive source"
+        },
+        {
+          "label": "B",
+          "text": "Descending facilitation raised dorsal-horn output"
+        },
+        {
+          "label": "C",
+          "text": "Descending inhibition lowered dorsal-horn output"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral nociceptors stopped firing with exertion"
+        },
+        {
+          "label": "E",
+          "text": "Peripheral sensitization lowered afferent discharge"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Higher-order evaluation of behavioral priorities can bias descending pathways toward inhibition, reducing dorsal-horn output despite ongoing nociceptive input.",
+        "whyCorrect": "During an urgent response, evaluation of behavioral priorities may bias descending pathways toward inhibition, so projection-neuron output and ascending transmission fall although the injury keeps generating nociceptive input. When the demand passes, less inhibition or more facilitation makes the pain prominent again.",
+        "whyWrongByChoice": {
+          "A": "Mislocalization would move the pain to another site; here it is simply reduced and later felt at the wound.",
+          "B": "Facilitation would have made the pain more, not less, prominent during the rescue.",
+          "D": "Descending modulation changes perception while peripheral nociceptor activity continues.",
+          "E": "Peripheral sensitization increases, rather than lowers, afferent output from injured tissue."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "descending modulation",
+        "context"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-007",
+      "stem": "A 34-year-old woman has aching pain felt in an area of skin and muscle that is entirely normal on examination. Evaluation shows that the nociceptive input is arising from an inflamed abdominal organ. Which of the following neural arrangements best accounts for where she feels the pain?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Descending pathways facilitate one somatic segment"
+        },
+        {
+          "label": "B",
+          "text": "Inflammatory mediators diffuse into the overlying somatic tissue"
+        },
+        {
+          "label": "C",
+          "text": "Somatic nociceptors in the area become sensitized"
+        },
+        {
+          "label": "D",
+          "text": "Visceral afferents send peripheral branches to the skin"
+        },
+        {
+          "label": "E",
+          "text": "Visceral and somatic afferents share one dorsal-horn neuron"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "In the convergence-projection model, visceral and somatic afferents converge on the same dorsal-horn projection neuron.",
+        "whyCorrect": "Visceral and somatic afferents entering the same spinal region can converge on the same dorsal-horn projection neuron. Input from either source drives that neuron and enters the same ascending pathway, so central processing may attribute visceral activity to the somatic region.",
+        "whyWrongByChoice": {
+          "A": "Descending facilitation changes the amount of pain, not the site to which it is attributed.",
+          "B": "Referral follows shared neural organization; the stimulus and inflammation have not spread.",
+          "C": "The tissue at the perceived site is unaffected, so peripheral sensitization there is not the explanation.",
+          "D": "The model places the shared element in the dorsal horn, not in peripheral branching of visceral fibers."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "referred pain",
+        "convergence-projection"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-008",
+      "stem": "A 40-year-old man has a disorder of an organ lying on the right side of the abdomen. His pain is felt only in right-sided body wall regions and never on the left. Which of the following features of the nociceptive pathway best explains why the sidedness of the source is preserved?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Higher centers receive a labeled line for viscera"
+        },
+        {
+          "label": "B",
+          "text": "Inputs meet after the projection axon decussates"
+        },
+        {
+          "label": "C",
+          "text": "Inputs meet before the projection axon decussates"
+        },
+        {
+          "label": "D",
+          "text": "Projection axons ascend without crossing at all"
+        },
+        {
+          "label": "E",
+          "text": "Visceral afferents cross before entering the cord"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Visceral-somatic convergence occurs in the dorsal horn before the projection axon crosses the midline, so referral can preserve the side of the source.",
+        "whyCorrect": "Convergence takes place in the dorsal horn on the side where the afferents enter, before the projection neuron's axon crosses the spinal midline. Referral patterns therefore reflect the spinal region and side on which the visceral and somatic inputs converge.",
+        "whyWrongByChoice": {
+          "A": "The shared neuron's output does not uniquely identify its source, so there is no separate visceral line.",
+          "B": "Convergence in this model is in the dorsal horn, before the axon crosses, not after.",
+          "D": "Projection-neuron axons do cross the spinal midline before ascending.",
+          "E": "The afferents enter and converge on the same side; they do not cross first."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "referred pain",
+        "laterality"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-009",
+      "stem": "A 62-year-old man develops heavy discomfort across the front of the chest and down the inner left arm while shoveling snow. An ECG shows ST-segment elevation; the chest wall and arm are normal on examination. Cardiac nociceptive afferents enter which of the following spinal regions, where they overlap with somatic afferents from these areas?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lower thoracic segments"
+        },
+        {
+          "label": "B",
+          "text": "Middle sacral segments"
+        },
+        {
+          "label": "C",
+          "text": "Upper cervical segments"
+        },
+        {
+          "label": "D",
+          "text": "Upper lumbar segments"
+        },
+        {
+          "label": "E",
+          "text": "Upper thoracic segments"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "During myocardial ischemia, cardiac visceral afferents enter upper thoracic spinal regions that also receive chest and upper-limb somatic afferents.",
+        "whyCorrect": "Cardiac visceral afferents carry nociceptive information into upper thoracic spinal regions. Somatic afferents from the chest and upper limb enter overlapping segments and may converge on the same projection pathways, so cardiac activity is attributed to those somatic regions.",
+        "whyWrongByChoice": {
+          "A": "Lower thoracic segments do not overlap with the chest and upper-limb input described.",
+          "B": "Sacral segments are remote from the cardiac afferent entry level.",
+          "C": "Upper cervical segments are not where the lecture places the cardiac afferent input.",
+          "D": "Lumbar segments receive lower-limb and lower-trunk input, not cardiac afferents."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "referred pain",
+        "myocardial ischemia"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-010",
+      "stem": "Two weeks after a paw incision in an animal model, primary-afferent firing in response to a standard pinch has returned to its pre-injury level. Dorsal-horn projection neurons, however, now produce far more output for that same afferent input than they did before the injury. Which of the following processes does this pattern indicate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Central sensitization"
+        },
+        {
+          "label": "B",
+          "text": "Convergence-projection"
+        },
+        {
+          "label": "C",
+          "text": "Descending inhibition"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral sensitization"
+        },
+        {
+          "label": "E",
+          "text": "Segmental gating"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "More central nociceptive output to the same afferent input indicates central sensitization.",
+        "whyCorrect": "Central sensitization increases membrane excitability and synaptic efficacy in central nociceptive circuits, so a given afferent input yields greater projection-neuron output. It does not require a continued increase in peripheral nociceptor firing and can outlast the input that started it.",
+        "whyWrongByChoice": {
+          "B": "Convergence explains where pain is localized, not an amplified response to the same input.",
+          "C": "Descending inhibition lowers projection-neuron output rather than amplifying it.",
+          "D": "Peripheral sensitization would show more primary-afferent firing to the same stimulus, which is absent here.",
+          "E": "Gating by local inhibition reduces output and is a moment-to-moment change, not a lasting gain in the circuit."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "sensitization",
+        "central sensitization"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu20-011",
+      "stem": "A 51-year-old man has had burning pain over the left side of the trunk for 3 months. The soft brush of a cotton shirt on that skin now provokes sharp pain. Which of the following correctly names this response and gives a mechanism that can produce it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Allodynia; mechanoreceptive input drives projection neurons"
+        },
+        {
+          "label": "B",
+          "text": "Allodynia; nociceptors fire more to a noxious stimulus"
+        },
+        {
+          "label": "C",
+          "text": "Hyperalgesia; mechanoreceptive input drives projection neurons"
+        },
+        {
+          "label": "D",
+          "text": "Hyperalgesia; nociceptors fire more to a noxious stimulus"
+        },
+        {
+          "label": "E",
+          "text": "Referred pain; visceral input drives projection neurons"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Allodynia is pain from a stimulus that does not normally provoke pain; sensitized central circuits can let mechanoreceptive input drive nociceptive projection neurons.",
+        "whyCorrect": "Light touch does not normally provoke pain, so pain from it is allodynia. It can arise when sensitized central circuits or reduced inhibitory control allow mechanoreceptive input to drive nociceptive projection neurons.",
+        "whyWrongByChoice": {
+          "B": "The term is right, but greater nociceptor firing to a noxious stimulus describes peripheral sensitization and hyperalgesia.",
+          "C": "Hyperalgesia is increased pain from a stimulus that normally provokes pain; a shirt is not such a stimulus.",
+          "D": "Both the term and the mechanism describe an amplified response to noxious input, not pain from light touch.",
+          "E": "Referred pain is mislocalization of visceral input, not pain evoked by touching the painful skin."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "allodynia",
+        "central sensitization"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    },
+    {
+      "id": "nu20-012",
+      "stem": "A 47-year-old woman underwent a right above-elbow amputation 5 months ago. She describes cramping pain that she feels in the fingers of the missing hand. A classmate suggests this is simply referred pain. Which of the following features of referred pain is absent in her case?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Attribution of the pain to another existing location"
+        },
+        {
+          "label": "B",
+          "text": "Fluctuation of the pain with stress or poor sleep"
+        },
+        {
+          "label": "C",
+          "text": "Nociceptive activity within injured peripheral nerve"
+        },
+        {
+          "label": "D",
+          "text": "Perception of pain without any new tissue injury"
+        },
+        {
+          "label": "E",
+          "text": "Plasticity in spinal and supraspinal pathways"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Referred pain arises in existing tissue and is attributed to another existing location; phantom pain is perceived in a body part that is no longer present.",
+        "whyCorrect": "In referred pain, nociceptive input originates in existing tissue but is attributed to another existing location because the two sites share central pathways. Phantom pain is perceived in an absent body part because altered peripheral, spinal and supraspinal pathways keep engaging its neural representation.",
+        "whyWrongByChoice": {
+          "B": "Context-dependent descending modulation can change either kind of pain.",
+          "C": "Abnormal peripheral nerve activity is part of what follows amputation, so it is present rather than absent.",
+          "D": "Neither phantom nor referred pain requires new injury at the perceived site, so this does not separate them.",
+          "E": "Plasticity at spinal and supraspinal levels is a feature of the post-amputation state."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "phantom pain",
+        "referred pain"
+      ],
+      "topicId": "pain-modulation-and-altered-pain-processing",
+      "topicName": "Pain Modulation and Altered Pain Processing",
+      "tier": "core"
+    }
+  ]
+}

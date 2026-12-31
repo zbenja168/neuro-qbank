@@ -1,0 +1,2261 @@
+{
+  "categoryId": "w1s1",
+  "categoryName": "Session 1",
+  "questions": [
+    {
+      "id": "nu01-001",
+      "stem": "A pathology resident sorts neural tissue specimens by the structural division each belongs to. Which of the following specimens belongs to the peripheral nervous system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar cortex"
+        },
+        {
+          "label": "B",
+          "text": "Conus medullaris"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal root ganglion"
+        },
+        {
+          "label": "D",
+          "text": "Medulla of the brainstem"
+        },
+        {
+          "label": "E",
+          "text": "Ventral horn gray matter"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The PNS is all neural tissue outside the brain and spinal cord, including peripheral ganglia.",
+        "whyCorrect": "The PNS encompasses the nerve fibers and cell bodies outside the CNS: cranial nerve fascicles, spinal nerves and peripheral ganglia. A ganglion on a spinal nerve root lies outside the spinal cord, so it is peripheral.",
+        "whyWrongByChoice": {
+          "A": "The cerebellum is part of the brain, which is CNS.",
+          "B": "The conus medullaris is the terminal end of the spinal cord, which is CNS.",
+          "D": "The medulla is brainstem, part of the brain and therefore CNS.",
+          "E": "The ventral horn is gray matter inside the spinal cord, which is CNS."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "CNS vs PNS",
+        "structural divisions"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-002",
+      "stem": "A 27-year-old woman sustains a deep laceration of the posterior thigh that transects a large peripheral nerve. Below the wound she can neither feel pinprick nor contract the muscles that the nerve supplies. Which of the following best explains why both deficits arise from this single injury?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Afferent and efferent fibers share one trunk"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal roots carry both types of fiber together"
+        },
+        {
+          "label": "C",
+          "text": "Lower motor neurons also relay touch centrally"
+        },
+        {
+          "label": "D",
+          "text": "Schwann cells are lost from every fiber at once"
+        },
+        {
+          "label": "E",
+          "text": "Sensory tracts cross at the level of the wound"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Spinal and peripheral nerves are mixed, so one injury interrupts sensory and motor fibers together.",
+        "whyCorrect": "Spinal nerves carry both afferent (sensory) and efferent (motor) fibers in the same trunk, so a single peripheral injury disrupts both pathways at once. The dorsal and ventral roots are separate only close to the cord, before they converge to form the spinal nerve.",
+        "whyWrongByChoice": {
+          "B": "The dorsal root carries only sensory fibers; motor fibers leave through the ventral root.",
+          "C": "Lower motor neurons are efferent and directly innervate skeletal muscle; they do not carry sensation.",
+          "D": "Schwann cells myelinate and support regeneration; their presence does not explain why two modalities are lost together.",
+          "E": "Tracts and their crossings are inside the CNS, not in a thigh nerve."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mixed nerve",
+        "afferent and efferent",
+        "PNS"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu01-003",
+      "stem": "A 31-year-old woman has had separate episodes of blurred vision and leg weakness. Testing shows slowed conduction in the brain and spinal cord caused by immune-mediated destruction of the insulating sheaths around axons. Which of the following cells is the primary target of this process?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Astrocytes"
+        },
+        {
+          "label": "B",
+          "text": "Ganglion neurons"
+        },
+        {
+          "label": "C",
+          "text": "Microglia"
+        },
+        {
+          "label": "D",
+          "text": "Oligodendrocytes"
+        },
+        {
+          "label": "E",
+          "text": "Schwann cells"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Multiple sclerosis destroys oligodendrocytes and the CNS myelin they produce.",
+        "whyCorrect": "Oligodendrocytes produce the myelin sheaths around CNS axons. Their immune-mediated destruction in multiple sclerosis slows or blocks conduction because saltatory conduction is lost.",
+        "whyWrongByChoice": {
+          "A": "Astrocytes give structural support and maintain the blood-brain barrier and ion homeostasis; they do not make myelin.",
+          "B": "Neurons transmit the signal; the primary target in this demyelinating disease is the myelin-forming glial cell.",
+          "C": "Microglia are the immune surveillance and phagocytic cells of the CNS, not the myelin producers.",
+          "E": "Schwann cells make myelin in the PNS, not in the brain and spinal cord."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "glia",
+        "multiple sclerosis",
+        "myelin"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu01-004",
+      "stem": "During removal of a small tumor in the cervical region, the surgeon finds it confined to a single dorsal root, with the ventral root at that level entirely spared. Which of the following deficits is expected at that segment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Flaccid weakness in one myotome"
+        },
+        {
+          "label": "B",
+          "text": "Loss of heart rate regulation"
+        },
+        {
+          "label": "C",
+          "text": "Loss of sensation in one dermatome"
+        },
+        {
+          "label": "D",
+          "text": "Spasticity with brisk reflexes"
+        },
+        {
+          "label": "E",
+          "text": "Weakness and numbness together"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The dorsal root conveys sensory information into the cord; the ventral root carries motor output.",
+        "whyCorrect": "The dorsal root carries afferent (sensory) fibers from the periphery into the dorsal aspect of the spinal cord. A lesion limited to it removes the segmental sensory supply (dermatome) while motor output through the ventral root is preserved.",
+        "whyWrongByChoice": {
+          "A": "Flaccid weakness in a myotome would follow damage to the ventral root or its lower motor neurons.",
+          "B": "Heart rate is an involuntary function regulated by the autonomic nervous system.",
+          "D": "Spasticity and hyperreflexia indicate upper motor neuron damage within the CNS.",
+          "E": "Combined deficits need damage where the fibers run together, in the spinal nerve, not in one root."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "dorsal root",
+        "dermatome",
+        "spinal nerve roots"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-005",
+      "stem": "A 45-year-old man has low back pain and weakness of both legs. MRI shows a mass filling the vertebral canal at the L4 vertebral level and compressing the neural tissue there. Which of the following is being compressed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cauda equina"
+        },
+        {
+          "label": "B",
+          "text": "Conus medullaris"
+        },
+        {
+          "label": "C",
+          "text": "Lumbar cord enlargement"
+        },
+        {
+          "label": "D",
+          "text": "Lumbar cord segments"
+        },
+        {
+          "label": "E",
+          "text": "Sacral cord segments"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The adult spinal cord ends at about L1-L2; below that the canal holds the cauda equina.",
+        "whyCorrect": "The spinal cord ends at approximately the L1-L2 vertebral level in adults. Below this level the spinal nerve roots continue down the canal as the cauda equina, so a mass at L4 presses on roots, not on cord.",
+        "whyWrongByChoice": {
+          "B": "The conus medullaris is the cord's termination, within the first lumbar vertebral arch, above this mass.",
+          "C": "The wider lumbar region of the cord lies above the L1-L2 termination.",
+          "D": "The cord is shorter than the column, so the lumbar cord lies in the thoracic region of the column.",
+          "E": "The sacral cord ends at the conus medullaris near L1, well above L4."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cauda equina",
+        "spinal cord termination",
+        "spatial relationships"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu01-006",
+      "stem": "A neuroradiology fellow describes one lesion on the ventral surface of the frontal lobe and a second lesion on the ventral surface of the thoracic spinal cord. Because of the cephalic flexure, toward which standard anatomical directions do these two surfaces face, respectively?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior; anterior"
+        },
+        {
+          "label": "B",
+          "text": "Anterior; inferior"
+        },
+        {
+          "label": "C",
+          "text": "Inferior; anterior"
+        },
+        {
+          "label": "D",
+          "text": "Inferior; posterior"
+        },
+        {
+          "label": "E",
+          "text": "Superior; posterior"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Above the cephalic flexure dorsal means superior; in the spinal cord dorsal means posterior.",
+        "whyCorrect": "Because of the cephalic flexure at the midbrain, the dorsal surface of the brain is oriented superiorly while the dorsal surface of the spinal cord faces posteriorly. The opposite, ventral, surfaces therefore face inferiorly in the brain and anteriorly in the cord.",
+        "whyWrongByChoice": {
+          "A": "Ventral equals anterior only below the flexure, in the spinal cord.",
+          "B": "This reverses the pair: ventral is inferior in the brain and anterior in the cord.",
+          "D": "Posterior is the dorsal, not ventral, direction for the spinal cord.",
+          "E": "Superior and posterior are the dorsal directions for the brain and the cord."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "cephalic flexure",
+        "directional terms",
+        "orientation"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-007",
+      "stem": "A 58-year-old man has progressive weakness of the left hand. Examination shows a limp hand with wasted intrinsic muscles and markedly decreased tone. Damage to which of the following best accounts for these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar hemisphere"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal column fibers"
+        },
+        {
+          "label": "C",
+          "text": "Lower motor neurons"
+        },
+        {
+          "label": "D",
+          "text": "Spinothalamic fibers"
+        },
+        {
+          "label": "E",
+          "text": "Upper motor neurons"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Lower motor neuron damage causes flaccidity and atrophy; upper motor neuron damage causes spasticity and hyperreflexia.",
+        "whyCorrect": "Lower motor neurons directly innervate skeletal muscle. Their damage produces flaccidity and muscle atrophy, which is the pattern in this limp, wasted hand.",
+        "whyWrongByChoice": {
+          "A": "The cerebellum coordinates balance and fine motor control; damage does not cause flaccid atrophy.",
+          "B": "The dorsal columns carry fine touch and proprioception, not motor commands.",
+          "D": "The spinothalamic tract carries pain and temperature.",
+          "E": "Upper motor neuron damage in the CNS produces spasticity and hyperreflexia, not a limp wasted hand."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "UMN vs LMN",
+        "motor pathway"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu01-008",
+      "stem": "Two small lesions are compared at autopsy. The first is confined to the outermost rim of a transverse section of spinal cord; the second is confined to the outermost layer of a cerebral hemisphere. Which of the following pairs describes the tissue damaged in each?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cord: cell bodies; cerebrum: neuron cell bodies"
+        },
+        {
+          "label": "B",
+          "text": "Cord: neuron cell bodies; cerebrum: tracts"
+        },
+        {
+          "label": "C",
+          "text": "Cord: root ganglia; cerebrum: neuron cell bodies"
+        },
+        {
+          "label": "D",
+          "text": "Cord: tracts; cerebrum: fascicles and tracts"
+        },
+        {
+          "label": "E",
+          "text": "Cord: tracts; cerebrum: neuron cell bodies"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Gray matter is external in the brain (cortex) but internal in the cord, where white matter tracts lie outside.",
+        "whyCorrect": "Gray matter is mostly neuron cell bodies and white matter is fascicles and tracts. In the brain the gray matter forms the cortex, external to the white matter, whereas in the spinal cord the white matter of ascending and descending tracts is external to the gray matter horns.",
+        "whyWrongByChoice": {
+          "A": "The cord's gray matter horns are internal; its rim is white matter.",
+          "B": "This reverses the arrangement: the cord's rim is white matter and the brain's surface is gray matter.",
+          "C": "Ganglia on the roots lie outside the cord in the PNS, not in its outer rim.",
+          "D": "The outer layer of the cerebrum is cortex, which is gray matter, not tracts."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "gray matter",
+        "white matter",
+        "CNS arrangement"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-009",
+      "stem": "A 62-year-old man has lightheadedness from a poorly regulated heart rate, slowed digestion, and reduced glandular secretion. Limb strength, reflexes and skin sensation are normal. Which of the following is most likely impaired?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Autonomic division"
+        },
+        {
+          "label": "B",
+          "text": "Corticospinal pathway"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal column pathway"
+        },
+        {
+          "label": "D",
+          "text": "Somatic motor division"
+        },
+        {
+          "label": "E",
+          "text": "Somatic sensory division"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The autonomic nervous system regulates involuntary functions such as heart rate, digestion and glandular secretion.",
+        "whyCorrect": "The ANS regulates involuntary functions, including heart rate, digestion and glandular secretion, through its sympathetic and parasympathetic branches. Normal voluntary strength and skin sensation show that the somatic system is intact.",
+        "whyWrongByChoice": {
+          "B": "The corticospinal tract carries voluntary motor commands, and strength is normal.",
+          "C": "The dorsal columns carry fine touch and proprioception to the brain.",
+          "D": "Somatic motor fibers give voluntary control of skeletal muscle, and strength is normal.",
+          "E": "Somatic sensory fibers carry sensation from skin, joints and muscles, which is intact."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "autonomic",
+        "somatic",
+        "functional divisions"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-010",
+      "stem": "A 40-year-old woman develops weakness of both legs over two days. Pinprick sensation is absent on both sides from the umbilicus downward. Her arms, face and speech are normal. Which of the following is the most likely site of the lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar hemisphere"
+        },
+        {
+          "label": "B",
+          "text": "Left motor cortex"
+        },
+        {
+          "label": "C",
+          "text": "Longest distal nerves"
+        },
+        {
+          "label": "D",
+          "text": "Roots C5 through T1"
+        },
+        {
+          "label": "E",
+          "text": "Thoracic spinal cord"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Bilateral leg weakness with a sensory level localizes to the spinal cord.",
+        "whyCorrect": "Bilateral leg weakness with a sensory level suggests a spinal cord lesion, because the cord's segmental organization means everything below the damaged level is affected. The spared arms place the lesion below the segments that supply the upper limbs.",
+        "whyWrongByChoice": {
+          "A": "The cerebellum coordinates balance and fine motor control; it does not produce a sensory level.",
+          "B": "A motor cortex lesion gives weakness of the opposite arm and leg, not both legs with a sensory level.",
+          "C": "Length-dependent neuropathy gives stocking-glove sensory loss, not a level at the trunk.",
+          "D": "The C5-T1 roots supply the upper limb, which is normal here."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "localization",
+        "spinal cord lesion",
+        "sensory level"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-011",
+      "stem": "A 70-year-old right-handed man suddenly cannot produce or understand speech. He has weakness and sensory loss of the right side of the face and the right arm. Which of the following is the most likely site of ischemia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left brachial plexus, roots C5 to T1"
+        },
+        {
+          "label": "B",
+          "text": "Left hemisphere of the cerebellum"
+        },
+        {
+          "label": "C",
+          "text": "Left middle cerebral artery territory"
+        },
+        {
+          "label": "D",
+          "text": "Right half of the thoracic spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "Right middle cerebral artery territory"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "An MCA stroke gives contralateral face and arm weakness and sensory loss, plus aphasia if the dominant hemisphere is involved.",
+        "whyCorrect": "An ischemic stroke in the middle cerebral artery territory typically produces contralateral face and arm weakness and sensory loss, and aphasia when the dominant hemisphere is involved. Right-sided deficits with aphasia therefore map to the left MCA territory.",
+        "whyWrongByChoice": {
+          "A": "A plexus injury affects one upper limb only and cannot cause facial weakness or aphasia.",
+          "B": "The cerebellum coordinates balance and fine motor control; damage does not cause aphasia with face and arm deficits.",
+          "D": "A thoracic cord lesion cannot affect the face, arm or language.",
+          "E": "A right-sided stroke would affect the left face and arm."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "stroke",
+        "MCA",
+        "localization"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu01-012",
+      "stem": "A 35-year-old man has a penetrating injury that severs the left half of the spinal cord at T8, interrupting the descending tract that arises in the motor cortex. Which of the following describes the resulting weakness and the reason for its side?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both legs; the tract is bilateral throughout"
+        },
+        {
+          "label": "B",
+          "text": "Left leg; the tract crossed in the medulla"
+        },
+        {
+          "label": "C",
+          "text": "Left leg; the tract never crosses midline"
+        },
+        {
+          "label": "D",
+          "text": "Right leg; the tract crossed in the medulla"
+        },
+        {
+          "label": "E",
+          "text": "Right leg; the tract crosses at each segment"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The corticospinal tract crosses in the medulla, so a cord lesion causes weakness on the same side.",
+        "whyCorrect": "Efferent motor signals descend in the corticospinal tract and cross in the medulla before synapsing on lower motor neurons in the cord. Below the medulla the tract already lies on the side of the muscles it controls, so a left cord lesion weakens the left leg.",
+        "whyWrongByChoice": {
+          "A": "The tract from one cortex supplies the opposite side of the body, not both sides.",
+          "C": "The side is right, but the tract does cross: a left cortical lesion weakens the right side.",
+          "D": "Crossing in the medulla is correct, but it means a lesion below the crossing gives same-side weakness.",
+          "E": "The tract crosses in the medulla, not at each spinal segment."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "corticospinal tract",
+        "decussation",
+        "ipsilateral vs contralateral"
+      ],
+      "topicId": "organizing-the-nervous-system",
+      "topicName": "Organizing the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-001",
+      "stem": "An embryologist studies a human embryo during the fourth week, just as the neural folds start to fuse into a tube. Which of the following best describes where fusion starts and how it then proceeds?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "At both ends at once, proceeding toward the middle"
+        },
+        {
+          "label": "B",
+          "text": "At the caudal end, proceeding cranially only"
+        },
+        {
+          "label": "C",
+          "text": "At the cranial end, proceeding caudally only"
+        },
+        {
+          "label": "D",
+          "text": "At the fifth somite, proceeding in both directions"
+        },
+        {
+          "label": "E",
+          "text": "At the first somite, proceeding caudally only"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Neural tube closure starts midway along the craniocaudal axis at the fifth somite and zips both cranially and caudally.",
+        "whyCorrect": "Fusion of the neural folds begins at the fifth somite, about halfway along the craniocaudal axis of the neural plate. It then proceeds cranially and caudally at the same time until only a small opening (neuropore) is left at each end.",
+        "whyWrongByChoice": {
+          "A": "The two ends are the last regions to close, not the first; closure spreads outward from the middle.",
+          "B": "Closure does not start at the caudal end; the caudal neuropore is the last region to close.",
+          "C": "Closure does not start at the cranial end; the cranial neuropore is one of the last parts to close.",
+          "E": "Closure begins at the fifth somite, and it runs cranially as well as caudally."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "neurulation",
+        "neural tube closure"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-002",
+      "stem": "An embryo is examined at approximately day 26 of development. Assuming normal timing of neural tube closure, which of the following describes the expected state of the two ends of the tube?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both neuropores are still open"
+        },
+        {
+          "label": "B",
+          "text": "Both neuropores have already closed"
+        },
+        {
+          "label": "C",
+          "text": "Caudal neuropore closed, cranial neuropore open"
+        },
+        {
+          "label": "D",
+          "text": "Cranial neuropore closed, caudal neuropore open"
+        },
+        {
+          "label": "E",
+          "text": "Neither neuropore has yet been formed"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The cranial neuropore closes at about day 25 and the caudal neuropore at about day 27.",
+        "whyCorrect": "The cranial (rostral) neuropore closes first, at approximately day 25, and the caudal neuropore follows at approximately day 27. At day 26 the cranial opening has therefore sealed while the caudal opening remains.",
+        "whyWrongByChoice": {
+          "A": "The cranial neuropore has closed by about day 25.",
+          "B": "The caudal neuropore does not close until about day 27.",
+          "C": "This reverses the order; the cranial neuropore is the earlier one to close.",
+          "E": "The neuropores are the openings left as closure spreads from the fifth somite, so they exist before day 25."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "neuropores",
+        "timing"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-003",
+      "stem": "A 2-day-old boy has progressive abdominal distension and has not yet passed meconium. A rectal biopsy shows no ganglion cells in the myenteric or submucosal plexus. The missing cells normally arise from which of the following embryonic populations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alar plate neuroblasts"
+        },
+        {
+          "label": "B",
+          "text": "Basal plate neuroblasts"
+        },
+        {
+          "label": "C",
+          "text": "Neural crest cells"
+        },
+        {
+          "label": "D",
+          "text": "Surface ectoderm cells"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular layer cells"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Enteric neurons come from neural crest cells that migrate into the gut wall; failure of this produces Hirschsprung disease.",
+        "whyCorrect": "Neural crest cells migrate from the dorsal neural tube into the developing gastrointestinal tract and differentiate into the neurons of the enteric nervous system, including the myenteric and submucosal plexuses. In Hirschsprung disease their migration, proliferation, or survival is impaired, leaving an aganglionic segment.",
+        "whyWrongByChoice": {
+          "A": "Alar plate neuroblasts become dorsal horn sensory neurons inside the spinal cord.",
+          "B": "Basal plate neuroblasts become ventral horn motor neurons whose axons form the ventral roots, not enteric ganglia.",
+          "D": "Surface ectoderm forms structures such as epidermis, lens, and enamel, not enteric neurons.",
+          "E": "The ventricular layer supplies neurons of the mantle layer and ependymal cells, all within the CNS."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "neural crest",
+        "Hirschsprung disease"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-004",
+      "stem": "After the neural tube closes, a population of cells pinched off from its dorsal aspect migrates peripherally. Which of the following structures do these migrating cells form?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal horn of the spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Ependymal lining of the central canal"
+        },
+        {
+          "label": "C",
+          "text": "Sensory ganglion of a spinal nerve"
+        },
+        {
+          "label": "D",
+          "text": "Ventral horn of the spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "White matter of the spinal cord"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Neural crest cells migrate peripherally to form most of the PNS, including the spinal (sensory) ganglia.",
+        "whyCorrect": "The cells pinched off from the ectoderm and neural tube are the neural crest. After tube closure they migrate peripherally to form structures such as the spinal ganglion, along with autonomic ganglia and postganglionic fibers.",
+        "whyWrongByChoice": {
+          "A": "The dorsal horn comes from the alar plate of the neural tube.",
+          "B": "Ependymal cells come from the ventricular layer of the neural tube.",
+          "D": "The ventral horn comes from the basal plate of the neural tube.",
+          "E": "White matter comes from the marginal layer of the neural tube."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "neural crest",
+        "PNS derivatives"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-005",
+      "stem": "Soon after it forms, the wall of the neural tube thickens into three concentric zones. Which of the following zones consists of neuron cell bodies and goes on to become the gray matter?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Germinal matrix"
+        },
+        {
+          "label": "B",
+          "text": "Mantle layer"
+        },
+        {
+          "label": "C",
+          "text": "Marginal layer"
+        },
+        {
+          "label": "D",
+          "text": "Neural crest"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular layer"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The mantle (middle) layer holds neuron cell bodies and becomes gray matter.",
+        "whyCorrect": "The mantle layer is the middle layer of the neural tube wall. It is composed of neuron cell bodies, which are not myelinated, so it becomes the gray matter.",
+        "whyWrongByChoice": {
+          "A": "The germinal matrix is the renamed outer ventricular layer of the cerebral hemispheres, a source of migrating neurons.",
+          "C": "The marginal layer is the outer layer of axons and becomes white matter.",
+          "D": "The neural crest is not a layer of the tube wall; it forms most of the PNS.",
+          "E": "The ventricular layer lines the lumen; it supplies neurons to the mantle layer and then forms ependymal cells."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "neural tube layers",
+        "gray matter"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-006",
+      "stem": "A 30-year-old woman has a small lesion confined to the dorsal horn of the spinal cord at one segmental level, causing a band of sensory loss. The neurons destroyed by this lesion developed from which of the following embryonic structures?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alar plate"
+        },
+        {
+          "label": "B",
+          "text": "Basal plate"
+        },
+        {
+          "label": "C",
+          "text": "Germinal matrix"
+        },
+        {
+          "label": "D",
+          "text": "Marginal layer"
+        },
+        {
+          "label": "E",
+          "text": "Neural crest"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The alar plate (dorsal mass of the mantle layer) becomes the dorsal horn, made of sensory neurons.",
+        "whyCorrect": "The mantle layer grows asymmetrically into a dorsal mass (alar plate) and a ventral mass (basal plate) on each side. The alar plate becomes the dorsal horn, which is composed of sensory neurons.",
+        "whyWrongByChoice": {
+          "B": "The basal plate becomes the ventral horn, composed of motor neurons.",
+          "C": "The germinal matrix is a telencephalic zone that supplies neurons to the cerebral cortex.",
+          "D": "The marginal layer contains axons and becomes white matter, not the horn's cell bodies.",
+          "E": "Neural crest forms the dorsal root ganglia outside the cord, not neurons within the dorsal horn."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "alar plate",
+        "spinal cord organization"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-007",
+      "stem": "In an experimental embryo, the notochord is removed before the neural tube is patterned, so the morphogen it normally supplies is absent. Which of the following cell populations is most likely to fail to be specified?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ependymal cells of the central canal"
+        },
+        {
+          "label": "B",
+          "text": "Motor neurons of the basal plates"
+        },
+        {
+          "label": "C",
+          "text": "Neurons of the autonomic ganglia"
+        },
+        {
+          "label": "D",
+          "text": "Sensory neurons of the alar plates"
+        },
+        {
+          "label": "E",
+          "text": "Sensory neurons of the spinal ganglia"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Sonic hedgehog from the notochord and floor plate drives ventral neural tube development, including basal plate motor neurons.",
+        "whyCorrect": "The notochord and floor plate secrete sonic hedgehog (SHH), which forms a concentration gradient that promotes ventral neural tube development. Its targets include the motor neurons of the basal plates, so loss of the signal impairs their specification.",
+        "whyWrongByChoice": {
+          "A": "Ependymal cells are what remains of the ventricular layer; the lecture does not tie them to the notochord's morphogen.",
+          "C": "Autonomic ganglion neurons are neural crest derivatives, not ventral neural tube cells.",
+          "D": "Alar plate sensory neurons are patterned by dorsal signals such as BMPs, not by the notochord's signal.",
+          "E": "Spinal ganglion neurons come from neural crest, on the dorsal side, away from the ventral signal."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "sonic hedgehog",
+        "morphogens",
+        "basal plate"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-008",
+      "stem": "A fetal MRI at 30 weeks shows near-complete failure of the cerebral hemispheres to form, while the thalamus, midbrain, pons, and medulla appear normal. Which of the following secondary brain vesicles developed abnormally?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diencephalon"
+        },
+        {
+          "label": "B",
+          "text": "Mesencephalon"
+        },
+        {
+          "label": "C",
+          "text": "Metencephalon"
+        },
+        {
+          "label": "D",
+          "text": "Myelencephalon"
+        },
+        {
+          "label": "E",
+          "text": "Telencephalon"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The telencephalon, a subdivision of the forebrain, gives rise to the cerebral hemispheres.",
+        "whyCorrect": "The forebrain (prosencephalon) subdivides into the telencephalon and diencephalon. The telencephalon forms the cerebral hemispheres, and a constriction in its midline is what creates the two hemispheres.",
+        "whyWrongByChoice": {
+          "A": "The diencephalon forms the thalamus and hypothalamus, which are normal here.",
+          "B": "The mesencephalon forms the midbrain, which is normal here.",
+          "C": "The metencephalon forms the pons and cerebellum.",
+          "D": "The myelencephalon is the caudal hindbrain vesicle, giving the medulla."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "brain vesicles",
+        "telencephalon"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-009",
+      "stem": "A newborn girl is found to have isolated underdevelopment of the pons and cerebellum on imaging; the midbrain and medulla are intact. This pattern reflects abnormal development of which of the following secondary vesicles?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diencephalon"
+        },
+        {
+          "label": "B",
+          "text": "Mesencephalon"
+        },
+        {
+          "label": "C",
+          "text": "Metencephalon"
+        },
+        {
+          "label": "D",
+          "text": "Myelencephalon"
+        },
+        {
+          "label": "E",
+          "text": "Telencephalon"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The metencephalon, one of the two subdivisions of the hindbrain, forms the pons and cerebellum.",
+        "whyCorrect": "The hindbrain (rhombencephalon) subdivides into the metencephalon and myelencephalon. The metencephalon goes on to form the pons and the overlying cerebellum.",
+        "whyWrongByChoice": {
+          "A": "The diencephalon forms the thalamus and hypothalamus.",
+          "B": "The mesencephalon forms the midbrain, which is intact.",
+          "D": "The myelencephalon is the caudal hindbrain vesicle and corresponds to the medulla, which is intact.",
+          "E": "The telencephalon forms the cerebral hemispheres."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "brain vesicles",
+        "metencephalon"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-010",
+      "stem": "A 62-year-old man has a small infarct in the lateral part of the brainstem that damages several cranial nerve nuclei while sparing the nuclei nearest the midline. Based on the embryologic layout of the brainstem, the damaged nuclei are most likely which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Motor nuclei derived from the alar plate"
+        },
+        {
+          "label": "B",
+          "text": "Motor nuclei derived from the basal plate"
+        },
+        {
+          "label": "C",
+          "text": "Sensory nuclei derived from the alar plate"
+        },
+        {
+          "label": "D",
+          "text": "Sensory nuclei derived from the basal plate"
+        },
+        {
+          "label": "E",
+          "text": "Sensory nuclei derived from the neural crest"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "In the brainstem the alar plates are pushed lateral, so sensory cranial nerve nuclei lie lateral to motor nuclei.",
+        "whyCorrect": "As in the spinal cord, the alar plate is sensory and the basal plate is motor. In the brainstem the alar plates are displaced from a dorsal to a lateral position, so the sensory cranial nerve nuclei they form sit lateral to the motor nuclei formed by the basal plates.",
+        "whyWrongByChoice": {
+          "A": "The alar plate forms sensory nuclei, not motor nuclei.",
+          "B": "Basal plate motor nuclei keep the medial position, which was spared.",
+          "D": "The basal plate forms motor nuclei, not sensory nuclei.",
+          "E": "Cranial nerve nuclei are CNS gray matter from the mantle layer; neural crest forms peripheral ganglia."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "brainstem",
+        "cranial nerve nuclei",
+        "alar plate"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu02-011",
+      "stem": "During development of the telencephalon, the neurons that will form the cerebral cortex are generated deep in the wall and then travel through the mantle and marginal layers to the surface. From which of the following zones do these neurons originate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alar plate"
+        },
+        {
+          "label": "B",
+          "text": "Basal plate"
+        },
+        {
+          "label": "C",
+          "text": "Germinal matrix"
+        },
+        {
+          "label": "D",
+          "text": "Marginal layer"
+        },
+        {
+          "label": "E",
+          "text": "Neural crest"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Cortical neurons arise in the germinal matrix (outer ventricular layer) and migrate outward to form the cerebral cortex.",
+        "whyCorrect": "In the cerebral hemispheres the outer portion of the ventricular layer is renamed the germinal matrix. It is the source of neurons that migrate through the mantle and marginal layers and gather at the periphery as the cerebral cortex, and of neurons that form various brain nuclei.",
+        "whyWrongByChoice": {
+          "A": "The alar plate forms sensory neurons of the dorsal horn and sensory cranial nerve nuclei.",
+          "B": "The basal plate forms motor neurons of the ventral horn and motor cranial nerve nuclei.",
+          "D": "The marginal layer is a zone the neurons pass through, not where they are generated.",
+          "E": "Neural crest forms most of the PNS, not cortical neurons."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cerebral cortex",
+        "germinal matrix"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu02-012",
+      "stem": "A neonate has markedly enlarged lateral and third ventricles with a normal-sized fourth ventricle. Imaging shows narrowing of the channel that connects the third and fourth ventricles. This channel developed from the lumen of which of the following vesicles?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diencephalon"
+        },
+        {
+          "label": "B",
+          "text": "Mesencephalon"
+        },
+        {
+          "label": "C",
+          "text": "Metencephalon"
+        },
+        {
+          "label": "D",
+          "text": "Myelencephalon"
+        },
+        {
+          "label": "E",
+          "text": "Telencephalon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The cerebral aqueduct lies in the midbrain and is the lumen of the mesencephalon.",
+        "whyCorrect": "Each vesicle has a wall that forms solid brain and a lumen that forms part of the ventricular system. The channel between the third and fourth ventricles is the cerebral aqueduct, which lies in the midbrain, the derivative of the mesencephalon.",
+        "whyWrongByChoice": {
+          "A": "The diencephalon's lumen is the third ventricle, which lies upstream of the narrowing.",
+          "C": "The metencephalon forms the pons, whose cavity is part of the fourth ventricle.",
+          "D": "The myelencephalon corresponds to the medulla, whose cavity is part of the fourth ventricle.",
+          "E": "The telencephalon's lumen forms the lateral ventricles in the cerebral hemispheres."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ventricular system",
+        "mesencephalon"
+      ],
+      "topicId": "development-of-the-nervous-system",
+      "topicName": "Development of the Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-001",
+      "stem": "A 3-day-old boy has a small tuft of hair and a skin dimple over the lower lumbar midline. He moves both legs symmetrically, and anal tone and reflexes are normal. Which of the following best describes the underlying anatomy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fluid-filled cavity in the center of the spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Meninges and cord both herniate through a bony cleft"
+        },
+        {
+          "label": "C",
+          "text": "Meninges herniate through a bony cleft; cord in place"
+        },
+        {
+          "label": "D",
+          "text": "Open neural tissue with no meningeal or skin cover"
+        },
+        {
+          "label": "E",
+          "text": "Vertebral arch cleft with normal cord and meninges"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Spina bifida occulta is a cleft in the vertebral arch with a normal spinal cord and meninges.",
+        "whyCorrect": "A tuft of hair or dimple over a vertebra with no neurologic deficit is the picture of spina bifida occulta, the mildest and most common neural tube defect. Only the dorsal vertebral arch is incomplete; the cord and meninges are normal and nothing herniates, so patients are often asymptomatic.",
+        "whyWrongByChoice": {
+          "A": "This describes syringomyelia, which causes cape-like loss of pain and temperature, not a hair tuft.",
+          "B": "This describes a meningomyelocele, which causes significant sensory, motor and sphincter deficits.",
+          "C": "This describes a meningocele, which produces a visible sac and often mild deficits.",
+          "D": "This describes myeloschisis, the most severe form, with exposed neural tissue."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "spina bifida occulta",
+        "neural tube defects"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-002",
+      "stem": "A newborn girl has a lumbosacral sac covered by very thin, translucent skin. She does not move her legs, does not withdraw from pinprick below the knees, and dribbles urine continuously. Which of the following does the sac most likely contain?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar tonsils and vermis"
+        },
+        {
+          "label": "B",
+          "text": "Dilated central canal lined by ependyma"
+        },
+        {
+          "label": "C",
+          "text": "Meninges and cerebrospinal fluid only"
+        },
+        {
+          "label": "D",
+          "text": "Meninges together with spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "Subcutaneous fat and a tuft of hair"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A meningomyelocele contains herniated meninges and spinal cord (or cauda equina) and causes major deficits below the lesion.",
+        "whyCorrect": "Motor and sensory loss below the lesion plus poor sphincter control mean that neural tissue is involved. In a meningomyelocele both the meninges and the spinal cord or cauda equina herniate through the vertebral cleft, and the herniated cord and its nerves are malformed. The overlying skin is thin or missing.",
+        "whyWrongByChoice": {
+          "A": "The tonsils and vermis herniate through the foramen magnum in the associated Chiari type II malformation, not into a lumbar sac.",
+          "B": "Expansion of the central canal is hydromyelia, an internal cord lesion rather than a herniation.",
+          "C": "A sac holding only meninges and fluid is a meningocele, in which the cord is positioned normally and deficits are mild.",
+          "E": "A hair tuft over an intact back is the surface sign of spina bifida occulta, which has no sac and no deficits."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "meningomyelocele",
+        "neural tube defects"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-003",
+      "stem": "A 27-year-old woman who plans to become pregnant next year asks how to lower the chance of having a baby with spina bifida. She is healthy and takes no medications. Which of the following recommendations is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Folic acid begun at 20 weeks' gestation"
+        },
+        {
+          "label": "B",
+          "text": "Folic acid begun before conception"
+        },
+        {
+          "label": "C",
+          "text": "Iron begun when pregnancy is confirmed"
+        },
+        {
+          "label": "D",
+          "text": "Vitamin A begun in the second trimester"
+        },
+        {
+          "label": "E",
+          "text": "Vitamin B12 begun before conception"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Folic acid must be started before conception and continued during pregnancy to prevent neural tube defects.",
+        "whyCorrect": "Low folate intake is a major risk factor for neural tube defects, and supplementation is one of the two advances that lowered US rates. To be effective, folic acid (the synthetic form of folate, vitamin B9) has to be taken prior to conception and during pregnancy.",
+        "whyWrongByChoice": {
+          "A": "Starting at 20 weeks is too late; the supplement must be on board before conception to work.",
+          "C": "Iron is not the nutrient linked to neural tube defect prevention.",
+          "D": "Vitamin A is not protective; the retinoid isotretinoin is listed among teratogens.",
+          "E": "The protective vitamin taught is folate (B9), not B12."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "folic acid",
+        "prevention",
+        "neural tube defects"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-004",
+      "stem": "A prenatal ultrasound at 18 weeks shows a fetus with no skull vault or forebrain above the level of the orbits; the face below the eyes appears normal. Failure of which of the following events most likely caused this anomaly?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Closure of the caudal end of the neural tube"
+        },
+        {
+          "label": "B",
+          "text": "Closure of the cranial neuropore"
+        },
+        {
+          "label": "C",
+          "text": "Division of the telencephalon into two hemispheres"
+        },
+        {
+          "label": "D",
+          "text": "Formation of the occipital bone"
+        },
+        {
+          "label": "E",
+          "text": "Migration of neurons from the germinal matrix"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Anencephaly results when the cranial neuropore does not close.",
+        "whyCorrect": "Anencephaly is the brain equivalent of spinal myeloschisis. When the cranial neuropore fails to close, the forebrain does not develop and the overlying calvarium then fails to form, leaving exposed neural tissue. Facial development is unaffected, so the face is normal below the eyes but there is no forehead.",
+        "whyWrongByChoice": {
+          "A": "Failed closure in the spinal region gives myeloschisis, with exposed cord tissue on the back.",
+          "C": "Failed division of the telencephalon gives holoprosencephaly, with a single ventricle and midline facial anomalies.",
+          "D": "A defect in the occipital bone with herniated brain and meninges is an encephalocele.",
+          "E": "Errors of neuron generation and migration give forebrain anomalies such as lissencephaly or microcephaly, with a formed skull."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "anencephaly",
+        "cranial neuropore"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-005",
+      "stem": "A stillborn fetus has closely set eyes, a midline cleft lip and palate, and on autopsy a single ventricle within one fused cerebral mass. Which of the following developmental errors best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Failure of callosal axons to cross to the other side"
+        },
+        {
+          "label": "B",
+          "text": "Failure of the telencephalon to form two hemispheres"
+        },
+        {
+          "label": "C",
+          "text": "Meningeal tissue trapped within cortical gray matter"
+        },
+        {
+          "label": "D",
+          "text": "Neuronal migration that stopped prematurely"
+        },
+        {
+          "label": "E",
+          "text": "Overproduction of neurons by precursor cells"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Holoprosencephaly arises when the telencephalon fails to divide into two hemispheres.",
+        "whyCorrect": "Holoprosencephaly ('one forebrain') is a spectrum of median anomalies caused by partial or complete failure of the telencephalon to divide into two hemispheres, two ventricles and two sets of basal ganglia. It is often accompanied by median orofacial anomalies such as closely set eyes and midline cleft lip or palate; severe forms have a single ventricle and are fatal.",
+        "whyWrongByChoice": {
+          "A": "Callosal axons that do not cross describe agenesis of the corpus callosum, in which two hemispheres are present.",
+          "C": "Trapped meningeal tissue gives polymicrogyria, many small irregular gyri.",
+          "D": "Premature arrest of migration gives lissencephaly, a smooth brain with too few gyri.",
+          "E": "Too many neurons gives macrocephaly, an enlarged brain volume and head."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "holoprosencephaly",
+        "forebrain anomalies"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-006",
+      "stem": "A 5-month-old girl undergoes brain MRI, which shows a nearly smooth cerebral surface with very few gyri. Which of the following mechanisms most likely produced this appearance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Entrapment of meningeal tissue in the cortex"
+        },
+        {
+          "label": "B",
+          "text": "Excess production of cortical neurons"
+        },
+        {
+          "label": "C",
+          "text": "Incomplete division of the telencephalon"
+        },
+        {
+          "label": "D",
+          "text": "Obstruction of the cerebral aqueduct"
+        },
+        {
+          "label": "E",
+          "text": "Premature arrest of neuronal migration"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Lissencephaly (smooth brain, too few gyri) occurs when neuronal migration stops prematurely.",
+        "whyCorrect": "Forebrain anomalies generally result from errors in the generation and migration of neurons from the germinal matrix. In lissencephaly, migration stops prematurely, leaving a smooth brain with too few gyri.",
+        "whyWrongByChoice": {
+          "A": "Trapped meningeal tissue produces polymicrogyria, with many small gyri rather than too few.",
+          "B": "Too many neurons produces macrocephaly, not a smooth surface.",
+          "C": "Incomplete division of the telencephalon produces holoprosencephaly with midline fusion.",
+          "D": "Aqueductal obstruction produces hydrocephalus with enlarged ventricles, not a gyral anomaly."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lissencephaly",
+        "neuronal migration"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-007",
+      "stem": "A 6-week-old boy is brought in for irritability, vomiting, and poor feeding. His head circumference has risen sharply, the anterior fontanelle bulges, and the sutures are widened. Ultrasonography shows enlarged lateral and third ventricles with a fourth ventricle of normal size. Flow of CSF is most likely blocked at which site?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arachnoid granulations"
+        },
+        {
+          "label": "B",
+          "text": "Central canal of the spinal cord"
+        },
+        {
+          "label": "C",
+          "text": "Cerebral aqueduct"
+        },
+        {
+          "label": "D",
+          "text": "Interventricular foramina"
+        },
+        {
+          "label": "E",
+          "text": "Median aperture of the fourth ventricle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Aqueductal stenosis, the most common cause of congenital hydrocephalus, blocks flow between the third and fourth ventricles.",
+        "whyCorrect": "Stenosis of the cerebral aqueduct is the most common cause of congenital hydrocephalus. It obstructs flow between the third and fourth ventricles (noncommunicating hydrocephalus), so the ventricles upstream enlarge while the fourth stays normal. Irritability, vomiting, a large head, bulging fontanelle and widened sutures are the typical presentation.",
+        "whyWrongByChoice": {
+          "A": "Impaired reabsorption without obstruction gives communicating hydrocephalus, with no single ventricle spared.",
+          "B": "Expansion of the central canal is hydromyelia, a spinal cord lesion.",
+          "D": "A block at the interventricular foramina would spare the third ventricle.",
+          "E": "A block at the outlet of the fourth ventricle would enlarge the fourth ventricle as well."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "hydrocephalus",
+        "aqueductal stenosis"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu03-008",
+      "stem": "A 2-month-old girl with progressive head enlargement has eyes that stay turned downward, so that white sclera shows above each iris. She does not look up when a toy is raised overhead. Imaging shows a markedly enlarged third ventricle. Compression of which of the following structures best explains the eye findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar vermis"
+        },
+        {
+          "label": "B",
+          "text": "Dorsal midbrain"
+        },
+        {
+          "label": "C",
+          "text": "Medullary pyramids"
+        },
+        {
+          "label": "D",
+          "text": "Optic chiasm"
+        },
+        {
+          "label": "E",
+          "text": "Ventral pons"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The setting-sun sign comes from compression of the dorsal midbrain, which disrupts upward gaze.",
+        "whyCorrect": "In congenital aqueductal stenosis, the enlarged third ventricle and raised intracranial pressure compress the dorsal midbrain and disrupt the pathways for upward gaze. The eyes become persistently deviated downward, exposing sclera above the iris: the setting-sun sign.",
+        "whyWrongByChoice": {
+          "A": "Vermis defects define Dandy-Walker and Joubert syndromes and do not cause this gaze palsy.",
+          "C": "The medullary pyramids carry motor fibers and are remote from the third ventricle.",
+          "D": "Chiasm compression would affect visual fields, not vertical gaze.",
+          "E": "The ventral pons is not the region compressed by the enlarged third ventricle and does not control upward gaze."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "setting-sun sign",
+        "hydrocephalus",
+        "dorsal midbrain"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-009",
+      "stem": "A newborn boy has a lumbosacral meningomyelocele, a head circumference above the 97th percentile, and a tense anterior fontanelle. MRI shows a small posterior fossa and beaking of the tectum. Which additional MRI finding is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Absent vermis with a cystic fourth ventricle"
+        },
+        {
+          "label": "B",
+          "text": "Brain and meninges within an occipital bone defect"
+        },
+        {
+          "label": "C",
+          "text": "Cerebellar tonsils alone below the foramen magnum"
+        },
+        {
+          "label": "D",
+          "text": "Small vermis with elongated superior peduncles"
+        },
+        {
+          "label": "E",
+          "text": "Tonsils and vermis below the foramen magnum"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Chiari type II (Arnold-Chiari) is herniation of both the cerebellar tonsils and vermis and is tied to lumbosacral meningomyelocele.",
+        "whyCorrect": "Meningomyelocele is highly associated with Chiari type II malformation. A small posterior fossa leaves too little room, so both the cerebellar tonsils and the vermis herniate through the foramen magnum. Tectal beaking and hydrocephalus (large head, distended fontanelle) accompany it.",
+        "whyWrongByChoice": {
+          "A": "An absent vermis with a cystic fourth ventricle is Dandy-Walker syndrome, which has an enlarged posterior fossa.",
+          "B": "Brain and meninges in an occipital defect is an encephalocele, a skull neural tube defect.",
+          "C": "Herniation of the tonsils alone is Chiari type I, which usually presents in adulthood and is linked to syringomyelia.",
+          "D": "A small vermis with elongated superior cerebellar peduncles is Joubert syndrome (molar tooth sign)."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Chiari type II",
+        "meningomyelocele",
+        "posterior fossa"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-010",
+      "stem": "A 24-year-old woman has had a year of occipital headaches that come on when she sneezes or strains. She has also become unsteady when walking. Examination shows downbeat nystagmus and an ataxic gait. Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chiari type I malformation"
+        },
+        {
+          "label": "B",
+          "text": "Chiari type II malformation"
+        },
+        {
+          "label": "C",
+          "text": "Congenital aqueductal stenosis"
+        },
+        {
+          "label": "D",
+          "text": "Dandy-Walker syndrome"
+        },
+        {
+          "label": "E",
+          "text": "Joubert syndrome"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Chiari type I presents in adulthood with cough headaches, cerebellar signs and downbeat nystagmus.",
+        "whyCorrect": "In Chiari type I the cerebellar tonsils herniate through the foramen magnum. It is typically asymptomatic in childhood and is discovered later, when patients present with headaches triggered by coughing or straining, cerebellar symptoms such as ataxia, and downbeat nystagmus.",
+        "whyWrongByChoice": {
+          "B": "Chiari type II presents in infancy with hydrocephalus and a lumbosacral meningomyelocele.",
+          "C": "Congenital aqueductal stenosis presents in infancy with a large head and bulging fontanelle.",
+          "D": "Dandy-Walker syndrome presents in children with hydrocephalus, delayed development and motor dysfunction.",
+          "E": "Joubert syndrome is a vermis hypoplasia with a molar tooth sign, not an adult headache syndrome."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Chiari type I",
+        "posterior fossa"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-011",
+      "stem": "A 23-year-old man has burned his hands several times without noticing. Examination shows absent pinprick and temperature sensation across both shoulders and arms, with intact light touch and normal strength. MRI shows a fluid-filled cavity in the center of the cervical cord. Damage to which structure accounts for the sensory loss?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior horns"
+        },
+        {
+          "label": "B",
+          "text": "Anterior white commissure"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal columns"
+        },
+        {
+          "label": "D",
+          "text": "Dorsal root ganglia"
+        },
+        {
+          "label": "E",
+          "text": "Lateral corticospinal tracts"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A syrinx compresses the anterior white commissure, where spinothalamic fibers lie, causing bilateral cape-like loss of pain and temperature.",
+        "whyCorrect": "Syringomyelia is a cystic cavity in the central cord, most often in the cervical enlargement. It presses on the neighboring thin anterior white commissure, which connects the two sides of the cord and carries the spinothalamic tract. The result is a bilateral, cape-like loss of pain and temperature in the arms at the level of the syrinx, with fine touch preserved.",
+        "whyWrongByChoice": {
+          "A": "The anterior horns are involved later and produce flaccid weakness of the hands, which he does not have.",
+          "C": "Fine touch is preserved in this patient, so the pathway for it is intact.",
+          "D": "Ganglion damage would remove all modalities, including light touch, in the affected segments.",
+          "E": "Corticospinal damage would cause weakness, and his strength is normal."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "syringomyelia",
+        "spinothalamic tract"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu03-012",
+      "stem": "A 4-month-old boy has a large head, delayed motor milestones, and poor head control. MRI shows an enlarged posterior fossa occupied by a large cyst that is continuous with the fourth ventricle. Which of the following is the primary developmental defect?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Agenesis of the cerebellar vermis"
+        },
+        {
+          "label": "B",
+          "text": "Caudal herniation of the cerebellar tonsils"
+        },
+        {
+          "label": "C",
+          "text": "Hypoplastic vermis with elongated peduncles"
+        },
+        {
+          "label": "D",
+          "text": "Small posterior fossa with crowded contents"
+        },
+        {
+          "label": "E",
+          "text": "Traction narrowing of the cerebral aqueduct"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Dandy-Walker syndrome is agenesis of the cerebellar vermis with cystic enlargement of the fourth ventricle and an enlarged posterior fossa.",
+        "whyCorrect": "In Dandy-Walker syndrome the vermis fails to form. Without the vermis the fourth ventricle is roofless and expands into a large cyst that fills the enlarged posterior fossa. Children present with noncommunicating hydrocephalus (macrocephaly), delayed development and motor dysfunction.",
+        "whyWrongByChoice": {
+          "B": "Tonsillar herniation alone defines Chiari type I and does not create a posterior fossa cyst.",
+          "C": "Vermis hypoplasia with elongated superior cerebellar peduncles is Joubert syndrome (molar tooth sign), without a large cyst.",
+          "D": "A small posterior fossa is the basis of Chiari type II, the opposite of this enlarged fossa.",
+          "E": "Traction on the aqueduct is how Chiari type II causes hydrocephalus."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "Dandy-Walker",
+        "posterior fossa",
+        "vermis"
+      ],
+      "topicId": "congenital-disorders-of-the-central-nervous-system",
+      "topicName": "Congenital Disorders of the Central Nervous System",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-001",
+      "stem": "An 18-month-old girl born at 30 weeks' gestation is evaluated because she does not yet pull to stand. She is alert and social and stacks blocks with only mild clumsiness. Tone and deep tendon reflexes are increased in both legs, which cross at the knees when she is held upright; arm tone is nearly normal. She has not lost any skills. Injury to which of the following is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior horn cells of the spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Cerebellar hemispheres and their connections"
+        },
+        {
+          "label": "C",
+          "text": "Deep gray nuclei of the basal ganglia"
+        },
+        {
+          "label": "D",
+          "text": "Motor cortex of a single cerebral hemisphere"
+        },
+        {
+          "label": "E",
+          "text": "White matter bordering the lateral ventricles"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Prematurity plus spastic diplegia (legs more than arms) points to periventricular leukomalacia.",
+        "whyCorrect": "PVL is the dominant white matter injury of premature infants and damages the periventricular corticospinal fibers. Its classic phenotype is spastic diplegia with the legs affected more than the arms, with upper motor neuron signs such as increased tone, hyperreflexia and scissoring. The course is static, with no loss of skills.",
+        "whyWrongByChoice": {
+          "A": "Anterior horn cell disease is a lower motor neuron process with hypotonia, hyporeflexia, atrophy and fasciculations.",
+          "B": "Cerebellar injury produces ataxic CP with a wide-based gait, dysmetria and intention tremor rather than spasticity.",
+          "C": "Basal ganglia injury (classically kernicterus) produces dyskinetic CP with dystonia, athetosis or chorea, not symmetric leg spasticity.",
+          "D": "A focal lesion of one motor cortex, as in perinatal arterial stroke, gives spastic hemiplegia of one arm and leg."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "PVL",
+        "spastic diplegia",
+        "lesion location"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu04-002",
+      "stem": "Which of the following findings would be most inconsistent with a diagnosis of cerebral palsy in a 2-year-old child?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Delayed gross motor milestones"
+        },
+        {
+          "label": "B",
+          "text": "Difficulty with feeding and swallowing"
+        },
+        {
+          "label": "C",
+          "text": "Early preference for using one hand"
+        },
+        {
+          "label": "D",
+          "text": "Loss of previously acquired motor skills"
+        },
+        {
+          "label": "E",
+          "text": "Persistence of the Moro reflex"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "CP is a static, non-progressive brain injury, so regression points to another diagnosis.",
+        "whyCorrect": "CP is caused by a static injury to the developing brain and should not show regressive symptoms. Loss of skills suggests a progressive disorder such as muscular dystrophy, spinal muscular atrophy, a leukodystrophy, a metabolic disorder or Rett syndrome.",
+        "whyWrongByChoice": {
+          "A": "Delayed motor milestones are one of the main features used to diagnose CP in the first year.",
+          "B": "Feeding and swallowing issues are among the early findings of CP.",
+          "C": "Early hand preference is a developmental red flag for CP because it signals asymmetric motor function.",
+          "E": "Persistent primitive reflexes are a characteristic finding in CP."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "definition",
+        "regression",
+        "red flags"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu04-003",
+      "stem": "A 3-year-old boy has slow writhing movements of the hands and sustained twisting postures of the trunk that disappear when he sleeps. His muscle tone fluctuates between decreased and increased. As a newborn he had severe unconjugated hyperbilirubinemia. Which structure was most likely injured?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Basal ganglia"
+        },
+        {
+          "label": "B",
+          "text": "Cerebellum"
+        },
+        {
+          "label": "C",
+          "text": "Germinal matrix"
+        },
+        {
+          "label": "D",
+          "text": "Periventricular white matter"
+        },
+        {
+          "label": "E",
+          "text": "Primary motor cortex"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Kernicterus injures the basal ganglia and produces dyskinetic CP.",
+        "whyCorrect": "Severe unconjugated hyperbilirubinemia (kernicterus) classically damages the basal ganglia. The result is dyskinetic CP: involuntary movements such as dystonia, athetosis and chorea that are not seen in sleep, with tone that fluctuates.",
+        "whyWrongByChoice": {
+          "B": "Cerebellar injury gives ataxic CP, with incoordination, dysmetria and intention tremor.",
+          "C": "Germinal matrix bleeding occurs in extreme prematurity and leads to variable spastic CP.",
+          "D": "Periventricular white matter injury (PVL) of prematurity gives spastic diplegia.",
+          "E": "Motor cortex injury from a focal stroke gives spastic hemiplegia with velocity-dependent tone that persists in sleep."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "kernicterus",
+        "dyskinetic CP",
+        "basal ganglia"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu04-004",
+      "stem": "A 7-month-old girl born at term reaches for toys only with her left hand. The right hand stays fisted, and tone and reflexes are increased in the right arm and right leg. She has not lost any skills. Which injury most likely underlies this pattern?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Global hypoxic-ischemic encephalopathy"
+        },
+        {
+          "label": "B",
+          "text": "Isolated injury to the cerebellum"
+        },
+        {
+          "label": "C",
+          "text": "Kernicterus of the deep nuclei"
+        },
+        {
+          "label": "D",
+          "text": "Perinatal arterial ischemic stroke"
+        },
+        {
+          "label": "E",
+          "text": "Periventricular leukomalacia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A focal vascular injury of the motor cortex or corticospinal pathway causes spastic hemiplegia.",
+        "whyCorrect": "Early hand preference and asymmetric tone are red flags for CP. Weakness and spasticity of the arm and leg on one side is spastic hemiplegia, whose classic cause is a perinatal arterial stroke affecting the motor cortex or corticospinal pathway on one side.",
+        "whyWrongByChoice": {
+          "A": "Severe global HIE gives spastic quadriplegia or mixed CP involving all extremities.",
+          "B": "Cerebellar injury gives ataxic CP rather than one-sided spasticity.",
+          "C": "Kernicterus damages the basal ganglia and gives dyskinetic CP with involuntary movements.",
+          "E": "PVL is a bilateral injury of prematurity that gives spastic diplegia, legs more than arms."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "hemiplegia",
+        "stroke",
+        "hand preference"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-005",
+      "stem": "Which of the following is the single greatest risk factor for developing cerebral palsy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Advanced parental age at conception"
+        },
+        {
+          "label": "B",
+          "text": "Birth asphyxia during delivery"
+        },
+        {
+          "label": "C",
+          "text": "Blood type incompatibility"
+        },
+        {
+          "label": "D",
+          "text": "Postnatal accidental head trauma"
+        },
+        {
+          "label": "E",
+          "text": "Preterm birth with low birth weight"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Prematurity and low birth weight are the major risk factors for CP.",
+        "whyCorrect": "The greatest risk factor for CP is preterm birth: an infant under 1500 g at birth has about 70 times the risk of an infant over 2500 g. Preterm infants are prone to periventricular leukomalacia and intraventricular hemorrhage, the injuries most associated with CP.",
+        "whyWrongByChoice": {
+          "A": "Parental age is a listed risk factor but a lesser one than prematurity.",
+          "B": "Birth asphyxia accounts for only a minority of cases; perinatal injury causes only about 10% of CP.",
+          "C": "Blood type incompatibility is a lesser risk factor than prematurity.",
+          "D": "Postnatal insults such as trauma together account for only about 10% of CP."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "risk factors",
+        "prematurity"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-006",
+      "stem": "A boy born at 27 weeks' gestation is found on MRI to have the white matter injury typical of prematurity. At age 2 he has marked spasticity of both legs with nearly normal hand function. Which of the following best explains why his legs are affected more than his arms?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arm corticospinal fibers decussate above the injured zone"
+        },
+        {
+          "label": "B",
+          "text": "Cerebellar input to the legs is the first to be lost"
+        },
+        {
+          "label": "C",
+          "text": "Leg corticospinal fibers lie nearest the lateral ventricles"
+        },
+        {
+          "label": "D",
+          "text": "Leg motor cortex is supplied by the most fragile arteries"
+        },
+        {
+          "label": "E",
+          "text": "Lumbar anterior horn cells are the last to myelinate"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "In PVL, anatomy determines the deficit: the lower-extremity fibers run closest to the ventricles.",
+        "whyCorrect": "PVL damages the white matter immediately surrounding the ventricles. Because the corticospinal fibers serving the lower extremities lie closer to the lateral ventricles than those serving the arms, PVL commonly affects the legs more than the arms, producing spastic diplegia.",
+        "whyWrongByChoice": {
+          "A": "The leg-predominant pattern reflects the position of fibers relative to the ventricles, not where fibers cross.",
+          "B": "Cerebellar injury causes ataxic CP; it does not explain leg-predominant spasticity.",
+          "D": "PVL is an injury of deep white matter from poorly protected periventricular blood flow, not of the leg area of cortex.",
+          "E": "The injury is to descending upper motor neuron fibers in the brain, not to spinal lower motor neurons."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "PVL",
+        "corticospinal",
+        "anatomy"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-007",
+      "stem": "A 15-month-old boy is diagnosed clinically with cerebral palsy on the basis of delayed motor milestones, increased tone and brisk reflexes without regression. He was born at term after an uneventful pregnancy, and no cause has been identified. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cranial ultrasound"
+        },
+        {
+          "label": "B",
+          "text": "CT scan of the head"
+        },
+        {
+          "label": "C",
+          "text": "MRI of the brain"
+        },
+        {
+          "label": "D",
+          "text": "Repeat newborn screening"
+        },
+        {
+          "label": "E",
+          "text": "Trial of oral levodopa"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "CP is a clinical diagnosis, but brain MRI is ordered whenever the etiology is not already clear.",
+        "whyCorrect": "CP is diagnosed from the history and examination, yet it can mimic other, sometimes treatable, disorders. An MRI should be ordered for all patients diagnosed with CP unless there is already a clear etiology; it is abnormal in more than 80% of patients, and a normal study should prompt further testing.",
+        "whyWrongByChoice": {
+          "A": "Cranial ultrasound is used in preterm newborns to detect IVH and PVL; MRI is the preferred study here.",
+          "B": "CT may miss the subtle details that MRI provides, so MRI is preferred.",
+          "D": "Newborn screening does not diagnose CP; it only helps rule out mimicking disorders.",
+          "E": "Levodopa is reserved for suspected DOPA-responsive dystonia (diurnal variation, loss of milestones, normal MRI)."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "workup",
+        "MRI"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu04-008",
+      "stem": "A 6-year-old girl carries a diagnosis of cerebral palsy. Her parents report that she walks well in the morning, but by evening she has twisting foot postures and can hardly walk. Over the past year she has lost the ability to run. Brain MRI is normal. Which of the following is the most appropriate treatment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Baclofen"
+        },
+        {
+          "label": "B",
+          "text": "Botulinum toxin"
+        },
+        {
+          "label": "C",
+          "text": "Levetiracetam"
+        },
+        {
+          "label": "D",
+          "text": "Levodopa"
+        },
+        {
+          "label": "E",
+          "text": "Pyridostigmine"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Diurnal variation, loss of milestones and a normal MRI suggest DOPA-responsive dystonia, a treatable CP mimic.",
+        "whyCorrect": "DOPA-responsive dystonia often presents with loss of developmental milestones and diurnal variation of symptoms (walking early in the day, trouble later), and the MRI is normal. It responds well to levodopa, so it must not be missed in a child labeled as having CP.",
+        "whyWrongByChoice": {
+          "A": "Baclofen treats generalized spasticity in true CP and does not address this disorder.",
+          "B": "Botulinum toxin is used for focal spasticity in CP.",
+          "C": "Levetiracetam is an antiseizure medication and does not treat this movement disorder.",
+          "E": "Pyridostigmine is a reversible acetylcholinesterase inhibitor used for myasthenia gravis."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "mimics",
+        "DOPA-responsive dystonia",
+        "treatment"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-009",
+      "stem": "A 5-year-old boy with spastic quadriplegic cerebral palsy has stiffness in all four limbs that interferes with dressing and positioning. An oral drug commonly used for generalized spasticity is started. Which of the following is the mechanism of this drug?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Activates GABA receptors in the spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Blocks dopamine receptors in the striatum"
+        },
+        {
+          "label": "C",
+          "text": "Reversibly inhibits acetylcholinesterase"
+        },
+        {
+          "label": "D",
+          "text": "Supplies a precursor for dopamine synthesis"
+        },
+        {
+          "label": "E",
+          "text": "Suppresses seizure activity in the cortex"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Baclofen, the drug for generalized spasticity, is a GABA receptor agonist acting in the spine.",
+        "whyCorrect": "Generalized spasticity in CP is treated with baclofen. Baclofen is a GABA receptor agonist that activates GABA receptors in the spine to decrease muscle tone and spasticity.",
+        "whyWrongByChoice": {
+          "B": "Dopamine receptor blockade is not a treatment for spasticity in CP.",
+          "C": "This describes pyridostigmine, used for myasthenia gravis, which does not treat spasticity.",
+          "D": "This describes levodopa, used for DOPA-responsive dystonia rather than CP spasticity.",
+          "E": "This describes an antiseizure drug such as levetiracetam, which does not treat spasticity."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "baclofen",
+        "mechanism",
+        "spasticity"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu04-010",
+      "stem": "A 9-month-old boy born at 26 weeks' gestation still shows sudden extension and abduction of the arms followed by flexion whenever he is startled. His legs are stiff and he is not yet sitting. Which of the following best explains the persistence of this response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Degeneration of spinal anterior horn cells"
+        },
+        {
+          "label": "B",
+          "text": "Delayed myelination of peripheral motor nerves"
+        },
+        {
+          "label": "C",
+          "text": "Excessive output from the cerebellar nuclei"
+        },
+        {
+          "label": "D",
+          "text": "Failure of the reflex arc to form in utero"
+        },
+        {
+          "label": "E",
+          "text": "Loss of descending control over brainstem circuits"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Primitive reflexes persist in CP because injured higher centers no longer suppress brainstem and spinal reflexes.",
+        "whyCorrect": "Primitive reflexes are generated by the brainstem and spinal cord and are normally integrated and suppressed as the motor cortex, basal ganglia, cerebellum and descending pathways mature. In CP, disrupted descending motor pathways reduce this modulation, so reflexes such as the Moro (normally gone by about 4-6 months) persist.",
+        "whyWrongByChoice": {
+          "A": "Anterior horn cell loss is a lower motor neuron disease that would weaken reflexes, not preserve them.",
+          "B": "CP is a central (brain) injury; peripheral nerve myelination is not the mechanism.",
+          "C": "Cerebellar overactivity is not described; persistence reflects loss of higher suppression.",
+          "D": "The reflex is present and normal at birth; the abnormality is that it fails to be suppressed."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "primitive reflexes",
+        "Moro",
+        "pathophysiology"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-011",
+      "stem": "A 4-year-old boy is brought in because he can no longer climb stairs, which he did easily a year ago. Birth history is unremarkable. Weakness is symmetric, tone is decreased and deep tendon reflexes are diminished; cognition is normal. Which of the following is the most likely primary problem?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilirubin injury to the basal ganglia"
+        },
+        {
+          "label": "B",
+          "text": "Degeneration of skeletal muscle"
+        },
+        {
+          "label": "C",
+          "text": "Failed myelination near the ventricles"
+        },
+        {
+          "label": "D",
+          "text": "Prenatal injury to the cerebellum"
+        },
+        {
+          "label": "E",
+          "text": "Static injury to the developing brain"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Progressive symmetric weakness with falling tone and reflexes and lost milestones indicates muscular dystrophy, not CP.",
+        "whyCorrect": "CP is non-progressive, often has increased tone and reflexes, can be asymmetric, and does not cause loss of milestones. Muscular dystrophy is a progressive degeneration of skeletal muscle: tone and reflexes decrease as it progresses, weakness is usually symmetric, milestones can be lost and cognition is usually normal.",
+        "whyWrongByChoice": {
+          "A": "Kernicterus causes dyskinetic CP, a static disorder with involuntary movements.",
+          "C": "PVL causes spastic diplegia with increased tone and reflexes and no regression.",
+          "D": "Cerebellar injury causes ataxic CP, which is static.",
+          "E": "This is CP, which is static with no loss of milestones and usually increased tone and reflexes."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "muscular dystrophy",
+        "CP vs progressive",
+        "regression"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    },
+    {
+      "id": "nu04-012",
+      "stem": "Intraventricular hemorrhage in very preterm infants most often begins with rupture of fragile vessels in which of the following locations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Choroid plexus"
+        },
+        {
+          "label": "B",
+          "text": "Circle of Willis"
+        },
+        {
+          "label": "C",
+          "text": "Germinal matrix"
+        },
+        {
+          "label": "D",
+          "text": "Middle meningeal artery"
+        },
+        {
+          "label": "E",
+          "text": "Superior sagittal sinus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "IVH of prematurity arises from fragile germinal matrix vessels.",
+        "whyCorrect": "Germinal matrix vessels near the lateral ventricles are particularly fragile in preterm infants and rupture with swings in cerebral blood flow. IVH occurs in 20-25% of very-low-birthweight preterm babies, mostly those under 28 weeks.",
+        "whyWrongByChoice": {
+          "A": "The lecture places the origin of preterm IVH in the germinal matrix, not the choroid plexus.",
+          "B": "Circle of Willis vessels are not the source of preterm IVH.",
+          "D": "The middle meningeal artery is not the source of IVH of prematurity.",
+          "E": "Venous sinus bleeding is not the mechanism of IVH of prematurity."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "IVH",
+        "germinal matrix",
+        "prematurity"
+      ],
+      "topicId": "cerebral-palsy-cp",
+      "topicName": "Cerebral Palsy (CP)",
+      "tier": "core"
+    }
+  ]
+}

@@ -1,0 +1,1143 @@
+{
+  "categoryId": "w1s3",
+  "categoryName": "Session 3",
+  "questions": [
+    {
+      "id": "nu10-001",
+      "stem": "A 71-year-old man with a long history of heavy alcohol use is confused after tripping on a curb. Head CT shows cerebral atrophy and a thin collection of blood between the dura mater and the arachnoid mater. Tearing of which of the following is the most likely source of the bleeding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bridging veins"
+        },
+        {
+          "label": "B",
+          "text": "Cerebral surface artery"
+        },
+        {
+          "label": "C",
+          "text": "Circle of Willis aneurysm"
+        },
+        {
+          "label": "D",
+          "text": "Internal carotid artery"
+        },
+        {
+          "label": "E",
+          "text": "Meningeal artery"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Subdural hemorrhage lies between dura and arachnoid and comes from torn bridging veins.",
+        "whyCorrect": "The lecture teaches that subdural hemorrhages result from tearing of bridging veins and collect between the dura mater and the arachnoid mater. With atrophy from aging and alcohol use, a fall lets the brain shake within the skull and tear the small veins that extend from its surface.",
+        "whyWrongByChoice": {
+          "B": "Cerebral vessels on the brain surface lie in the subarachnoid space, so their rupture causes subarachnoid hemorrhage.",
+          "C": "A ruptured aneurysm bleeds into the subarachnoid space, between the arachnoid and pia mater.",
+          "D": "The internal carotid feeds the circle of Willis; it is not the vessel torn in a subdural hemorrhage.",
+          "E": "A torn meningeal artery bleeds between the skull and the dura mater (epidural hemorrhage), not beneath the dura."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "meninges",
+        "subdural hemorrhage",
+        "bridging veins"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu10-002",
+      "stem": "A 34-year-old woman with Ehlers-Danlos syndrome develops a sudden, intense headache that she calls the worst of her life. Head CT shows blood in the cerebrospinal fluid-filled space between the arachnoid mater and the pia mater. Which of the following is the most likely source of the blood?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lacerated meningeal artery beneath the skull"
+        },
+        {
+          "label": "B",
+          "text": "Ruptured aneurysm at a circle of Willis bifurcation"
+        },
+        {
+          "label": "C",
+          "text": "Ruptured dural venous sinus within the falx cerebri"
+        },
+        {
+          "label": "D",
+          "text": "Torn bridging vein crossing toward a dural sinus"
+        },
+        {
+          "label": "E",
+          "text": "Torn vessel within the septum pellucidum"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Thunderclap headache with subarachnoid blood points to a ruptured aneurysm, usually at a circle of Willis bifurcation.",
+        "whyCorrect": "Subarachnoid hemorrhage follows rupture of an aneurysm or another artery in the subarachnoid space and presents with a sudden 'worst headache of my life.' Most aneurysms sit at arterial bifurcations in the circle of Willis, and connective tissue diseases such as Ehlers-Danlos and Marfan increase susceptibility.",
+        "whyWrongByChoice": {
+          "A": "A torn meningeal artery bleeds between the skull and the dura mater (epidural hemorrhage).",
+          "C": "Dural venous sinuses run within split dura; they are not the lecture's source of subarachnoid hemorrhage.",
+          "D": "Torn bridging veins bleed between the dura and arachnoid (subdural), and do not give a thunderclap headache with subarachnoid blood.",
+          "E": "The septum pellucidum is a thin membrane between the lateral ventricles and is not a source of subarachnoid bleeding."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "subarachnoid hemorrhage",
+        "aneurysm",
+        "circle of Willis"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu10-003",
+      "stem": "A 19-year-old man is struck on the side of the head by a baseball. Head CT shows a collection of blood lying between the inner surface of the skull and the dura mater. Which of the following vessels was most likely torn?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Bridging vein"
+        },
+        {
+          "label": "C",
+          "text": "Circle of Willis aneurysm"
+        },
+        {
+          "label": "D",
+          "text": "Internal carotid artery"
+        },
+        {
+          "label": "E",
+          "text": "Meningeal artery"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Epidural hemorrhage lies between skull and dura and results from a torn meningeal artery.",
+        "whyCorrect": "The lecture states that epidural hemorrhages result from tearing of a meningeal artery and occur between the skull and the dura mater. The other intracranial bleeds lie deeper: subdural between dura and arachnoid, subarachnoid between arachnoid and pia.",
+        "whyWrongByChoice": {
+          "A": "Cerebral arteries lie in the subarachnoid space; this artery is the one compressed in subfalcine herniation.",
+          "B": "Bridging veins tear in subdural hemorrhage, which lies between the dura and the arachnoid mater.",
+          "C": "Aneurysm rupture bleeds into the subarachnoid space, between arachnoid and pia.",
+          "D": "The internal carotid contributes to the circle of Willis and is not the source of bleeding outside the dura."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "epidural hemorrhage",
+        "meninges"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-004",
+      "stem": "A 58-year-old woman with a large right temporal lobe hematoma becomes increasingly drowsy. Her right pupil is dilated and unreactive and her right eyelid droops, consistent with a right oculomotor nerve palsy. Which of the following shifts of brain tissue best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cerebellar tonsil through the foramen magnum"
+        },
+        {
+          "label": "B",
+          "text": "Cingulate gyrus under the falx cerebri"
+        },
+        {
+          "label": "C",
+          "text": "Hippocampus into the lateral ventricle"
+        },
+        {
+          "label": "D",
+          "text": "Insula through the lateral fissure"
+        },
+        {
+          "label": "E",
+          "text": "Uncus through the tentorial notch"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Transtentorial (uncal) herniation pushes the uncus through the tentorial notch, compressing the midbrain and cranial nerve III.",
+        "whyCorrect": "In transtentorial herniation the uncus protrudes through the tentorial notch, the midline opening of the tentorium cerebelli, and compresses the midbrain. This may produce deficits of the oculomotor nerve, and it also compresses the crus cerebri with its corticospinal and corticobulbar fibers.",
+        "whyWrongByChoice": {
+          "A": "Tonsillar herniation compresses respiratory centers in the lower medulla, not the oculomotor nerve.",
+          "B": "Subfalcine herniation compresses the anterior cerebral artery and causes contralateral lower limb deficits, not a cranial nerve III palsy.",
+          "C": "This is not a described herniation pattern and does not explain a cranial nerve III deficit.",
+          "D": "The insula lies deep in the lateral sulcus; this is not one of the herniations and would not compress the midbrain."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "herniation",
+        "uncal",
+        "oculomotor nerve"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu10-005",
+      "stem": "A 62-year-old man has a large left frontal tumor. Imaging shows medial hemispheric tissue pushed beneath the falx cerebri. He then develops weakness and numbness of the right leg, with the arm and face spared. Compression of which of the following vessels best explains the new deficit?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Internal carotid artery"
+        },
+        {
+          "label": "C",
+          "text": "Middle cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Posterior cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Vertebral artery"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Subfalcine herniation compresses the anterior cerebral artery, giving contralateral lower limb deficits.",
+        "whyCorrect": "When the cingulate gyrus is pushed under the falx cerebri, the anterior cerebral artery can be compressed. The lecture notes the result is a sensory or motor deficit of the contralateral lower limb.",
+        "whyWrongByChoice": {
+          "B": "The internal carotid contributes to the circle of Willis but is not the vessel trapped in subfalcine herniation.",
+          "C": "The lecture ties subfalcine herniation to the anterior cerebral artery; middle cerebral compression is not the taught mechanism for isolated leg deficits.",
+          "D": "This vessel is not the one compressed beneath the falx cerebri.",
+          "E": "The vertebral arteries feed the circle of Willis from below and are not compressed by a shift under the falx."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "herniation",
+        "subfalcine",
+        "anterior cerebral artery"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-006",
+      "stem": "During an awake craniotomy, the neurosurgeon identifies a long, uninterrupted sulcus running close to the coronal plane whose superior end nearly reaches the longitudinal fissure. Electrical stimulation of the gyrus immediately anterior to this sulcus would most likely produce which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Contralateral flashes of light"
+        },
+        {
+          "label": "B",
+          "text": "Contralateral muscle contraction"
+        },
+        {
+          "label": "C",
+          "text": "Contralateral tingling sensation"
+        },
+        {
+          "label": "D",
+          "text": "Ipsilateral muscle contraction"
+        },
+        {
+          "label": "E",
+          "text": "Perception of a buzzing sound"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The central sulcus divides frontal from parietal lobe; the precentral gyrus in front of it is the primary motor cortex.",
+        "whyCorrect": "The uninterrupted, near-coronal sulcus that almost meets the longitudinal fissure is the central sulcus, the boundary between frontal and parietal lobes. The gyrus anterior to it is the precentral gyrus, the primary motor cortex, whose upper motor neurons drive movement on the opposite side of the body.",
+        "whyWrongByChoice": {
+          "A": "Visual phenomena come from the primary visual cortex in the occipital lobe.",
+          "C": "Sensation is produced from the postcentral gyrus (primary somatosensory cortex), which lies posterior to the central sulcus.",
+          "D": "The primary motor cortex controls voluntary movement of the opposite side of the body.",
+          "E": "Sound perception arises from the auditory area of the temporal lobe."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "central sulcus",
+        "primary motor cortex",
+        "lobes"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-007",
+      "stem": "A 66-year-old right-handed man suddenly begins speaking in short, halting, effortful phrases. He follows complex spoken commands accurately and is visibly frustrated by his speech. Which of the following areas is most likely damaged?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Broca area"
+        },
+        {
+          "label": "B",
+          "text": "Frontal eye field"
+        },
+        {
+          "label": "C",
+          "text": "Hippocampus"
+        },
+        {
+          "label": "D",
+          "text": "Primary auditory cortex"
+        },
+        {
+          "label": "E",
+          "text": "Wernicke area"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Nonfluent, broken speech with preserved comprehension is Broca (expressive) aphasia from a frontal lobe lesion.",
+        "whyCorrect": "Broca aphasia is characterized by nonfluent, broken speech with retained comprehension. The Broca language area is one of the motor areas of the frontal lobe in the dominant hemisphere.",
+        "whyWrongByChoice": {
+          "B": "The frontal eye field is a frontal motor area for eye movements, not language production.",
+          "C": "The hippocampus processes memory and emotion and is not a language area.",
+          "D": "The auditory area receives sound information; damage does not cause nonfluent speech with intact comprehension.",
+          "E": "Wernicke (receptive) aphasia gives fluent but meaningless speech with impaired comprehension."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "aphasia",
+        "Broca",
+        "frontal lobe"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu10-008",
+      "stem": "A 70-year-old woman speaks fluently, but her sentences are a meaningless jumble of words, and she cannot follow simple spoken requests. The damaged language area lies in the same lobe as which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Frontal eye field"
+        },
+        {
+          "label": "B",
+          "text": "Primary auditory cortex"
+        },
+        {
+          "label": "C",
+          "text": "Primary motor cortex"
+        },
+        {
+          "label": "D",
+          "text": "Primary somatosensory cortex"
+        },
+        {
+          "label": "E",
+          "text": "Primary visual cortex"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Wernicke (receptive) aphasia localizes to the temporal lobe, which also houses the auditory area.",
+        "whyCorrect": "Fluent but meaningless 'word salad' with poor comprehension is Wernicke aphasia. Wernicke's area, responsible for language comprehension, lies in the temporal lobe, which is also the location of the auditory area, the hippocampus and the primary olfactory cortex.",
+        "whyWrongByChoice": {
+          "A": "The frontal eye field is a motor area of the frontal lobe.",
+          "C": "The primary motor cortex is the precentral gyrus of the frontal lobe.",
+          "D": "The primary somatosensory cortex is the postcentral gyrus of the parietal lobe.",
+          "E": "The primary visual cortex is in the occipital lobe."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "aphasia",
+        "Wernicke",
+        "temporal lobe"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-009",
+      "stem": "After a stroke, a 73-year-old man eats food only from the right half of his plate, shaves only the right side of his face, and repeatedly bumps into doorframes on his left. Strength and language are intact. Which of the following regions is most likely damaged?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left frontal lobe"
+        },
+        {
+          "label": "B",
+          "text": "Left parietal lobe"
+        },
+        {
+          "label": "C",
+          "text": "Right occipital lobe"
+        },
+        {
+          "label": "D",
+          "text": "Right parietal lobe"
+        },
+        {
+          "label": "E",
+          "text": "Right temporal lobe"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Right parietal lesions cause hemineglect through loss of visuospatial processing.",
+        "whyCorrect": "The right parietal lobe is more involved with visuospatial processing. The lecture's clinical correlation states that right parietal lesions can produce hemineglect, a loss of spatial awareness of items on one side of space.",
+        "whyWrongByChoice": {
+          "A": "Left frontal damage would produce motor or expressive language deficits, which are absent.",
+          "B": "The left parietal lobe is especially important for language; visuospatial processing is mainly a right parietal function.",
+          "C": "Occipital damage affects primary visual processing rather than awareness of one side of space.",
+          "E": "The temporal lobe handles hearing, memory and emotion, not spatial awareness of one side."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "hemineglect",
+        "parietal lobe",
+        "lateralization"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu10-010",
+      "stem": "A 55-year-old woman can no longer distinguish two closely spaced points on the left side of her lips or on her left fingertips. Strength, reflexes and speech are normal. MRI shows a small cortical infarct. Where is the infarct most likely located?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left postcentral gyrus"
+        },
+        {
+          "label": "B",
+          "text": "Left precentral gyrus"
+        },
+        {
+          "label": "C",
+          "text": "Right cingulate gyrus"
+        },
+        {
+          "label": "D",
+          "text": "Right postcentral gyrus"
+        },
+        {
+          "label": "E",
+          "text": "Right precentral gyrus"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Contralateral loss of fine touch without weakness localizes to the postcentral gyrus (primary somatosensory cortex).",
+        "whyCorrect": "The primary somatosensory cortex is the postcentral gyrus of the parietal lobe, somatotopically mapped as a homunculus with large areas for the hands and face, especially the lips. A purely sensory deficit of the left face and hand therefore localizes to the right postcentral gyrus.",
+        "whyWrongByChoice": {
+          "A": "The somatosensory cortex represents the opposite side of the body, so a left-sided lesion would affect the right face and hand.",
+          "B": "This is motor cortex for the right side of the body and would not produce left sensory loss.",
+          "C": "The cingulate gyrus is limbic cortex on the medial surface, not a primary sensory area.",
+          "E": "The precentral gyrus is primary motor cortex; a lesion there causes weakness, and her strength is normal."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "somatosensory cortex",
+        "homunculus",
+        "localization"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-011",
+      "stem": "A 41-year-old accountant survives a penetrating injury above the eyes. Months later he scores normally on tests of reasoning, planning and problem solving, but his family says he has lost all drive and motivation and has become 'a different person.' Which of the following regions was most likely injured?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Broca area and the frontal eye field"
+        },
+        {
+          "label": "B",
+          "text": "Dorsolateral prefrontal cortex"
+        },
+        {
+          "label": "C",
+          "text": "Premotor and supplementary motor cortex"
+        },
+        {
+          "label": "D",
+          "text": "Primary motor cortex of the precentral gyrus"
+        },
+        {
+          "label": "E",
+          "text": "Ventromedial and orbitofrontal prefrontal cortex"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Ventromedial and orbitofrontal prefrontal cortices serve motivation, drive and personality; dorsolateral serves executive reasoning.",
+        "whyCorrect": "The prefrontal association area contains dorsolateral, ventromedial and orbitofrontal areas. Dorsolateral cortex is responsible for higher-order executive function, whereas the ventromedial and orbitofrontal cortices are more closely tied to the limbic system and play roles in motivation, drive and personality.",
+        "whyWrongByChoice": {
+          "A": "These frontal areas serve speech production and eye movements, both unaffected here.",
+          "B": "The dorsolateral prefrontal cortex handles reasoning, planning and problem solving, which are preserved here.",
+          "C": "These motor areas help plan and organize movement; damage does not change drive and personality.",
+          "D": "A precentral gyrus lesion causes contralateral weakness rather than a change in personality."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "prefrontal cortex",
+        "personality",
+        "association areas"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core"
+    },
+    {
+      "id": "nu10-012",
+      "stem": "A midsagittal MRI in a child with headaches shows a small mass blocking the narrow cerebrospinal fluid channel that runs through the midbrain between the tectum and the tegmentum. This channel normally connects which two spaces?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Fourth ventricle and subdural space"
+        },
+        {
+          "label": "B",
+          "text": "Lateral and third ventricles"
+        },
+        {
+          "label": "C",
+          "text": "Right and left lateral ventricles"
+        },
+        {
+          "label": "D",
+          "text": "Third and fourth ventricles"
+        },
+        {
+          "label": "E",
+          "text": "Third ventricle and epidural space"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The cerebral aqueduct (of Sylvius) runs through the midbrain and links the third and fourth ventricles.",
+        "whyCorrect": "The third and fourth ventricles are midline collections of cerebrospinal fluid connected by the cerebral aqueduct. In the midbrain the aqueduct separates the tectum (superior and inferior colliculi) from the tegmentum.",
+        "whyWrongByChoice": {
+          "A": "The subdural space is a potential space between dura and arachnoid, not part of the ventricular pathway.",
+          "B": "This connection is not the channel that runs through the midbrain.",
+          "C": "The lateral ventricles are separated by the septum pellucidum; no midbrain channel joins them.",
+          "E": "The epidural space lies between skull and dura and does not communicate with the ventricles."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "ventricles",
+        "cerebral aqueduct",
+        "midline structures"
+      ],
+      "topicId": "cerebral-hemispheres-structures-and-functions",
+      "topicName": "Cerebral Hemispheres: Structures and Functions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu11-001",
+      "stem": "A 71-year-old woman is brought to the emergency department 45 minutes after the sudden onset of left arm weakness, left facial droop, and slurred speech. Blood pressure is 168/94 mm Hg. Which of the following is the most appropriate initial imaging study?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Carotid duplex ultrasonography"
+        },
+        {
+          "label": "B",
+          "text": "Contrast-enhanced CT of the head"
+        },
+        {
+          "label": "C",
+          "text": "CT angiography of the head and neck"
+        },
+        {
+          "label": "D",
+          "text": "MRI of the brain with gadolinium"
+        },
+        {
+          "label": "E",
+          "text": "Noncontrast CT of the head"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Noncontrast head CT is the first imaging study in suspected acute stroke.",
+        "whyCorrect": "Noncontrast CT takes seconds, is available around the clock, and shows acute blood as hyperdense. It is first-line for suspected stroke because hemorrhage must be excluded before anything else is done.",
+        "whyWrongByChoice": {
+          "A": "Carotid duplex assesses extracranial stenosis and cannot exclude intracranial hemorrhage.",
+          "B": "Routine-timed contrast adds little in the acute setting and adds contrast risk.",
+          "C": "CT angiography comes next, after the first scan has excluded hemorrhage.",
+          "D": "Gadolinium MRI is slower and less available; it is the definitive study for tumors, not the first study in acute stroke."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "stroke",
+        "noncontrast CT",
+        "study selection"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu11-002",
+      "stem": "A 59-year-old man has had word-finding difficulty and right hand clumsiness for 2 hours. Head CT without contrast is normal, and CT angiography shows no occluded artery. Concern for acute cerebral ischemia persists. Which of the following studies is most sensitive for confirming the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Contrast-enhanced CT of the head"
+        },
+        {
+          "label": "B",
+          "text": "Diffusion-weighted MRI of the brain"
+        },
+        {
+          "label": "C",
+          "text": "Fluid-attenuated inversion recovery MRI"
+        },
+        {
+          "label": "D",
+          "text": "Gradient-echo MRI of the brain"
+        },
+        {
+          "label": "E",
+          "text": "T2-weighted MRI with fat suppression"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "DWI is the most sensitive imaging test for acute ischemia, positive within minutes.",
+        "whyCorrect": "DWI detects restricted diffusion of water, and an acute infarct appears as a bright focal area within minutes, long before CT changes appear. It answers ongoing concern for stroke when CT and CT angiography are both negative.",
+        "whyWrongByChoice": {
+          "A": "Contrast-enhanced CT evaluates enhancing masses and offers little in acute stroke.",
+          "C": "FLAIR is highly sensitive for white-matter disease but is not the earliest sign of acute infarction.",
+          "D": "Gradient-echo is the most sensitive sequence for blood products, not for ischemia.",
+          "E": "T2 with fat suppression makes edema stand out but is less sensitive than DWI for hyperacute ischemia."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "stroke",
+        "DWI",
+        "MRI sequences"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu11-003",
+      "stem": "A 66-year-old woman develops sudden right hemiplegia and global aphasia. Head CT without contrast obtained 50 minutes after onset shows no hemorrhage and no other abnormality. CT angiography is performed immediately. The primary purpose of this second study is to identify which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A dural venous sinus thrombosis causing edema"
+        },
+        {
+          "label": "B",
+          "text": "A large-vessel occlusion treatable by thrombectomy"
+        },
+        {
+          "label": "C",
+          "text": "A ring-enhancing mass that is mimicking a stroke"
+        },
+        {
+          "label": "D",
+          "text": "A small cortical infarct missed by the first scan"
+        },
+        {
+          "label": "E",
+          "text": "Microhemorrhages that would preclude thrombolysis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "After hemorrhage is excluded, CT angiography looks for a large-vessel occlusion that can be removed by catheter.",
+        "whyCorrect": "CT angiography follows the first scan with minimal delay whether or not ischemia is seen, because a negative noncontrast CT does not rule out ischemic stroke. It evaluates for large-vessel occlusion that can be treated with catheter-based (mechanical) thrombectomy.",
+        "whyWrongByChoice": {
+          "A": "The arterial-timed bolus in acute stroke targets arterial occlusion rather than venous disease.",
+          "C": "Ring-enhancing lesions are characterized by contrast-enhanced MRI, and this is not why the arterial study is done.",
+          "D": "The infarct itself is best shown by diffusion-weighted MRI, not by CT angiography.",
+          "E": "Microhemorrhages are found on GRE/SWI MRI, not on CT angiography."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "stroke",
+        "CT angiography",
+        "thrombectomy"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-004",
+      "stem": "A 19-year-old man is struck on the side of the head by a baseball and becomes confused and vomits 1 hour later. Head CT shows a temporal skull fracture and an underlying hyperdense, biconvex (lens-shaped) collection. Injury to which of the following vessels is the most likely source?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bridging veins"
+        },
+        {
+          "label": "B",
+          "text": "Middle cerebral artery"
+        },
+        {
+          "label": "C",
+          "text": "Middle meningeal artery"
+        },
+        {
+          "label": "D",
+          "text": "Small penetrating arteries"
+        },
+        {
+          "label": "E",
+          "text": "Superior sagittal sinus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "A lens-shaped (biconvex) collection is an epidural hematoma, usually from middle meningeal artery injury.",
+        "whyCorrect": "Epidural hematoma is bleeding between the skull and dura mater, usually from traumatic injury to the middle meningeal artery. On noncontrast CT it forms a biconvex, lens-shaped hyperdense collection.",
+        "whyWrongByChoice": {
+          "A": "Bridging vein injury causes a subdural hematoma, which is crescent-shaped.",
+          "B": "Middle cerebral artery occlusion causes ischemic stroke; it is not the source of this collection.",
+          "D": "Rupture of small vessels causes intracerebral hemorrhage within the parenchyma.",
+          "E": "The lecture attributes this collection to an arterial meningeal vessel, not a venous sinus."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "epidural hematoma",
+        "trauma",
+        "CT findings"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu11-005",
+      "stem": "An 82-year-old woman is evaluated after a fall. Head CT shows a hyperdense, crescent-shaped collection that follows the surface of the left cerebral hemisphere. The blood is located in which of the following spaces?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Between the arachnoid mater and pia mater"
+        },
+        {
+          "label": "B",
+          "text": "Between the dura mater and arachnoid mater"
+        },
+        {
+          "label": "C",
+          "text": "Between the skull and the dura mater"
+        },
+        {
+          "label": "D",
+          "text": "Within the lateral and third ventricles"
+        },
+        {
+          "label": "E",
+          "text": "Within the substance of the brain parenchyma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A crescent-shaped collection following the brain surface is a subdural hematoma, between dura and arachnoid.",
+        "whyCorrect": "Subdural hematoma is bleeding between the dura mater and arachnoid mater, usually from traumatic injury to bridging veins. It forms a crescent that follows the brain surface.",
+        "whyWrongByChoice": {
+          "A": "Blood between arachnoid and pia is subarachnoid hemorrhage, which fills cisterns and sulci.",
+          "C": "Blood between skull and dura is an epidural hematoma, which is biconvex.",
+          "D": "Blood in the ventricles would not form a crescent along the hemispheric surface.",
+          "E": "Parenchymal blood is an intracerebral hemorrhage, a collection inside the brain."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "subdural hematoma",
+        "meninges",
+        "CT findings"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-006",
+      "stem": "A 44-year-old woman has the abrupt onset of the worst headache of her life, followed by neck stiffness and photophobia. Head CT without contrast shows hyperdense material filling the basal cisterns and sulci. Which of the following is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Embolic occlusion of an artery"
+        },
+        {
+          "label": "B",
+          "text": "Injury to a meningeal artery"
+        },
+        {
+          "label": "C",
+          "text": "Rupture of a cerebral aneurysm"
+        },
+        {
+          "label": "D",
+          "text": "Rupture of a small deep vessel"
+        },
+        {
+          "label": "E",
+          "text": "Tearing of the bridging veins"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Thunderclap headache with bright blood in the cisterns and sulci is subarachnoid hemorrhage, most often from a ruptured aneurysm.",
+        "whyCorrect": "Subarachnoid hemorrhage is bleeding between the arachnoid and pia, shown on noncontrast CT as hyperdense material in the normally dark CSF spaces (basal cisterns, sulci, fissures). It is most often due to rupture of a cerebral aneurysm.",
+        "whyWrongByChoice": {
+          "A": "Arterial occlusion causes ischemic stroke, which is not hyperdense blood in the CSF spaces.",
+          "B": "Middle meningeal artery injury causes a lens-shaped epidural hematoma.",
+          "D": "Small-vessel rupture from chronic hypertension causes a collection within the parenchyma.",
+          "E": "Bridging vein tears cause a crescent-shaped subdural hematoma."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "subarachnoid hemorrhage",
+        "aneurysm",
+        "CT findings"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-007",
+      "stem": "A 29-year-old woman has had two episodes of neurologic symptoms over 1 year, each partially resolving. On one sequence of her brain MRI, the CSF in the ventricles is dark, gray matter is brighter than white matter, and several bright lesions stand out along the ventricular margins. Which of the following sequences is being viewed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diffusion-weighted imaging"
+        },
+        {
+          "label": "B",
+          "text": "Fluid-attenuated inversion recovery"
+        },
+        {
+          "label": "C",
+          "text": "Susceptibility-weighted imaging"
+        },
+        {
+          "label": "D",
+          "text": "T1-weighted, before gadolinium"
+        },
+        {
+          "label": "E",
+          "text": "T2-weighted, fat-suppressed"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "FLAIR is a T2 image with the CSF signal suppressed, so periventricular lesions stand out.",
+        "whyCorrect": "FLAIR keeps T2 contrast (gray matter brighter than white, pathology bright) but suppresses the bright CSF to dark. Periventricular and cortical lesions such as multiple sclerosis plaques therefore stand out against dark CSF.",
+        "whyWrongByChoice": {
+          "A": "DWI shows restricted diffusion, the hallmark of acute infarct, rather than this pattern.",
+          "C": "SWI shows blood products and calcium as dark blooming foci, not bright plaques.",
+          "D": "T1 also has dark CSF, but white matter is lighter than gray and lesions are not highlighted this way.",
+          "E": "Fat suppression removes the fat signal; CSF remains bright on T2."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "FLAIR",
+        "multiple sclerosis",
+        "MRI sequences"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-008",
+      "stem": "A 76-year-old man with progressive cognitive decline undergoes brain MRI. One sequence shows numerous tiny dark foci scattered through both hemispheres that look larger than on the other sequences (\"blooming\"). They are thought to be old microhemorrhages. Which of the following sequences best demonstrates this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Diffusion-weighted imaging"
+        },
+        {
+          "label": "B",
+          "text": "Fluid-attenuated inversion recovery"
+        },
+        {
+          "label": "C",
+          "text": "Susceptibility-weighted imaging"
+        },
+        {
+          "label": "D",
+          "text": "T1-weighted after gadolinium"
+        },
+        {
+          "label": "E",
+          "text": "T2-weighted with fat suppression"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "GRE/SWI are the most sensitive MRI sequences for blood products, which bloom as dark signal.",
+        "whyCorrect": "Blood products distort the local magnetic field, so they bloom as dark signal on gradient-echo and susceptibility-weighted imaging. These are the best sequences for microhemorrhages, hemorrhagic transformation, and cavernous malformations.",
+        "whyWrongByChoice": {
+          "A": "DWI detects restricted diffusion and is the most sensitive sequence for acute ischemia.",
+          "B": "FLAIR highlights periventricular and cortical lesions against dark CSF.",
+          "D": "Gadolinium enhancement marks blood-brain barrier disruption, as in tumors.",
+          "E": "Fat-suppressed T2 makes edema and fluid stand out, not blood products."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "GRE/SWI",
+        "microhemorrhage",
+        "MRI sequences"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-009",
+      "stem": "A 37-year-old man has 10 days of worsening headache, fever, and a first seizure. Contrast-enhanced MRI shows a ring-enhancing lesion in the right frontal lobe, and the center of the lesion is bright on diffusion-weighted imaging (restricted diffusion). Which of the following is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute ischemic infarct"
+        },
+        {
+          "label": "B",
+          "text": "Brain abscess"
+        },
+        {
+          "label": "C",
+          "text": "Metastatic brain tumor"
+        },
+        {
+          "label": "D",
+          "text": "Multiple sclerosis plaque"
+        },
+        {
+          "label": "E",
+          "text": "Primary brain tumor"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A ring-enhancing lesion with central restricted diffusion is the classic MRI appearance of a brain abscess.",
+        "whyCorrect": "An abscess is a walled-off infection in the parenchyma presenting with subacute headache, focal deficit, and seizure. MRI is definitive, revealing a ring-enhancing lesion with central restricted diffusion.",
+        "whyWrongByChoice": {
+          "A": "An acute infarct is bright on DWI but presents suddenly and is not a ring-enhancing mass with fever.",
+          "C": "Metastases enhance, but the central restricted diffusion and fever point to a walled-off infection.",
+          "D": "MS plaques are bright white-matter lesions on T2 and FLAIR in a relapsing course.",
+          "E": "Tumors enhance with gadolinium, but central restricted diffusion with fever is the pattern taught for abscess."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "brain abscess",
+        "CNS infection",
+        "MRI findings"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-010",
+      "stem": "A 52-year-old woman has 6 weeks of progressive morning headaches and a new-onset seizure. Head CT without contrast shows a hypodense region in the left temporal lobe with mass effect and no hemorrhage. Which of the following is the most appropriate next study to define the lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Catheter cerebral angiography"
+        },
+        {
+          "label": "B",
+          "text": "CT angiography of the head"
+        },
+        {
+          "label": "C",
+          "text": "Diffusion-weighted MRI alone"
+        },
+        {
+          "label": "D",
+          "text": "FDG-PET of the brain"
+        },
+        {
+          "label": "E",
+          "text": "MRI of the brain with gadolinium"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Contrast-enhanced MRI is the definitive imaging study for a suspected brain tumor.",
+        "whyCorrect": "Noncontrast CT is first because it is fast and screens the broad differential, showing mass effect, midline shift, or edema. Contrast-enhanced MRI is then definitive: gadolinium does not cross an intact blood-brain barrier, so it highlights tumors that disrupt it.",
+        "whyWrongByChoice": {
+          "A": "Catheter angiography is the gold standard for vascular anatomy, not for a parenchymal mass.",
+          "B": "CT angiography is used for occlusions, aneurysms, dissections, and vascular malformations.",
+          "C": "DWI is the key sequence for acute ischemia; tumor evaluation depends on gadolinium enhancement.",
+          "D": "FDG-PET can help characterize tumors but is not the definitive study."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "brain tumor",
+        "gadolinium",
+        "study selection"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu11-011",
+      "stem": "A 63-year-old man with prostate cancer has 3 days of worsening midback pain, bilateral leg weakness, urinary retention, and a sensory level at the umbilicus. Which of the following is the most appropriate imaging study?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Contrast-enhanced CT of the head"
+        },
+        {
+          "label": "B",
+          "text": "Emergent MRI of the whole spine"
+        },
+        {
+          "label": "C",
+          "text": "FDG-PET of the whole body"
+        },
+        {
+          "label": "D",
+          "text": "Noncontrast CT of the thoracic spine"
+        },
+        {
+          "label": "E",
+          "text": "Plain radiographs of the entire spine"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Suspected spinal cord compression calls for emergent MRI of the whole spine.",
+        "whyCorrect": "Compression of the cord or cauda equina is a neurosurgical emergency presenting with back pain, progressive weakness, a sensory level, and bladder or bowel dysfunction. Emergent whole-spine MRI is the first and definitive study, showing the cord, the lesion, and the level.",
+        "whyWrongByChoice": {
+          "A": "The deficits localize to the spinal cord, not the brain.",
+          "C": "PET is metabolic imaging and would delay the emergent definitive study.",
+          "D": "CT lacks the soft-tissue contrast needed to show the cord; MRI is preferred for cord compression.",
+          "E": "Radiographs do not show the cord or the compressing lesion."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "spinal cord compression",
+        "MRI",
+        "study selection"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    },
+    {
+      "id": "nu11-012",
+      "stem": "A 74-year-old hospitalized man with 2 days of vomiting and poor oral intake has a serum creatinine that has risen from 1.0 to 2.6 mg/dL. His team requests a CT with intravenous contrast for a non-urgent indication. Which of the following is the most appropriate approach?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Defer until renal function and hydration are corrected"
+        },
+        {
+          "label": "B",
+          "text": "Proceed now after premedication with a corticosteroid"
+        },
+        {
+          "label": "C",
+          "text": "Proceed now with a reduced volume of iodinated contrast"
+        },
+        {
+          "label": "D",
+          "text": "Proceed now, since one dose carries no renal risk"
+        },
+        {
+          "label": "E",
+          "text": "Proceed now, substituting gadolinium as the CT contrast"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "In acute kidney injury, non-urgent iodinated contrast studies are deferred until renal function and hydration are corrected.",
+        "whyCorrect": "Iodinated contrast is an important cause of acute kidney injury, especially with impaired renal function or perfusion; volume depletion raises the risk. Before giving it the clinician assesses renal function and hydration, and non-urgent contrast studies are deferred until both are corrected.",
+        "whyWrongByChoice": {
+          "B": "Premedication addresses allergic-type reactions, not the renal risk.",
+          "C": "A smaller dose still exposes an injured, volume-depleted kidney to a nephrotoxic agent when the study can wait.",
+          "D": "Iodinated contrast can cause renal vasoconstriction and direct tubular toxicity.",
+          "E": "Gadolinium is the MRI contrast agent and is not the CT agent; it also carries its own caution in kidney disease."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "iodinated contrast",
+        "acute kidney injury",
+        "contrast safety"
+      ],
+      "topicId": "introduction-to-neuroimaging",
+      "topicName": "Introduction to Neuroimaging",
+      "tier": "core"
+    }
+  ]
+}

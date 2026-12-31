@@ -1,0 +1,289 @@
+{
+  "categories": [
+    {
+      "id": "w1s1",
+      "name": "Session 1",
+      "topics": [
+        {
+          "id": "organizing-the-nervous-system",
+          "name": "Organizing the Nervous System",
+          "sourceFile": "Neuro Brick 1",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 4,
+          "hyCoreCount": 4
+        },
+        {
+          "id": "development-of-the-nervous-system",
+          "name": "Development of the Nervous System",
+          "sourceFile": "Neuro Brick 2",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "congenital-disorders-of-the-central-nervous-system",
+          "name": "Congenital Disorders of the Central Nervous System",
+          "sourceFile": "Neuro Brick 3",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "cerebral-palsy-cp",
+          "name": "Cerebral Palsy (CP)",
+          "sourceFile": "Neuro Brick 4",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 5,
+          "hyCoreCount": 5
+        }
+      ],
+      "week": 1,
+      "weekName": "Week 1",
+      "weekSubtitle": "Organization, Development, Neurons & Cortex"
+    },
+    {
+      "id": "w1s2",
+      "name": "Session 2",
+      "topics": [
+        {
+          "id": "nervous-tissue-histology-and-introduction-to-reactive-and-injury-patterns",
+          "name": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+          "sourceFile": "Neuro Brick 6",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 5,
+          "hyCoreCount": 5
+        },
+        {
+          "id": "myelin-and-axonal-conduction",
+          "name": "Myelin and Axonal Conduction",
+          "sourceFile": "Neuro Brick 7",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "neuronal-integration",
+          "name": "Neuronal Integration",
+          "sourceFile": "Neuro Brick 8",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "synaptic-transmission",
+          "name": "Synaptic Transmission",
+          "sourceFile": "Neuro Brick 9",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 5
+        }
+      ],
+      "week": 1,
+      "weekName": "Week 1",
+      "weekSubtitle": "Organization, Development, Neurons & Cortex"
+    },
+    {
+      "id": "w1s3",
+      "name": "Session 3",
+      "topics": [
+        {
+          "id": "cerebral-hemispheres-structures-and-functions",
+          "name": "Cerebral Hemispheres: Structures and Functions",
+          "sourceFile": "Neuro Brick 10",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "introduction-to-neuroimaging",
+          "name": "Introduction to Neuroimaging",
+          "sourceFile": "Neuro Brick 11",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 5,
+          "hyCoreCount": 4
+        }
+      ],
+      "week": 1,
+      "weekName": "Week 1",
+      "weekSubtitle": "Organization, Development, Neurons & Cortex"
+    },
+    {
+      "id": "w2s1",
+      "name": "Session 1",
+      "topics": [
+        {
+          "id": "ascending-somatosensory-pathways",
+          "name": "Ascending Somatosensory Pathways",
+          "sourceFile": "Neuro Brick 12",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 4,
+          "hyCoreCount": 4
+        },
+        {
+          "id": "descending-motor-pathways",
+          "name": "Descending Motor Pathways",
+          "sourceFile": "Neuro Brick 13",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 5
+        },
+        {
+          "id": "signs-of-upper-and-lower-motor-neuron-lesions",
+          "name": "Signs of Upper and Lower Motor Neuron Lesions",
+          "sourceFile": "Neuro Brick 14",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "spinal-reflexes",
+          "name": "Spinal Reflexes",
+          "sourceFile": "Neuro Brick 15",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "cerebrospinal-blood-supply",
+          "name": "Cerebrospinal Blood Supply",
+          "sourceFile": "Neuro Brick 16",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        }
+      ],
+      "week": 2,
+      "weekName": "Week 2",
+      "weekSubtitle": "Spinal Cord Pathways, Pain, Autonomics & Nerve Drugs"
+    },
+    {
+      "id": "w2s2",
+      "name": "Session 2",
+      "topics": [
+        {
+          "id": "functional-organization-of-the-autonomic-nervous-system",
+          "name": "Functional Organization of the Autonomic Nervous System",
+          "sourceFile": "Neuro Brick 17",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 5
+        },
+        {
+          "id": "somatosensory-encoding-and-perception",
+          "name": "Somatosensory Encoding and Perception",
+          "sourceFile": "Neuro Brick 18",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 5
+        },
+        {
+          "id": "nociception-and-ascending-pain-transmission",
+          "name": "Nociception and Ascending Pain Transmission",
+          "sourceFile": "Neuro Brick 19",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 4
+        },
+        {
+          "id": "pain-modulation-and-altered-pain-processing",
+          "name": "Pain Modulation and Altered Pain Processing",
+          "sourceFile": "Neuro Brick 20",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        }
+      ],
+      "week": 2,
+      "weekName": "Week 2",
+      "weekSubtitle": "Spinal Cord Pathways, Pain, Autonomics & Nerve Drugs"
+    },
+    {
+      "id": "w2s3",
+      "name": "Session 3",
+      "topics": [
+        {
+          "id": "peripheral-neuropathy",
+          "name": "Peripheral Neuropathy",
+          "sourceFile": "Neuro Brick 21",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "ssri-snri-medications",
+          "name": "SSRI & SNRI Medications",
+          "sourceFile": "Neuro Brick 22",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
+          "id": "local-anesthetics",
+          "name": "Local Anesthetics",
+          "sourceFile": "Neuro Brick 23",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 5
+        },
+        {
+          "id": "spinal-cord-lesions",
+          "name": "Spinal Cord Lesions",
+          "sourceFile": "Neuro Brick 25",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        }
+      ],
+      "week": 2,
+      "weekName": "Week 2",
+      "weekSubtitle": "Spinal Cord Pathways, Pain, Autonomics & Nerve Drugs"
+    }
+  ],
+  "totalQuestions": 828
+}

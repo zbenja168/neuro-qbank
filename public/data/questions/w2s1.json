@@ -1,0 +1,2848 @@
+{
+  "categoryId": "w2s1",
+  "categoryName": "Session 1",
+  "questions": [
+    {
+      "id": "nu12-001",
+      "stem": "A 34-year-old woman is brought to the emergency department after a knife wound to the back. Examination shows loss of pinprick and cold sensation in the left leg and loss of vibration and joint position sense in the right leg. Which of the following is the most likely site of the lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Central region of the cervical cord"
+        },
+        {
+          "label": "B",
+          "text": "Left half of the thoracic spinal cord"
+        },
+        {
+          "label": "C",
+          "text": "Left ventral posterior lateral nucleus"
+        },
+        {
+          "label": "D",
+          "text": "Right half of the thoracic spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "Right lateral part of the medulla"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A lesion of one half of the cord gives ipsilateral dorsal column loss and contralateral pain and temperature loss.",
+        "whyCorrect": "Dorsal column fibers ascend ipsilaterally and do not cross until the medulla, so damage to the right dorsal column causes right-sided loss of vibration and proprioception. Second-order anterolateral fibers cross in the anterior white commissure and ascend contralaterally, so damage to the right anterolateral tract causes left-sided loss of pain and temperature.",
+        "whyWrongByChoice": {
+          "A": "A central cord cavity interrupts crossing pain fibers on both sides, giving bilateral cape-like pain and temperature loss with spared vibration.",
+          "B": "A left-sided cord lesion would cause left-sided vibration loss and right-sided pain and temperature loss, the mirror image of this patient.",
+          "C": "A thalamic lesion removes all modalities on the opposite side of the body rather than splitting them between the two legs.",
+          "E": "A lateral medullary lesion damages the anterolateral pathway but spares vibration and proprioception, which travel medially at that level."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lesion localization",
+        "hemicord",
+        "decussation"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu12-002",
+      "stem": "A 58-year-old man with untreated syphilis acquired 15 years ago has an ataxic gait. Examination shows diminished vibration and joint position sense in both feet and absent ankle-jerk reflexes. Degeneration of which of the following structures best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior white commissure"
+        },
+        {
+          "label": "B",
+          "text": "Corticospinal tracts"
+        },
+        {
+          "label": "C",
+          "text": "Dorsal columns"
+        },
+        {
+          "label": "D",
+          "text": "Spinocerebellar tracts"
+        },
+        {
+          "label": "E",
+          "text": "Spinothalamic tracts"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Tabes dorsalis is late-syphilis degeneration of the dorsal columns.",
+        "whyCorrect": "Tabes dorsalis is a complication of late-stage syphilis in which the dorsal columns gradually degenerate. The result is diminished tactile, vibratory and joint sensation (especially in the legs and feet), an ataxic (tabetic) gait, loss of coordination and a positive Romberg test.",
+        "whyWrongByChoice": {
+          "A": "Damage here interrupts crossing pain and temperature fibers, as in syringomyelia, and does not impair vibration or joint position sense.",
+          "B": "These control voluntary movement of the limbs; they are not the site of degeneration in tabes dorsalis.",
+          "D": "These carry information about muscle length and tension; tabes dorsalis is degeneration of a different, conscious proprioceptive pathway.",
+          "E": "These carry pain, temperature and itch; their loss would not cause the proprioceptive ataxia seen here."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "tabes dorsalis",
+        "dorsal columns",
+        "syphilis"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu12-003",
+      "stem": "A 31-year-old woman has lost pain and temperature sensation over both shoulders and the upper back. Vibration, pressure and fine touch are intact throughout. MRI shows a fluid-filled cavity in the center of the cervical cord. Compression of which of the following structures explains her sensory loss?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior white commissure"
+        },
+        {
+          "label": "B",
+          "text": "Cervical dorsal root ganglia"
+        },
+        {
+          "label": "C",
+          "text": "Lateral fasciculus cuneatus"
+        },
+        {
+          "label": "D",
+          "text": "Medial fasciculus gracilis"
+        },
+        {
+          "label": "E",
+          "text": "Nucleus cuneatus of medulla"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A syrinx compresses the anterior white commissure, causing cape-like bilateral loss of pain and temperature.",
+        "whyCorrect": "In syringomyelia a growing central cyst compresses the anterior white commissure, where second-order fibers of the anterolateral pathway cross. This produces loss of pain and temperature in a cape-like distribution over the shoulders and back, while the dorsal columns are usually spared, so vibration, pressure and fine touch remain intact.",
+        "whyWrongByChoice": {
+          "B": "Loss of first-order cell bodies would affect every modality in the involved segments, not pain and temperature alone.",
+          "C": "This lateral part of the dorsal column carries upper-limb fine touch, vibration and proprioception, all of which are intact.",
+          "D": "This medial part of the dorsal column carries lower-limb fine touch, vibration and proprioception, which are spared.",
+          "E": "This second-order dorsal column nucleus lies in the medulla, not in the cervical cord, and serves vibration and fine touch."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "syringomyelia",
+        "anterolateral pathway",
+        "sensory dissociation"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu12-004",
+      "stem": "A 63-year-old woman develops loss of vibration sense, joint position sense and fine touch in both legs. Pinprick and temperature sensation are normal. MRI shows an infarct limited to the dorsal part of the lumbosacral cord. Occlusion of which of the following vessels is the most likely cause?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Anterior spinal artery"
+        },
+        {
+          "label": "C",
+          "text": "Middle cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Posterior cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Posterior spinal artery"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The posterior spinal arteries supply the dorsal columns, so their occlusion mimics dorsal column disease.",
+        "whyCorrect": "The paired posterior spinal arteries supply the dorsal columns and the entry point of the dorsal roots. Occlusion at lumbar and sacral levels can therefore impair touch, vibration and conscious proprioception from the lower limbs while sparing pain and temperature.",
+        "whyWrongByChoice": {
+          "A": "This vessel supplies regions of the cerebral cortex, not the spinal cord.",
+          "B": "Its territory includes the anterolateral pathway, so occlusion would impair pain and temperature and cause hyperreflexia.",
+          "C": "This is a cerebral vessel; it does not supply the dorsal part of the cord.",
+          "D": "This vessel supplies regions of the cerebral cortex, not the spinal cord."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "spinal cord blood supply",
+        "posterior spinal artery",
+        "dorsal columns"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu12-005",
+      "stem": "A 70-year-old man has a sudden change in sensation in both legs with brisk knee and ankle reflexes. Imaging shows an infarct in the territory of the single artery that runs in the anterior median fissure of the cord. Which of the following is most likely on sensory examination of the legs?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lost fine touch with preserved itch sensation"
+        },
+        {
+          "label": "B",
+          "text": "Lost joint position sense with intact cold"
+        },
+        {
+          "label": "C",
+          "text": "Lost pinprick with preserved vibration sense"
+        },
+        {
+          "label": "D",
+          "text": "Lost two-point discrimination with areflexia"
+        },
+        {
+          "label": "E",
+          "text": "Lost vibration sense with preserved pinprick"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Anterior spinal artery occlusion damages the anterolateral pathway and spares the dorsal columns.",
+        "whyCorrect": "The single anterior spinal artery supplies the majority of the cord, including the anterolateral (pain and temperature) pathway, and its occlusion leads to hyperreflexia. The dorsal columns lie in the posterior spinal artery territory, so vibration and proprioception are preserved.",
+        "whyWrongByChoice": {
+          "A": "Fine touch is a dorsal column modality, while itch travels with pain in the damaged anterolateral pathway.",
+          "B": "Joint position sense travels in the dorsal columns, which are supplied by the posterior spinal arteries.",
+          "D": "Two-point discrimination is a dorsal column function, and areflexia fits posterior spinal artery occlusion.",
+          "E": "This is the pattern of posterior spinal artery or dorsal column damage, not of the anterior vessel."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "spinal cord blood supply",
+        "anterior spinal artery",
+        "sensory dissociation"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-006",
+      "stem": "A vibrating tuning fork is applied to the great toe of a healthy 24-year-old volunteer, who reports feeling it clearly. The second-order neuron carrying this signal has its cell body in which of the following locations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal horn of the lumbar cord"
+        },
+        {
+          "label": "B",
+          "text": "Lumbar dorsal root ganglion"
+        },
+        {
+          "label": "C",
+          "text": "Nucleus cuneatus of the medulla"
+        },
+        {
+          "label": "D",
+          "text": "Nucleus gracilis of the medulla"
+        },
+        {
+          "label": "E",
+          "text": "Ventral posterior lateral nucleus"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Lower-limb vibration synapses on second-order neurons in the nucleus gracilis of the caudal medulla.",
+        "whyCorrect": "First-order dorsal column fibers from the lower limb (below T6) ascend ipsilaterally in the fasciculus gracilis and synapse on second-order neurons in the nucleus gracilis in the caudal medulla. The second-order axon then crosses and ascends in the medial lemniscus.",
+        "whyWrongByChoice": {
+          "A": "The dorsal horn holds second-order neurons of the anterolateral pathway for pain, temperature and itch.",
+          "B": "The dorsal root ganglion contains the first-order cell body.",
+          "C": "This nucleus receives dorsal column fibers from the upper limb (T6 and above), not from the toe.",
+          "E": "This thalamic nucleus contains the third-order neuron."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "DCML",
+        "second-order neuron",
+        "cell body location"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-007",
+      "stem": "A 66-year-old woman has a small infarct confined to the right medial lemniscus in the brainstem. Which of the following deficits is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Loss of cold sensation in the left limbs"
+        },
+        {
+          "label": "B",
+          "text": "Loss of pinprick sense in the left limbs"
+        },
+        {
+          "label": "C",
+          "text": "Loss of pinprick sense in the right limbs"
+        },
+        {
+          "label": "D",
+          "text": "Loss of vibration sense in the left limbs"
+        },
+        {
+          "label": "E",
+          "text": "Loss of vibration sense in the right limbs"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The medial lemniscus carries already-crossed dorsal column fibers, so its lesion gives contralateral vibration loss.",
+        "whyCorrect": "Second-order dorsal column axons cross in the medulla and then ascend contralaterally in the medial lemniscus. Damage above the crossing point therefore causes loss of vibration, proprioception and two-point discrimination on the side opposite the lesion.",
+        "whyWrongByChoice": {
+          "A": "Temperature travels with pain in the anterolateral pathway, not in the medial lemniscus.",
+          "B": "Pain travels in the anterolateral pathway, which is separate from the medial lemniscus in the lower brainstem.",
+          "C": "Pain fibers have already crossed in the cord and do not run in the medial lemniscus.",
+          "E": "Ipsilateral loss occurs only with damage below the decussation, for example in the dorsal column of the cord."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "DCML",
+        "medial lemniscus",
+        "decussation"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-008",
+      "stem": "A 72-year-old man has an infarct involving the left side of the rostral pons. Which of the following patterns of somatosensory loss in the body is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral cape-like loss of pain sensation"
+        },
+        {
+          "label": "B",
+          "text": "Left-sided loss of all modalities"
+        },
+        {
+          "label": "C",
+          "text": "Right-sided loss of all modalities"
+        },
+        {
+          "label": "D",
+          "text": "Right-sided pain loss with intact vibration sense"
+        },
+        {
+          "label": "E",
+          "text": "Right-sided pain loss with left-sided vibration loss"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "From the mid-pons upward the two pathways ascend together, so one lesion causes contralateral hemianesthesia.",
+        "whyCorrect": "The medial lemniscus and anterolateral pathway ascend together in the mid-pons and at all higher levels. A lesion there, such as a stroke, produces contralateral hemianesthesia (loss of all sensory modalities) rather than a sensory dissociation.",
+        "whyWrongByChoice": {
+          "A": "This follows a central cord lesion damaging the anterior white commissure, as in syringomyelia.",
+          "B": "Both pathways have crossed below this level, so the deficit is contralateral to the lesion.",
+          "D": "Sensory dissociation occurs with lower brainstem or cord lesions, where the two pathways are apart.",
+          "E": "This crossed pattern is produced by a lesion of half the spinal cord, where only one pathway has crossed."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "hemianesthesia",
+        "lesion localization",
+        "brainstem"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-009",
+      "stem": "A 60-year-old man has an infarct of the right lateral medulla. On the left side of his body he cannot feel pinprick or cold, yet vibration and joint position sense are normal in all four limbs. Which of the following best explains the preserved modalities?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Their pathway bypasses the thalamus entirely"
+        },
+        {
+          "label": "B",
+          "text": "Their pathway crosses within the spinal cord"
+        },
+        {
+          "label": "C",
+          "text": "Their pathway ends in the insular cortex"
+        },
+        {
+          "label": "D",
+          "text": "Their pathway lies medially at this level"
+        },
+        {
+          "label": "E",
+          "text": "Their pathway uses unmyelinated C fibers"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "In the lower brainstem the dorsal column-medial lemniscus pathway is medial and the anterolateral pathway is lateral.",
+        "whyCorrect": "In the spinal cord and lower brainstem the dorsal column-medial lemniscus pathway is located medially while the anterolateral pathway is lateral. Lateral medullary lesions such as Wallenberg syndrome therefore remove pain and temperature while sparing fine touch, vibration and conscious proprioception.",
+        "whyWrongByChoice": {
+          "A": "Both pathways synapse in the ventral posterior lateral nucleus of the thalamus.",
+          "B": "It is the pain and temperature pathway that crosses in the cord; the spared pathway crosses in the medulla.",
+          "C": "Insular and cingulate projections belong to the pain pathway and its emotional component.",
+          "E": "The spared modalities use large-diameter myelinated fibers; C fibers carry pain."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Wallenberg syndrome",
+        "sensory dissociation",
+        "medulla"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-010",
+      "stem": "A 22-year-old woman steps on a tack and feels immediate pain in her foot. Which of the following best describes the peripheral nerve fibers that carry this signal toward the spinal cord?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Large diameter, absent myelin sheath"
+        },
+        {
+          "label": "B",
+          "text": "Large diameter, thick myelin sheath"
+        },
+        {
+          "label": "C",
+          "text": "Large diameter, thin myelin sheath"
+        },
+        {
+          "label": "D",
+          "text": "Small diameter, thick myelin sheath"
+        },
+        {
+          "label": "E",
+          "text": "Small diameter, thin or absent myelin"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Pain travels in small-diameter, lightly myelinated A-delta and unmyelinated C fibers.",
+        "whyCorrect": "Pain signals reach the central nervous system along small-diameter, lightly myelinated (A-delta) and unmyelinated (C) fibers that end on second-order neurons in the dorsal horn. The dorsal column pathway instead uses large-diameter, myelinated axons.",
+        "whyWrongByChoice": {
+          "A": "Pain fibers are small in diameter, not large.",
+          "B": "This describes the fibers of the dorsal column pathway for fine touch, vibration and proprioception.",
+          "C": "Pain fibers are small in diameter; large fibers serve the dorsal column modalities.",
+          "D": "Pain fibers are only lightly myelinated (A-delta) or unmyelinated (C)."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "nerve fiber types",
+        "anterolateral pathway",
+        "pain"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-011",
+      "stem": "A 45-year-old man has a tumor destroying the left anterolateral white matter of the spinal cord at T6. He cannot feel pinprick on the right leg. The interrupted axons arise from cell bodies in which of the following locations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left dorsal horn"
+        },
+        {
+          "label": "B",
+          "text": "Left dorsal root ganglion"
+        },
+        {
+          "label": "C",
+          "text": "Right dorsal horn"
+        },
+        {
+          "label": "D",
+          "text": "Right dorsal root ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Right nucleus gracilis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Spinothalamic axons belong to second-order neurons whose cell bodies lie in the dorsal horn of the opposite side.",
+        "whyCorrect": "First-order pain fibers from the right leg synapse on second-order neurons in the right dorsal horn. Those axons decussate in the anterior white commissure and ascend in the left anterior and lateral spinothalamic tracts, which is where the tumor cut them.",
+        "whyWrongByChoice": {
+          "A": "Neurons of the left dorsal horn send axons across to the right anterolateral tract, which is intact.",
+          "B": "These first-order neurons serve the left leg and end in the left dorsal horn.",
+          "D": "These first-order neurons end in the dorsal horn; their axons do not ascend in the anterolateral white matter.",
+          "E": "This is a second-order dorsal column nucleus in the medulla for vibration and fine touch."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "anterolateral pathway",
+        "cell body location",
+        "lesion localization"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu12-012",
+      "stem": "A 52-year-old woman has a mass compressing the right dorsal column at T10 and has lost vibration sense in the right foot. The compressed axons belong to neurons whose cell bodies lie in which of the following locations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left dorsal horn"
+        },
+        {
+          "label": "B",
+          "text": "Left dorsal root ganglia"
+        },
+        {
+          "label": "C",
+          "text": "Right dorsal horn"
+        },
+        {
+          "label": "D",
+          "text": "Right dorsal root ganglia"
+        },
+        {
+          "label": "E",
+          "text": "Right nucleus gracilis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Dorsal column axons are the central processes of first-order neurons in the ipsilateral dorsal root ganglia.",
+        "whyCorrect": "In the dorsal column pathway the first-order neuron's cell body is in the dorsal root ganglion, and its central axon enters the cord and ascends ipsilaterally in the dorsal column without synapsing until the nucleus gracilis or cuneatus in the medulla.",
+        "whyWrongByChoice": {
+          "A": "Dorsal horn neurons send axons into the anterolateral tract, not the dorsal column.",
+          "B": "Dorsal column fibers ascend on the same side they enter, so these serve the left foot.",
+          "C": "The dorsal horn holds second-order neurons for pain, temperature and itch.",
+          "E": "This nucleus is where the compressed axons end; its own axons cross in the medulla."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "DCML",
+        "first-order neuron",
+        "cell body location"
+      ],
+      "topicId": "ascending-somatosensory-pathways",
+      "topicName": "Ascending Somatosensory Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-001",
+      "stem": "A neuropathology specimen shows selective loss of the neurons whose axons leave the spinal cord in the spinal nerves and directly innervate skeletal muscle. The cell bodies of these neurons lie in which region of the spinal cord?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dorsal horn"
+        },
+        {
+          "label": "B",
+          "text": "Intermediolateral cell column"
+        },
+        {
+          "label": "C",
+          "text": "Lateral funiculus"
+        },
+        {
+          "label": "D",
+          "text": "Spinal ganglion"
+        },
+        {
+          "label": "E",
+          "text": "Ventral horn"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Lower motor neuron cell bodies sit in the ventral (anterior) horn of the spinal cord or in brainstem cranial nerve nuclei.",
+        "whyCorrect": "Lower motor neurons carry information from the CNS to skeletal muscle. Their cell bodies originate in the ventral (anterior) horn of the spinal cord, or in cranial nerve motor nuclei of the brainstem, and their axons leave through the spinal nerve.",
+        "whyWrongByChoice": {
+          "A": "The dorsal horn is where sensory neurons enter the cord, not where motor neuron cell bodies sit.",
+          "B": "This column holds sympathetic nuclei, not neurons to skeletal muscle.",
+          "C": "This is white matter carrying tracts such as the lateral corticospinal tract; it has no motor neuron cell bodies.",
+          "D": "The spinal ganglion holds the cell bodies of peripheral sensory neurons."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "lower motor neuron",
+        "ventral horn",
+        "LO1"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu13-002",
+      "stem": "A 47-year-old man has 3 months of progressive weakness of the right hand. Examination shows wasting of the intrinsic hand muscles, visible muscle twitches at rest, decreased tone, and an absent right triceps reflex. Sensation is intact. The lesion most likely involves which structure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left internal capsule"
+        },
+        {
+          "label": "B",
+          "text": "Left medullary pyramid"
+        },
+        {
+          "label": "C",
+          "text": "Left precentral gyrus"
+        },
+        {
+          "label": "D",
+          "text": "Right anterior horn cells"
+        },
+        {
+          "label": "E",
+          "text": "Right lateral corticospinal tract"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Weakness with hyporeflexia, fasciculations, flaccidity and atrophy is a lower motor neuron pattern on the side of the lesion.",
+        "whyCorrect": "Lower motor neuron signs are weakness, hyporeflexia, fasciculations and flaccid paralysis, with neurogenic atrophy developing over time. Because lower motor neurons do not decussate, the signs are on the same side as the lesion, here the right anterior horn.",
+        "whyWrongByChoice": {
+          "A": "Capsular lesions interrupt corticospinal axons and produce upper motor neuron signs.",
+          "B": "A lesion above the decussation produces contralateral upper motor neuron signs.",
+          "C": "A cortical lesion damages upper motor neurons and gives contralateral spasticity and hyperreflexia, not flaccidity and fasciculations.",
+          "E": "A tract lesion below the decussation is ipsilateral but gives spasticity, hyperreflexia and clonus."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "LMN signs",
+        "anterior horn",
+        "LO4"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu13-003",
+      "stem": "A 68-year-old man suddenly cannot lift his left leg. Examination shows increased tone, a brisk left patellar reflex, ankle clonus, and an upgoing left great toe. Strength in the face and both arms is normal. Occlusion of which artery best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Left middle cerebral artery"
+        },
+        {
+          "label": "C",
+          "text": "Right anterior cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Right middle cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Right posterior cerebral artery"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Anterior cerebral artery infarcts give contralateral upper motor neuron signs in the lower extremity.",
+        "whyCorrect": "The primary motor cortex is somatotopically organized, so an anterior cerebral artery infarct produces upper motor neuron signs in the contralateral leg. Spasticity, hyperreflexia, clonus and a Babinski sign in the left leg point to the right hemisphere.",
+        "whyWrongByChoice": {
+          "A": "This would affect the right leg, because lesions above the medulla give contralateral signs.",
+          "B": "This would cause right arm and face findings, not isolated left leg weakness.",
+          "D": "Middle cerebral infarcts mainly affect the contralateral arm, hand and head, which are spared here.",
+          "E": "The lecture links leg motor cortex to the anterior cerebral artery, not the posterior cerebral artery."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ACA",
+        "somatotopy",
+        "UMN signs",
+        "LO4"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-004",
+      "stem": "A 31-year-old woman has a small lesion confined to the right lateral funiculus of the spinal cord at T8. Which examination finding is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Flaccidity and areflexia of the left leg"
+        },
+        {
+          "label": "B",
+          "text": "Flaccidity and areflexia of the right leg"
+        },
+        {
+          "label": "C",
+          "text": "Spasticity and hyperreflexia of both arms"
+        },
+        {
+          "label": "D",
+          "text": "Spasticity and hyperreflexia of the left leg"
+        },
+        {
+          "label": "E",
+          "text": "Spasticity and hyperreflexia of the right leg"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Upper motor neuron lesions caudal to the pyramidal decussation cause signs on the same side as the lesion.",
+        "whyCorrect": "The lateral corticospinal tract descends in the cord after about 90% of fibers decussate at the caudal medulla. A lesion below that crossing therefore produces upper motor neuron signs (spasticity, hyperreflexia) ipsilaterally, below the level of the lesion.",
+        "whyWrongByChoice": {
+          "A": "This is a lower motor neuron pattern on the wrong side.",
+          "B": "Flaccidity and areflexia are lower motor neuron signs; a tract lesion damages upper motor neuron axons.",
+          "C": "Arm motor neurons lie in the cervical cord, above a T8 lesion.",
+          "D": "The lateral corticospinal tract has already crossed in the medulla, so a cord lesion gives same-side signs."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lateral corticospinal tract",
+        "lesion side",
+        "LO3",
+        "LO4"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu13-005",
+      "stem": "A 72-year-old woman with hypertension has sudden weakness of the right arm and leg with increased tone and brisk reflexes. Facial movement and sensation are normal. MRI shows a small infarct in the structure that corticospinal axons enter directly after passing through the corona radiata. Which structure is infarcted?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior limb of the internal capsule"
+        },
+        {
+          "label": "B",
+          "text": "Basilar part of the pons (basis pons)"
+        },
+        {
+          "label": "C",
+          "text": "Genu of the internal capsule"
+        },
+        {
+          "label": "D",
+          "text": "Posterior limb of the internal capsule"
+        },
+        {
+          "label": "E",
+          "text": "Pyramid of the rostral medulla"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Corticospinal axons run from cortex through the corona radiata into the posterior limb of the internal capsule.",
+        "whyCorrect": "From the cortex, corticospinal axons pass through the corona radiata, into the posterior limb of the internal capsule, then descend through the midbrain, basis pons and medullary pyramids. A lesion here is above the decussation, so the signs are contralateral.",
+        "whyWrongByChoice": {
+          "A": "The lecture places corticospinal fibers in the posterior limb, not the anterior limb.",
+          "B": "Corticospinal fibers reach the basis pons only after the internal capsule and midbrain.",
+          "C": "The genu carries corticobulbar fibers to cranial nerve nuclei; the face is normal here.",
+          "E": "The pyramids come later in the descent, just before the decussation."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "internal capsule",
+        "corticospinal pathway",
+        "LO3"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-006",
+      "stem": "A 66-year-old man suddenly develops drooping of the right corner of his mouth. He cannot smile on the right, but he wrinkles his forehead and closes both eyes tightly and symmetrically. Which structure is most likely damaged?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left corticobulbar fibers"
+        },
+        {
+          "label": "B",
+          "text": "Left facial nerve"
+        },
+        {
+          "label": "C",
+          "text": "Right corticobulbar fibers"
+        },
+        {
+          "label": "D",
+          "text": "Right facial motor nucleus"
+        },
+        {
+          "label": "E",
+          "text": "Right facial nerve"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "An upper motor neuron facial lesion weakens only the contralateral lower face; the forehead is spared.",
+        "whyCorrect": "Lower motor neurons for the lower face receive input only from the contralateral motor cortex, while those for the upper face receive input from both sides. Right lower facial weakness with a preserved forehead therefore localizes to upper motor neurons on the left.",
+        "whyWrongByChoice": {
+          "B": "A facial nerve lesion is a lower motor neuron lesion and would paralyze the upper and lower left face.",
+          "C": "These would weaken the left lower face, since lower-face neurons receive contralateral cortical input.",
+          "D": "Damage to the nucleus destroys lower motor neurons and would not spare the forehead.",
+          "E": "This would paralyze the whole right half of the face, including the forehead."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "corticobulbar tract",
+        "facial nerve",
+        "UMN vs LMN"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu13-007",
+      "stem": "A 58-year-old woman has 8 months of progressive weakness. Examination shows atrophy and fasciculations of both hands together with spasticity, hyperreflexia, and Babinski signs in the legs. Sensation is normal throughout. Degeneration of which structures best explains this combination?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior horn cells and spinal ganglion cell bodies"
+        },
+        {
+          "label": "B",
+          "text": "Corticobulbar tracts and dorsal horns of the cord"
+        },
+        {
+          "label": "C",
+          "text": "Lateral corticospinal tracts and anterior horn cells"
+        },
+        {
+          "label": "D",
+          "text": "Lateral corticospinal tracts and dorsal column fibers"
+        },
+        {
+          "label": "E",
+          "text": "Lateral vestibulospinal tracts and anterior horn cells"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Amyotrophic lateral sclerosis affects both the lateral corticospinal tract and anterior horn cells, mixing UMN and LMN signs.",
+        "whyCorrect": "ALS (Lou Gehrig disease) is a progressive neurodegenerative disorder of the lateral corticospinal tract (upper motor neurons) and the anterior horn cells (lower motor neuron cell bodies). Patients therefore show combinations of upper and lower motor neuron signs without sensory loss.",
+        "whyWrongByChoice": {
+          "A": "Spinal ganglia hold sensory neurons, and this pair would not explain spasticity or Babinski signs.",
+          "B": "Corticobulbar fibers end on cranial nerve nuclei and dorsal horns are sensory; neither explains the limb findings.",
+          "D": "Dorsal columns carry sensation, which is normal, and this pair would not explain atrophy and fasciculations.",
+          "E": "The upper motor neuron component of this disease is the lateral corticospinal tract."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ALS",
+        "UMN vs LMN",
+        "LO4"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu13-008",
+      "stem": "The lateral group of descending motor pathways mainly controls fine, discriminative movements of the distal limbs. Which tract belongs to this group together with the lateral corticospinal tract?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior corticospinal tract"
+        },
+        {
+          "label": "B",
+          "text": "Reticulospinal tract"
+        },
+        {
+          "label": "C",
+          "text": "Rubrospinal tract"
+        },
+        {
+          "label": "D",
+          "text": "Tectospinal tract"
+        },
+        {
+          "label": "E",
+          "text": "Vestibulospinal tract"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The lateral motor system is the lateral corticospinal and rubrospinal tracts.",
+        "whyCorrect": "The lateral group consists of the lateral corticospinal and rubrospinal tracts, which mainly control fine movements of the distal limbs. The medial group is the anterior corticospinal, vestibulospinal, reticulospinal and tectospinal tracts.",
+        "whyWrongByChoice": {
+          "A": "The anterior corticospinal tract is the corticospinal member of the medial group.",
+          "B": "The reticulospinal tract is a medial-group tract.",
+          "D": "The tectospinal tract is in the medial group, concerned with posture and equilibrium.",
+          "E": "The vestibulospinal tracts belong to the medial group and serve posture and balance."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "lateral motor system",
+        "rubrospinal",
+        "LO2"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-009",
+      "stem": "A 60-year-old man has an incidental small lesion on MRI limited to the left anterior funiculus, involving the corticospinal fibers that did not cross in the medulla. His motor examination is essentially normal. Which property of these fibers best explains the lack of deficits?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "They branch to synapse bilaterally in the cord"
+        },
+        {
+          "label": "B",
+          "text": "They cross again to rejoin the lateral tract"
+        },
+        {
+          "label": "C",
+          "text": "They end only on gamma motor neurons of the cord"
+        },
+        {
+          "label": "D",
+          "text": "They supply only distal muscles of the hand"
+        },
+        {
+          "label": "E",
+          "text": "They terminate entirely within the brainstem"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The anterior corticospinal tract projects bilaterally, so a one-sided lesion is masked by the intact opposite tract.",
+        "whyCorrect": "The roughly 10% of corticospinal fibers that stay uncrossed descend ipsilaterally as the anterior corticospinal tract and branch to synapse bilaterally on medial ventral horn neurons for axial muscles. Because of this bilateral representation, the intact contralateral pathway masks a unilateral lesion.",
+        "whyWrongByChoice": {
+          "B": "These fibers do not rejoin the lateral tract; they remain in the medial motor system.",
+          "C": "Nothing in the pathway restricts them to gamma motor neurons.",
+          "D": "They drive neurons for proximal and axial muscles; distal muscles belong to the lateral tract.",
+          "E": "They continue into the spinal cord as the anterior corticospinal tract."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "anterior corticospinal tract",
+        "medial motor system",
+        "LO2",
+        "LO3"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-010",
+      "stem": "An experimental agent selectively silences the lower motor neurons that adjust the stretch sensitivity of muscle spindles, while force-generating motor units are unaffected. Which structures have lost their motor innervation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cranial nerve motor nuclei"
+        },
+        {
+          "label": "B",
+          "text": "Extrafusal muscle fibers"
+        },
+        {
+          "label": "C",
+          "text": "Intrafusal muscle fibers"
+        },
+        {
+          "label": "D",
+          "text": "Pyramidal cells of cortex"
+        },
+        {
+          "label": "E",
+          "text": "Spinal cord interneurons"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Gamma motor neurons innervate intrafusal fibers of muscle spindles and set their sensitivity to stretch.",
+        "whyCorrect": "Gamma motor neurons innervate the intrafusal fibers found in muscle spindles, where they regulate sensitivity to stretch and contribute to fine motor control and muscle tone. Alpha motor neurons supply the force-generating extrafusal fibers.",
+        "whyWrongByChoice": {
+          "A": "These are targets of corticobulbar upper motor neurons, not of spindle-regulating neurons.",
+          "B": "Extrafusal fibers are the force-generating fibers supplied by alpha motor neurons, which are unaffected.",
+          "D": "Pyramidal cells are upper motor neuron cell bodies, not targets of lower motor neurons.",
+          "E": "Interneurons can relay corticospinal input but are not what these motor neurons innervate."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "gamma motor neuron",
+        "muscle spindle",
+        "LO1"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-011",
+      "stem": "A 54-year-old man has a small infarct destroying the right lateral vestibular nucleus. Loss of the descending tract that arises from this nucleus would most directly reduce activation of which muscles?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral muscles of the lower face"
+        },
+        {
+          "label": "B",
+          "text": "Left limb and trunk extensors"
+        },
+        {
+          "label": "C",
+          "text": "Left limb and trunk flexors"
+        },
+        {
+          "label": "D",
+          "text": "Right limb and trunk extensors"
+        },
+        {
+          "label": "E",
+          "text": "Right limb and trunk flexors"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The lateral vestibulospinal tract maintains posture and balance by activating ipsilateral limb and trunk extensors.",
+        "whyCorrect": "The lateral vestibulospinal tract originates in the lateral vestibular nucleus and descends in the cord. It helps maintain posture and balance by activating ipsilateral limb and trunk extensor muscles.",
+        "whyWrongByChoice": {
+          "A": "Facial muscles are driven by the corticobulbar tract through the facial nucleus.",
+          "B": "The tract acts on ipsilateral extensors, not contralateral ones.",
+          "C": "Wrong side and wrong muscle group.",
+          "E": "The tract supports posture by activating extensors rather than flexors."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "vestibulospinal tract",
+        "posture",
+        "LO2"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu13-012",
+      "stem": "A 70-year-old woman has an infarct of the left motor cortex. Most muscles supplied by cranial nerve motor nuclei remain strong because those nuclei receive input from both hemispheres. Besides the right lower face, weakness is most expected in muscles supplied by which nerve?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Accessory nerve (CN XI)"
+        },
+        {
+          "label": "B",
+          "text": "Glossopharyngeal nerve (CN IX)"
+        },
+        {
+          "label": "C",
+          "text": "Hypoglossal nerve (CN XII)"
+        },
+        {
+          "label": "D",
+          "text": "Trigeminal nerve (CN V)"
+        },
+        {
+          "label": "E",
+          "text": "Vagus nerve (CN X)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "CN XII, like the lower-face part of CN VII, receives corticobulbar input only from the contralateral cortex.",
+        "whyCorrect": "Corticobulbar neurons typically project to both ipsilateral and contralateral cranial nerve motor nuclei. The exceptions are CN XII, which receives input only from the contralateral motor cortex, and the facial neurons for the lower face.",
+        "whyWrongByChoice": {
+          "A": "The lecture names only CN XII and the lower-face part of CN VII as exceptions.",
+          "B": "It follows the usual bilateral pattern of corticobulbar input.",
+          "D": "Its motor nucleus receives typical bilateral corticobulbar input.",
+          "E": "It follows the usual bilateral pattern of corticobulbar input."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "corticobulbar tract",
+        "CN XII"
+      ],
+      "topicId": "descending-motor-pathways",
+      "topicName": "Descending Motor Pathways",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-001",
+      "stem": "A 58-year-old man is examined 3 months after an ischemic stroke. His right arm shows increased resistance to rapid passive stretch and brisk biceps and triceps reflexes, and his right great toe extends when the sole is stroked. Which additional finding is most likely on examination?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Absent right ankle-jerk reflex"
+        },
+        {
+          "label": "B",
+          "text": "Clonus at the right ankle"
+        },
+        {
+          "label": "C",
+          "text": "Fasciculations of the right forearm"
+        },
+        {
+          "label": "D",
+          "text": "Hypotonia of the right leg"
+        },
+        {
+          "label": "E",
+          "text": "Wasting of the right thenar muscles"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Upper motor neuron lesions produce weakness, spasticity, clonus, hyperreflexia and a positive Babinski sign.",
+        "whyCorrect": "Spasticity, hyperreflexia and an extensor plantar response are upper motor neuron (UMN) signs, and stroke is a typical cause. Clonus belongs to the same group because it also comes from hyperactive stretch reflexes after loss of cortical inhibition.",
+        "whyWrongByChoice": {
+          "A": "Areflexia is an LMN sign; UMN lesions make reflexes overactive.",
+          "C": "Fasciculations are a lower motor neuron (LMN) sign, reflecting spontaneous discharge of a motor unit.",
+          "D": "Hypotonia is an LMN sign; UMN lesions increase tone.",
+          "E": "Muscular atrophy is an LMN sign that develops over time after loss of the nerve supply."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "UMN signs",
+        "clonus",
+        "stroke"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-002",
+      "stem": "A 34-year-old woman sustains a deep laceration that completely severs a peripheral nerve in her left leg. Two months later, which combination of findings is most likely in the muscles supplied by that nerve?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hypotonia, areflexia, and atrophy"
+        },
+        {
+          "label": "B",
+          "text": "Hypotonia, hyperreflexia, and clonus"
+        },
+        {
+          "label": "C",
+          "text": "Spasticity, areflexia, and atrophy"
+        },
+        {
+          "label": "D",
+          "text": "Spasticity, hyperreflexia, and atrophy"
+        },
+        {
+          "label": "E",
+          "text": "Spasticity, hyperreflexia, and clonus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Lower motor neuron lesions cause weakness with hypotonia, areflexia, fasciculations, fibrillations and atrophy over time.",
+        "whyCorrect": "A peripheral nerve carries lower motor neuron axons, the neurons that talk directly to muscle. Damage produces weakness or paralysis, areflexia, hypotonia, fibrillations, fasciculations and muscular atrophy over time.",
+        "whyWrongByChoice": {
+          "B": "Hyperreflexia and clonus are UMN signs and do not follow a peripheral nerve lesion.",
+          "C": "Spasticity is a UMN sign; LMN lesions lower tone.",
+          "D": "Spasticity and hyperreflexia are UMN signs even though atrophy is an LMN sign.",
+          "E": "This is the full upper motor neuron pattern, seen with brain or spinal cord injury."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "LMN signs",
+        "peripheral nerve"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-003",
+      "stem": "A 66-year-old woman develops sudden weakness of the right arm and leg. Weeks later, examination shows right-sided spasticity, hyperreflexia, and an extensor plantar response. A small infarct in which location best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left posterior limb of the internal capsule"
+        },
+        {
+          "label": "B",
+          "text": "Left ventral horns of the cervical cord"
+        },
+        {
+          "label": "C",
+          "text": "Right posterior limb of the internal capsule"
+        },
+        {
+          "label": "D",
+          "text": "Right primary motor cortex"
+        },
+        {
+          "label": "E",
+          "text": "Right ventral roots of the cervical cord"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "UMN lesions above the medullary decussation cause contralateral UMN signs.",
+        "whyCorrect": "The signs are upper motor neuron signs. Corticospinal fibers travel through the posterior limb of the internal capsule and then decussate in the medulla, so a lesion above the decussation affects the opposite side of the body. Right-sided signs therefore point to the left internal capsule.",
+        "whyWrongByChoice": {
+          "B": "The ventral horn houses LMN cell bodies; damage gives areflexia, hypotonia and atrophy.",
+          "C": "A right capsular lesion lies above the decussation and would produce left-sided signs.",
+          "D": "The right motor cortex lies above the decussation and would affect the left side of the body.",
+          "E": "Ventral roots carry LMN axons, so damage gives LMN signs on the same side."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "decussation",
+        "internal capsule",
+        "laterality"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-004",
+      "stem": "A 29-year-old man has a penetrating injury that damages only the right lateral corticospinal tract at the T10 level of the spinal cord. Several weeks later, which finding is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral leg atrophy with fasciculations"
+        },
+        {
+          "label": "B",
+          "text": "Left leg hypotonia with areflexia"
+        },
+        {
+          "label": "C",
+          "text": "Left leg spasticity with hyperreflexia"
+        },
+        {
+          "label": "D",
+          "text": "Right leg hypotonia with areflexia"
+        },
+        {
+          "label": "E",
+          "text": "Right leg spasticity with hyperreflexia"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "UMN lesions below the medullary decussation cause ipsilateral UMN signs.",
+        "whyCorrect": "The lateral corticospinal tract carries upper motor neuron axons that have already crossed in the medulla. A lesion below the decussation therefore affects the same side of the body and produces UMN signs such as spasticity and hyperreflexia.",
+        "whyWrongByChoice": {
+          "A": "Atrophy and fasciculations are LMN signs and the lesion is one-sided.",
+          "B": "This is both the wrong side and the wrong (LMN) pattern.",
+          "C": "Left-sided signs would require a lesion above the decussation on the right, or of the left tract in the cord.",
+          "D": "Hypotonia and areflexia are LMN signs; the corticospinal tract contains UMN axons."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "decussation",
+        "spinal cord",
+        "laterality"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-005",
+      "stem": "A 57-year-old woman has 8 months of slowly worsening weakness that began in the right hand and now involves both arms and both legs. Examination shows wasting and visible twitching of the hand muscles, brisk patellar reflexes, ankle clonus, and bilateral extensor plantar responses. Testing reveals no other disease process to explain the findings. Which diagnosis is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amyotrophic lateral sclerosis"
+        },
+        {
+          "label": "B",
+          "text": "Ischemic stroke of the motor cortex"
+        },
+        {
+          "label": "C",
+          "text": "Median nerve compression at the wrist"
+        },
+        {
+          "label": "D",
+          "text": "Paralytic poliomyelitis infection"
+        },
+        {
+          "label": "E",
+          "text": "Spastic cerebral palsy"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "ALS is a disease of both upper and lower motor neurons; consider it when both sets of signs coexist.",
+        "whyCorrect": "Atrophy and fasciculations are lower motor neuron signs, while hyperreflexia, clonus and Babinski signs are upper motor neuron signs. An insidiously progressive disease with both, spreading from one region to others without another explanation, is amyotrophic lateral sclerosis (Lou Gehrig disease).",
+        "whyWrongByChoice": {
+          "B": "Stroke causes UMN signs, and is not a slowly spreading disease with LMN signs.",
+          "C": "Carpal tunnel syndrome compresses LMN fibers of the median nerve and causes only focal LMN signs in the hand.",
+          "D": "Polio is a disease of anterior horn cells and gives LMN signs only.",
+          "E": "Cerebral palsy causes spasticity and clonus (UMN signs) without LMN degeneration."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ALS",
+        "mixed UMN and LMN signs"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-006",
+      "stem": "During a well-child visit, a healthy 4-month-old girl's great toe extends and her other toes fan out when the physician strokes the sole of her foot from heel to toes. Which of the following best explains this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Compression of lumbosacral ventral roots"
+        },
+        {
+          "label": "B",
+          "text": "Degeneration of anterior horn cells"
+        },
+        {
+          "label": "C",
+          "text": "Incomplete myelination of corticospinal tracts"
+        },
+        {
+          "label": "D",
+          "text": "Loss of nerve supply to the foot muscles"
+        },
+        {
+          "label": "E",
+          "text": "Perinatal injury to the primary motor cortex"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "An extensor plantar response is normal in infants because the corticospinal tracts are not fully myelinated until about 12 months.",
+        "whyCorrect": "A positive Babinski sign reflects impaired descending corticospinal control. In infants this is a normal result, because myelination of the corticospinal tracts is usually not complete until approximately 12 months of age.",
+        "whyWrongByChoice": {
+          "A": "Ventral root compression is an LMN lesion and does not cause a Babinski sign.",
+          "B": "Anterior horn cell disease is an LMN process and does not produce an extensor plantar response.",
+          "D": "Denervation is an LMN process causing atrophy and areflexia, not this response.",
+          "E": "The infant is healthy; the response is expected at this age and does not imply brain injury."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Babinski sign",
+        "infant"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-007",
+      "stem": "A 24-year-old man is evaluated 6 months after a traumatic brain injury. When the examiner extends his flexed left elbow slowly, there is little resistance; when the same movement is performed quickly, resistance increases markedly. Which mechanism best explains this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Loss of cortical inhibition of spinal reflex arcs"
+        },
+        {
+          "label": "B",
+          "text": "Loss of dorsal root input from muscle spindles"
+        },
+        {
+          "label": "C",
+          "text": "Loss of ventral horn output to the muscle fibers"
+        },
+        {
+          "label": "D",
+          "text": "Spontaneous discharge of an entire motor unit"
+        },
+        {
+          "label": "E",
+          "text": "Spontaneous discharge of denervated muscle fibers"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Spasticity is a velocity-dependent increase in resistance to passive stretch caused by loss of cortical inhibition of the spinal reflex arc.",
+        "whyCorrect": "The finding is spasticity. Normally input from the cerebral cortex inhibits the spinal cord reflex arc, allowing muscles to relax. When upper motor neurons are damaged, that inhibition is removed and muscle tension increases.",
+        "whyWrongByChoice": {
+          "B": "Losing spindle input would interrupt the reflex arc and reduce, not increase, tone.",
+          "C": "Loss of ventral horn output is an LMN lesion and causes hypotonia.",
+          "D": "Discharge of a whole motor unit describes a fasciculation, a visible twitch.",
+          "E": "Discharge of single denervated fibers describes fibrillations, seen only on EMG."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "spasticity",
+        "mechanism"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-008",
+      "stem": "A 45-year-old man has weakness of the right hand 5 weeks after a peripheral nerve injury. The neurologist suspects that individual muscle fibers that have lost their nerve supply are discharging spontaneously. Which method is required to demonstrate this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Inspection of the resting muscle"
+        },
+        {
+          "label": "B",
+          "text": "Needle electromyography"
+        },
+        {
+          "label": "C",
+          "text": "Rapid dorsiflexion of the ankle"
+        },
+        {
+          "label": "D",
+          "text": "Stroking the sole of the foot"
+        },
+        {
+          "label": "E",
+          "text": "Tapping the muscle's tendon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Fibrillations are discharges of single denervated muscle fibers and can only be detected by needle EMG.",
+        "whyCorrect": "Fibrillations represent the spontaneous electrical discharge of a single muscle fiber that has lost its nerve supply. They are too small to see and can only be appreciated during an EMG study in which a needle is inserted into the muscle.",
+        "whyWrongByChoice": {
+          "A": "Inspection reveals fasciculations (whole motor units), not fibrillations.",
+          "C": "Rapid ankle dorsiflexion tests for clonus, a UMN sign.",
+          "D": "Stroking the sole elicits the plantar response (Babinski sign).",
+          "E": "Tendon taps test stretch reflexes and do not show single-fiber discharges."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "fibrillations",
+        "EMG"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-009",
+      "stem": "A 47-year-old woman has 3 months of left arm weakness. Examination shows wasting of the left triceps, a diminished left triceps reflex, a normal biceps reflex, no increase in tone, and flexor plantar responses bilaterally. A lesion at which site best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left cervical ventral root"
+        },
+        {
+          "label": "B",
+          "text": "Left lateral corticospinal tract"
+        },
+        {
+          "label": "C",
+          "text": "Left medullary pyramidal fibers"
+        },
+        {
+          "label": "D",
+          "text": "Right posterior limb of the internal capsule"
+        },
+        {
+          "label": "E",
+          "text": "Right primary motor cortex"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Atrophy with hyporeflexia and no spasticity or Babinski sign localizes to the lower motor neuron on the same side.",
+        "whyCorrect": "Atrophy and a diminished reflex without spasticity, clonus or a Babinski sign indicate a lower motor neuron lesion. LMN fibers do not cross, so the lesion is on the same side as the findings, for example a ventral root, plexus or peripheral nerve.",
+        "whyWrongByChoice": {
+          "B": "The corticospinal tract contains UMN axons; a lesion gives ipsilateral spasticity and hyperreflexia.",
+          "C": "Fibers in the medulla are UMN fibers, and a left lesion above the crossing affects the right side.",
+          "D": "A right capsular lesion would also cause left-sided UMN signs.",
+          "E": "A right cortical lesion would cause left-sided UMN signs (spasticity, hyperreflexia)."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "localization",
+        "LMN signs"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu14-010",
+      "stem": "A 26-year-old medical student notices intermittent twitching of her left eyelid and occasionally of her calf during exam week. Strength, muscle bulk, tone, and reflexes are normal. Which interpretation is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A corticospinal tract lesion is most likely"
+        },
+        {
+          "label": "B",
+          "text": "Denervated single fibers are discharging"
+        },
+        {
+          "label": "C",
+          "text": "Early anterior horn cell degeneration is likely"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral nerve compression is most likely"
+        },
+        {
+          "label": "E",
+          "text": "The finding is most likely benign"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Fasciculations without weakness are generally benign and occur in normal individuals.",
+        "whyCorrect": "Normal individuals without LMN disease have fasciculations, most commonly in the eyelid. Fasciculations without weakness do not definitively exclude early neurologic disease but are generally benign; it is fasciculations with weakness that warrant further evaluation.",
+        "whyWrongByChoice": {
+          "A": "Fasciculations are not a UMN sign, and tone and reflexes are normal.",
+          "B": "Single-fiber discharges are fibrillations, which are not visible.",
+          "C": "Without weakness or atrophy, anterior horn disease is not the likely explanation.",
+          "D": "There is no weakness, atrophy or reflex loss to suggest a nerve lesion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "fasciculations",
+        "benign"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-011",
+      "stem": "A 38-year-old woman with a prior thoracic spinal cord injury is examined. When the physician briskly pushes her foot upward and holds it there, the foot beats rhythmically downward about 5 times per second. Which sign is being demonstrated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Babinski sign"
+        },
+        {
+          "label": "B",
+          "text": "Clonus"
+        },
+        {
+          "label": "C",
+          "text": "Fasciculation"
+        },
+        {
+          "label": "D",
+          "text": "Fibrillation"
+        },
+        {
+          "label": "E",
+          "text": "Spasticity"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Clonus is a rhythmic pattern of muscle contractions, usually 3-8 beats/sec, tested by quickly dorsiflexing the ankle.",
+        "whyCorrect": "Clonus is a rhythmic pattern of muscle contractions at about 3-8 beats per second, caused by hyperactive stretch reflexes after loss of inhibitory cortical signals. It is commonly tested by quickly dorsiflexing the ankle and is seen after spinal cord injury.",
+        "whyWrongByChoice": {
+          "A": "The Babinski sign is great toe extension on stroking the sole.",
+          "C": "A fasciculation is a spontaneous visible twitch of a motor unit, an LMN sign.",
+          "D": "Fibrillations are single-fiber discharges seen only on EMG.",
+          "E": "Spasticity is a velocity-dependent increase in resistance to passive stretch, not a rhythmic beating."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "clonus"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu14-012",
+      "stem": "Two patients are referred for a left leg motor deficit. One has a lesion of the right primary motor cortex and the other a lesion of the left lumbosacral plexus. Which finding is expected in both patients and therefore does not help distinguish the two lesions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Brisk stretch reflexes"
+        },
+        {
+          "label": "B",
+          "text": "Fasciculations"
+        },
+        {
+          "label": "C",
+          "text": "Muscular atrophy"
+        },
+        {
+          "label": "D",
+          "text": "Positive Babinski sign"
+        },
+        {
+          "label": "E",
+          "text": "Weakness or paralysis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Weakness or paralysis is common to both UMN and LMN lesions; the other signs separate them.",
+        "whyCorrect": "Both upper and lower motor neuron lesions produce weakness and paralysis. The distinction rests on the accompanying signs: spasticity, clonus, hyperreflexia and a Babinski sign for UMN lesions; fibrillations, fasciculations, areflexia and atrophy for LMN lesions.",
+        "whyWrongByChoice": {
+          "A": "Hyperreflexia is a UMN sign only; the plexus lesion causes hyporeflexia.",
+          "B": "Fasciculations are an LMN sign.",
+          "C": "Muscular atrophy is an LMN sign.",
+          "D": "A positive Babinski sign is a UMN sign."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "UMN vs LMN",
+        "comparison"
+      ],
+      "topicId": "signs-of-upper-and-lower-motor-neuron-lesions",
+      "topicName": "Signs of Upper and Lower Motor Neuron Lesions",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-001",
+      "stem": "A 24-year-old man has a routine physical examination. The physician taps the ligament just below his kneecap with a reflex hammer, and his leg kicks forward. Which of the following receptors initiates this response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Extrafusal fiber of the quadriceps"
+        },
+        {
+          "label": "B",
+          "text": "Golgi tendon organ in the quadriceps tendon"
+        },
+        {
+          "label": "C",
+          "text": "Muscle spindle in the hamstring muscles"
+        },
+        {
+          "label": "D",
+          "text": "Muscle spindle in the quadriceps"
+        },
+        {
+          "label": "E",
+          "text": "Pain receptor in the skin over the knee"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The patellar reflex starts when a tap on the patellar ligament stretches muscle spindles in the quadriceps.",
+        "whyCorrect": "Lightly tapping the patellar ligament stretches the muscle spindles in the quadriceps. Group Ia afferents from those spindles synapse directly on alpha motor neurons, producing a rapid reflex contraction of the same muscle.",
+        "whyWrongByChoice": {
+          "A": "Extrafusal fibers are the force-generating effector of this reflex, not its receptor.",
+          "B": "Golgi tendon organs detect tension and drive the inverse stretch reflex, which relaxes the muscle rather than making it contract.",
+          "C": "The tap stretches the quadriceps, not the hamstrings, so the quadriceps spindles are the receptors that fire.",
+          "E": "Pain receptors start the withdrawal (flexor) reflex; a light tap is not a tissue-threatening stimulus."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "stretch reflex",
+        "patellar reflex",
+        "muscle spindle"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-002",
+      "stem": "A 48-year-old man has 2 weeks of low back pain that began after lifting furniture. MRI shows a herniated disc compressing the left L4 nerve root. Which of the following examination findings is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Absent patellar reflexes on both sides"
+        },
+        {
+          "label": "B",
+          "text": "Brisk left patellar reflex with clonus"
+        },
+        {
+          "label": "C",
+          "text": "Diminished left patellar reflex"
+        },
+        {
+          "label": "D",
+          "text": "Diminished right patellar reflex"
+        },
+        {
+          "label": "E",
+          "text": "Extension of the left big toe on plantar stroking"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "An L4 radiculopathy interrupts the patellar reflex arc and diminishes the knee jerk on the side of the lesion.",
+        "whyCorrect": "The patellar reflex depends on sensory and motor fibers that connect in the spinal cord near where they enter the spine. Compression of those fibers at L4 by a herniated disc impairs the arc, so the knee jerk is diminished on the affected side while the other side stays normal. This asymmetry is exactly what reflex testing is meant to detect.",
+        "whyWrongByChoice": {
+          "A": "A one-sided root compression gives an asymmetric finding; the uninvolved side stays normal.",
+          "B": "Hyperreflexia and clonus point to an upper motor neuron lesion, not compression of a nerve root.",
+          "D": "Injury to the nerves of a reflex arc lowers the reflex on the same side as the lesion, which here is the left.",
+          "E": "That is a positive Babinski sign, which indicates an upper motor neuron lesion."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "radiculopathy",
+        "L4",
+        "patellar reflex",
+        "clinical"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-003",
+      "stem": "A 67-year-old woman is evaluated 5 days after the sudden onset of right-sided weakness. Her right biceps and patellar reflexes are much brisker than those on the left, and stroking the right sole causes the big toe to extend while the other toes fan out. Which of the following neurons are most likely damaged?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left lower motor neurons in the spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Left upper motor neurons above the decussation"
+        },
+        {
+          "label": "C",
+          "text": "Left upper motor neurons below the decussation"
+        },
+        {
+          "label": "D",
+          "text": "Right lower motor neurons in the spinal cord"
+        },
+        {
+          "label": "E",
+          "text": "Right upper motor neurons above the decussation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Upper motor neuron damage above the medullary decussation causes contralateral hyperreflexia.",
+        "whyCorrect": "Brisk reflexes with an extensor plantar response are upper motor neuron signs. Upper motor neuron fibers switch sides in the medulla oblongata, so a lesion above that level produces hyperreflexia on the opposite side of the body. Right-sided signs therefore localize to left-sided upper motor neurons above the crossing.",
+        "whyWrongByChoice": {
+          "A": "Lower motor neuron lesions reduce reflexes, and they do so on the same side as the lesion.",
+          "C": "Below the crossing, upper motor neuron damage gives hyperreflexia on the same side as the lesion, which would be the left.",
+          "D": "Lower motor neuron damage causes hyporeflexia on the same side, not brisk reflexes with toe extension.",
+          "E": "A lesion above the medullary crossing produces hyperreflexia on the opposite side, so right-sided cells would give left-sided signs."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "UMN",
+        "hyperreflexia",
+        "decussation",
+        "localization"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-004",
+      "stem": "A 30-year-old cook jerks her hand away after touching a hot pan. Compared with the circuit that produces a biceps tendon jerk, the circuit for her response differs in which of the following ways?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It has a single central synapse"
+        },
+        {
+          "label": "B",
+          "text": "It includes at least one interneuron"
+        },
+        {
+          "label": "C",
+          "text": "It is processed in the cerebral cortex"
+        },
+        {
+          "label": "D",
+          "text": "It lacks a sensory receptor"
+        },
+        {
+          "label": "E",
+          "text": "It uses a gland as its effector"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A polysynaptic reflex adds at least one interneuron between the sensory and motor neurons; a monosynaptic reflex has none.",
+        "whyCorrect": "The biceps jerk is a monosynaptic stretch reflex in which the sensory neuron synapses directly on the motor neuron. The withdrawal reflex is polysynaptic: the afferent fiber synapses on interneurons, which in turn act on the motor neurons. This makes it slower and more complex, and lets it act on more than one muscle group.",
+        "whyWrongByChoice": {
+          "A": "One synapse between two neurons describes the monosynaptic stretch reflex, not withdrawal.",
+          "C": "Spinal reflexes occur without the involvement of higher brain centers.",
+          "D": "Every reflex arc begins at a receptor; here it is a pain receptor in the skin.",
+          "E": "The effector of the withdrawal reflex is skeletal muscle, the limb flexors."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "monosynaptic",
+        "polysynaptic",
+        "withdrawal reflex"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-005",
+      "stem": "A 27-year-old weightlifter attempts a maximal biceps curl. As the force in the muscle peaks and is sustained, his biceps abruptly relaxes and the bar drops. Which of the following pathways produced this relaxation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Group Ia afferent directly onto an alpha motor neuron"
+        },
+        {
+          "label": "B",
+          "text": "Group Ia afferent onto an excitatory interneuron"
+        },
+        {
+          "label": "C",
+          "text": "Group Ib afferent onto an inhibitory interneuron"
+        },
+        {
+          "label": "D",
+          "text": "Group II afferent directly onto a gamma motor neuron"
+        },
+        {
+          "label": "E",
+          "text": "Pain afferent onto several excitatory interneurons"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The inverse stretch (Golgi tendon) reflex: Ib afferents excite inhibitory interneurons that quiet the alpha motor neuron, so the muscle relaxes.",
+        "whyCorrect": "Golgi tendon organs detect the tension that builds in a tendon during muscle contraction and signal through group Ib afferents. With prolonged tension the Ib fiber synapses on an inhibitory interneuron in the spinal cord, which synapses on the alpha motor neuron and makes the muscle relax and lengthen. The reflex is polysynaptic and ipsilateral.",
+        "whyWrongByChoice": {
+          "A": "That is the stretch reflex, which makes the muscle contract rather than relax.",
+          "B": "Ia input signals stretch, not tension, and an excitatory relay would increase contraction.",
+          "D": "Group II fibers report resting muscle length from the spindle; they are not the tension pathway described.",
+          "E": "Pain afferents drive the withdrawal reflex, which contracts flexors after a tissue-threatening stimulus."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "inverse stretch reflex",
+        "Golgi tendon organ",
+        "Ib"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-006",
+      "stem": "A 35-year-old woman walking barefoot steps on a tack with her right foot. Her right leg lifts off the floor at once while her left leg stiffens to hold her upright. Which of the following describes the reflex motor output to her left leg?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Extensors contract and flexors relax"
+        },
+        {
+          "label": "B",
+          "text": "Flexors and extensors both contract"
+        },
+        {
+          "label": "C",
+          "text": "Flexors and extensors both relax"
+        },
+        {
+          "label": "D",
+          "text": "Flexors contract and extensors relax"
+        },
+        {
+          "label": "E",
+          "text": "No change, as output stays on the right"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The crossed-extensor response: on the side opposite a painful stimulus, extensors contract and flexors relax to support body weight.",
+        "whyCorrect": "Additional circuits of the withdrawal reflex connect with motor neurons on the contralateral side of the spinal cord. There, extensor muscles contract and flexors relax, so the opposite leg supports the body's weight and keeps balance while the stimulated foot is lifted away.",
+        "whyWrongByChoice": {
+          "B": "The circuit acts reciprocally: one muscle group is activated while its opposing group is relaxed.",
+          "C": "The supporting leg must bear weight, so its extensors are activated rather than silenced.",
+          "D": "That is the pattern in the stimulated right leg, which is withdrawn from the tack.",
+          "E": "The withdrawal circuit is bilateral; additional connections reach motor neurons on the opposite side."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "crossed-extensor reflex",
+        "withdrawal reflex",
+        "bilateral"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu15-007",
+      "stem": "In a physiology experiment, a muscle is lengthened at several different velocities while recordings are made from its sensory fibers. One fiber type, whose endings spiral around the central region of the spindle, fires most strongly during the fastest trials. Which of the following fibers is being recorded?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alpha motor neuron"
+        },
+        {
+          "label": "B",
+          "text": "Gamma motor neuron"
+        },
+        {
+          "label": "C",
+          "text": "Group Ia afferent"
+        },
+        {
+          "label": "D",
+          "text": "Group Ib afferent"
+        },
+        {
+          "label": "E",
+          "text": "Group II afferent"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Group Ia (primary) afferents spiral around the center of the spindle and are most sensitive to rapid changes in muscle length.",
+        "whyCorrect": "Two classes of afferents serve the muscle spindle. Group Ia primary afferents spiral around the central region and respond best to rapid changes in fiber length, that is, the speed of stretch. Group II secondary afferents report muscle length at rest.",
+        "whyWrongByChoice": {
+          "A": "Alpha motor neurons are efferent fibers to the force-generating extrafusal fibers.",
+          "B": "Gamma motor neurons are efferent fibers that keep the intrafusal fibers taut.",
+          "D": "Ib fibers come from Golgi tendon organs and signal tendon tension, not the speed of stretch.",
+          "E": "Group II (secondary) afferents are sensitive to the length of muscle fibers at rest."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "muscle spindle",
+        "Ia",
+        "afferents"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-008",
+      "stem": "An investigational drug selectively silences gamma motor neurons while leaving alpha motor neurons and all sensory fibers intact. Which of the following is the most likely direct consequence?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Brisk reflexes with rhythmic oscillation at the ankle"
+        },
+        {
+          "label": "B",
+          "text": "Failure of painful stimuli to trigger limb withdrawal"
+        },
+        {
+          "label": "C",
+          "text": "Loss of tension sensing by receptors in the tendon"
+        },
+        {
+          "label": "D",
+          "text": "Paralysis of the force-generating extrafusal fibers"
+        },
+        {
+          "label": "E",
+          "text": "Slack intrafusal fibers that sense stretch poorly"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Gamma motor neurons keep intrafusal fibers taut so the muscle spindle stays sensitive to stretch.",
+        "whyCorrect": "Gamma motor neurons innervate the intrafusal fibers inside muscle spindles. By keeping those fibers taut as the muscle moves, they regulate the spindle's sensitivity to stretch and contribute to fine motor control. Without them the intrafusal fibers go slack and the spindle responds poorly.",
+        "whyWrongByChoice": {
+          "A": "Hyperreflexia and clonus are signs of an upper motor neuron lesion, not of gamma silencing.",
+          "B": "The withdrawal reflex runs through pain afferents, interneurons and alpha motor neurons.",
+          "C": "Golgi tendon organs sense tension through Ib afferents and do not depend on gamma motor neurons.",
+          "D": "Extrafusal fibers are driven by alpha motor neurons, which the drug spares."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "gamma motor neuron",
+        "intrafusal fibers",
+        "muscle spindle"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-009",
+      "stem": "A 58-year-old man is examined for a stiff, clumsy right leg. When the lateral aspect of his right sole is stroked with the end of a reflex hammer, the big toe extends and the other toes fan apart. This finding indicates which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Golgi tendon organ dysfunction"
+        },
+        {
+          "label": "B",
+          "text": "Lower motor neuron lesion"
+        },
+        {
+          "label": "C",
+          "text": "Normal adult plantar response"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral nerve compression"
+        },
+        {
+          "label": "E",
+          "text": "Upper motor neuron lesion"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Extension of the big toe with fanning of the other toes (positive Babinski sign) in an adult indicates an upper motor neuron lesion.",
+        "whyCorrect": "The plantar response tests upper motor neurons. Normal toes flex when the lateral sole is stroked. Extension of the big toe with fanning of the others is a positive Babinski sign, which in an adult is abnormal and points to a nonspecific upper motor neuron lesion.",
+        "whyWrongByChoice": {
+          "A": "Tendon organs mediate the inverse stretch reflex and are not assessed by stroking the sole.",
+          "B": "Lower motor neuron lesions cause reduced or absent reflexes; they do not produce this toe response.",
+          "C": "The normal adult response to stroking the sole is flexion of the toes.",
+          "D": "Compression of a peripheral nerve affects sensory fibers and lower motor neurons."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "Babinski sign",
+        "plantar response",
+        "UMN"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-010",
+      "stem": "A healthy 9-month-old girl is seen for a well-child visit. Stroking the lateral sole of each foot causes the big toe to extend and the other toes to fan. Her development is normal. Which of the following is the most appropriate next step?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "MRI of the brain and spinal cord"
+        },
+        {
+          "label": "B",
+          "text": "Nerve conduction studies of both legs"
+        },
+        {
+          "label": "C",
+          "text": "Reassurance, as this is normal at her age"
+        },
+        {
+          "label": "D",
+          "text": "Referral for evaluation of ankle clonus"
+        },
+        {
+          "label": "E",
+          "text": "Repeat testing with the Jendrassik maneuver"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The Babinski sign is present at birth and goes away by age 2 years; only after that does it indicate an upper motor neuron lesion.",
+        "whyCorrect": "A Babinski sign is a normal response in infants. It is present at birth and disappears by about 2 years of age. A positive sign in an adult is not normal and indicates an upper motor neuron lesion, but in a 9-month-old it needs no workup.",
+        "whyWrongByChoice": {
+          "A": "Imaging for an upper motor neuron lesion is not needed, because the sign is normally present in infancy.",
+          "B": "The sign does not reflect peripheral nerve disease, and it is a normal finding at this age.",
+          "D": "Clonus was not found, and the toe response alone is normal before age 2 years.",
+          "E": "That maneuver helps bring out a hard-to-elicit tendon reflex; it has no role in the plantar response."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Babinski sign",
+        "infant",
+        "normal finding"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-011",
+      "stem": "A 30-year-old man sustains a stab wound that cuts the descending motor fibers in the right half of his thoracic spinal cord. Six weeks later, which of the following reflex findings is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Absent left patellar reflex"
+        },
+        {
+          "label": "B",
+          "text": "Absent right patellar reflex"
+        },
+        {
+          "label": "C",
+          "text": "Brisk left patellar reflex"
+        },
+        {
+          "label": "D",
+          "text": "Brisk right biceps reflex"
+        },
+        {
+          "label": "E",
+          "text": "Brisk right patellar reflex"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Upper motor neuron damage below the medullary decussation causes ipsilateral hyperreflexia.",
+        "whyCorrect": "Descending upper motor neuron fibers switch sides in the medulla oblongata. Damage below that point, as in the spinal cord, produces hyperreflexia on the same side as the lesion, at levels below it. A right thoracic lesion therefore leaves the right patellar reflex brisk.",
+        "whyWrongByChoice": {
+          "A": "Neither the left-sided descending fibers nor the left reflex arc was injured.",
+          "B": "Hyporeflexia is a lower motor neuron sign; the lumbar reflex arc itself is undamaged here.",
+          "C": "The fibers have already crossed in the medulla, so a cord lesion affects the same side, not the opposite one.",
+          "D": "The arm is supplied from cord levels above a thoracic lesion, so its reflexes are unaffected."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "UMN",
+        "ipsilateral",
+        "spinal cord lesion",
+        "hyperreflexia"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu15-012",
+      "stem": "A 20-year-old woman is tense during her examination, and neither patellar reflex can be elicited. The physician asks her to hook her fingers together and pull her hands apart; the knee jerks then appear and are normal. Which of the following explains the effect of this technique?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It adds tension at the Golgi tendon organs"
+        },
+        {
+          "label": "B",
+          "text": "It converts the reflex to a polysynaptic one"
+        },
+        {
+          "label": "C",
+          "text": "It lessens descending influence on the arc"
+        },
+        {
+          "label": "D",
+          "text": "It recruits the crossed-extensor circuit"
+        },
+        {
+          "label": "E",
+          "text": "It stretches the quadriceps muscle spindles"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The Jendrassik maneuver minimizes descending influence over the segmental reflex and brings out a reflex that was hard to elicit.",
+        "whyCorrect": "When a reflex is hard to elicit, the patient may not be fully relaxed. Clenching the fist on the untested side, or interlocking the fingers and trying to pull them apart, is the Jendrassik maneuver. It minimizes the influence of descending pathways over the segmental reflex.",
+        "whyWrongByChoice": {
+          "A": "Tendon organ activation inhibits the alpha motor neuron and would not bring out a missing reflex.",
+          "B": "The knee jerk remains a two-neuron monosynaptic reflex during the maneuver.",
+          "D": "That circuit belongs to the withdrawal reflex and is triggered by painful stimuli.",
+          "E": "Pulling the hands apart does not lengthen the quadriceps; the hammer tap still does that."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "Jendrassik maneuver",
+        "deep tendon reflexes",
+        "exam technique"
+      ],
+      "topicId": "spinal-reflexes",
+      "topicName": "Spinal Reflexes",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-001",
+      "stem": "A 59-year-old woman with atrial fibrillation suddenly begins dragging her left foot. Examination shows weakness and decreased sensation of the left leg; strength and sensation in the face and both arms are normal. Occlusion of which artery is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Left middle cerebral artery"
+        },
+        {
+          "label": "C",
+          "text": "Right anterior cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Right middle cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Right posterior cerebral artery"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "ACA occlusion causes contralateral lower extremity weakness and sensory loss.",
+        "whyCorrect": "The ACA supplies the medial frontal and parietal lobes, which hold the motor and somatosensory representations of the contralateral lower extremity. A left leg deficit with the face and arm spared therefore localizes to the right ACA.",
+        "whyWrongByChoice": {
+          "A": "This vessel supplies the left medial hemisphere, so its occlusion would affect the right leg, not the left.",
+          "B": "Its territory is the left lateral cortex, producing right face and arm deficits.",
+          "D": "Occlusion here affects the left face and arm more than the leg, the reverse of this pattern.",
+          "E": "This vessel supplies the visual cortex; its occlusion causes a left visual field defect rather than leg weakness."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "ACA",
+        "vascular territories",
+        "homunculus"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-002",
+      "stem": "A 71-year-old man suddenly develops drooping of the right lower face and marked weakness of the right arm; his right leg is only mildly weak. Which of the following best describes the course of the occluded artery?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Along the ventral surface of the pons"
+        },
+        {
+          "label": "B",
+          "text": "Around the midbrain to the occipital lobe"
+        },
+        {
+          "label": "C",
+          "text": "Laterally through the Sylvian fissure"
+        },
+        {
+          "label": "D",
+          "text": "Medially into the longitudinal fissure"
+        },
+        {
+          "label": "E",
+          "text": "Through the cervical transverse foramina"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The MCA runs laterally through the lateral (Sylvian) fissure and supplies the face and arm areas of the lateral cortex.",
+        "whyCorrect": "Contralateral face and arm weakness that exceeds leg weakness is the pattern of middle cerebral artery occlusion. The MCA, the larger terminal branch of the internal carotid artery, courses laterally through the lateral (Sylvian) fissure to supply the lateral frontal, parietal, and temporal lobes.",
+        "whyWrongByChoice": {
+          "A": "This describes the basilar artery, which supplies the brainstem and ends as the posterior cerebral arteries.",
+          "B": "This is the course of the posterior cerebral artery, whose occlusion causes a visual field defect.",
+          "D": "This is the course of the anterior cerebral artery, whose occlusion mainly affects the leg.",
+          "E": "This describes the vertebral artery in the neck, part of the posterior circulation."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "MCA",
+        "vascular territories",
+        "arterial course"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-003",
+      "stem": "A 66-year-old woman suddenly cannot see objects on her right side. Testing shows loss of the right half of the visual field in both eyes. Strength and sensation are normal. Occlusion of which artery is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Left middle cerebral artery"
+        },
+        {
+          "label": "C",
+          "text": "Left ophthalmic artery"
+        },
+        {
+          "label": "D",
+          "text": "Left posterior cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Right posterior cerebral artery"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "PCA ischemia produces contralateral homonymous hemianopia.",
+        "whyCorrect": "The posterior cerebral artery supplies the occipital lobe, including the primary visual cortex. Loss of the right half of the visual field in both eyes (right homonymous hemianopia) with no motor or sensory deficit points to the left PCA.",
+        "whyWrongByChoice": {
+          "A": "This vessel supplies the medial frontal and parietal lobes; occlusion causes right leg weakness and sensory loss.",
+          "B": "Occlusion would be expected to cause right face and arm weakness and sensory loss, which are absent here.",
+          "C": "This vessel supplies one orbit and retina, so its occlusion affects vision in one eye rather than the same half-field in both.",
+          "E": "Occlusion would affect the right visual cortex and cause a left, not right, half-field loss."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "PCA",
+        "homonymous hemianopia",
+        "vascular territories"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-004",
+      "stem": "A 63-year-old man with long-standing, poorly controlled hypertension develops left-sided weakness that affects the face, arm, and leg equally. MRI shows a small deep infarct in the right basal ganglia and adjacent internal capsule. The occluded penetrating vessels are branches of which artery?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior cerebral artery"
+        },
+        {
+          "label": "B",
+          "text": "Basilar artery"
+        },
+        {
+          "label": "C",
+          "text": "Middle cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Posterior cerebral artery"
+        },
+        {
+          "label": "E",
+          "text": "Superior cerebellar artery"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Lenticulostriate arteries are small penetrating MCA branches to the basal ganglia and internal capsule; they occlude in hypertension, causing lacunar infarcts.",
+        "whyCorrect": "The lenticulostriate arteries are small penetrating branches of the MCA that supply portions of the basal ganglia and internal capsule. Because the internal capsule packs motor and sensory fibers tightly, a small lacunar infarct there can affect the contralateral face, arm, and leg together.",
+        "whyWrongByChoice": {
+          "A": "This vessel supplies medial frontal and parietal cortex; the lenticulostriate arteries do not arise from it in the lecture.",
+          "B": "Its small penetrating branches are the pontine arteries, which supply the pons.",
+          "D": "This vessel supplies the occipital lobe, inferomedial temporal lobe, and parts of the thalamus and midbrain.",
+          "E": "This vessel supplies the superior cerebellum and parts of the midbrain and rostral pons."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lenticulostriate arteries",
+        "lacunar infarct",
+        "internal capsule"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-005",
+      "stem": "A 48-year-old woman has a sudden severe headache followed by drooping of the right eyelid. The right pupil is dilated and the right eye rests in a down-and-out position. Angiography shows a saccular aneurysm at the junction of the internal carotid artery and which vessel?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior choroidal artery"
+        },
+        {
+          "label": "B",
+          "text": "Anterior communicating artery"
+        },
+        {
+          "label": "C",
+          "text": "Middle cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Ophthalmic artery"
+        },
+        {
+          "label": "E",
+          "text": "Posterior communicating artery"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "An aneurysm at the internal carotid-PCom junction can compress CN III, causing ptosis, a dilated pupil, and a down-and-out eye.",
+        "whyCorrect": "After passing between the posterior cerebral and superior cerebellar arteries, the oculomotor nerve courses anteriorly near the posterior communicating artery. Berry aneurysms at the internal carotid-PCom junction can compress it, producing ipsilateral ptosis, pupillary dilation, and a down-and-out eye.",
+        "whyWrongByChoice": {
+          "A": "This branch supplies the posterior limb of the internal capsule; the lecture does not relate it to the oculomotor nerve.",
+          "B": "This vessel joins the two anterior cerebral arteries and does not lie along the course of CN III.",
+          "C": "This terminal branch runs laterally into the Sylvian fissure, away from the oculomotor nerve.",
+          "D": "This first branch supplies the orbit and retina; an aneurysm here is not the classic cause of CN III compression."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "berry aneurysm",
+        "CN III",
+        "circle of Willis"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-006",
+      "stem": "A 69-year-old man is found to have complete occlusion of the left internal carotid artery in the neck, yet he has no neurological deficits. Angiography shows blood from the basilar system filling the left middle cerebral artery. Through which vessel does this collateral flow most directly pass?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior communicating artery"
+        },
+        {
+          "label": "B",
+          "text": "Left anterior choroidal artery"
+        },
+        {
+          "label": "C",
+          "text": "Left posterior communicating artery"
+        },
+        {
+          "label": "D",
+          "text": "Left superior cerebellar artery"
+        },
+        {
+          "label": "E",
+          "text": "Right posterior communicating artery"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The posterior communicating arteries connect the internal carotid arteries to the posterior cerebral arteries, linking anterior and posterior circulations.",
+        "whyCorrect": "Each posterior communicating artery connects the posterior cerebral artery to the ipsilateral internal carotid artery. When the left internal carotid is occluded, blood from the basilar artery can pass through the left PCA and left PCom to reach the left carotid terminus and MCA.",
+        "whyWrongByChoice": {
+          "A": "This vessel links the two anterior cerebral arteries, carrying carotid blood across the midline rather than basilar blood forward.",
+          "B": "This is a small internal carotid branch to the internal capsule, not a link in the circle of Willis.",
+          "D": "This basilar branch supplies the cerebellum and brainstem and does not join the carotid system.",
+          "E": "This vessel links the posterior circulation to the right carotid system, not directly to the left."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "circle of Willis",
+        "collateral flow",
+        "PCom"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-007",
+      "stem": "A 67-year-old man undergoes repair of a thoracic aortic aneurysm that requires aortic cross-clamping. Afterward he cannot move his legs and has lost pain and temperature sensation below the waist. The segmental vessel most likely compromised usually arises at which location?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Left side, between T1 and T4"
+        },
+        {
+          "label": "B",
+          "text": "Left side, between T8 and L1"
+        },
+        {
+          "label": "C",
+          "text": "Midline, between L4 and S2"
+        },
+        {
+          "label": "D",
+          "text": "Right side, between C5 and C8"
+        },
+        {
+          "label": "E",
+          "text": "Right side, between T8 and L1"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The artery of Adamkiewicz usually arises on the left between T8 and L1 and feeds the anterior spinal artery of the lower cord.",
+        "whyCorrect": "The great radicular artery (artery of Adamkiewicz) is the largest segmental medullary artery and usually arises on the left between T8 and L1. It is a major contributor to the anterior spinal artery of the lower thoracic and lumbosacral cord, so aortic cross-clamping can cause anterior cord ischemia and paraplegia.",
+        "whyWrongByChoice": {
+          "A": "The largest segmental medullary artery arises lower, in the lower thoracic to upper lumbar region.",
+          "C": "The great radicular artery is a lateral segmental branch that arises above this level.",
+          "D": "Cervical feeders come from the vertebral and deep cervical arteries and are not interrupted by thoracic aortic clamping.",
+          "E": "The level is correct, but the vessel usually arises on the left."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "artery of Adamkiewicz",
+        "spinal cord blood supply",
+        "aortic surgery"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-008",
+      "stem": "A 70-year-old woman has sudden weakness of both legs with loss of pain and temperature sensation below the umbilicus. Vibration and position sense in the feet are intact. The pathway carrying the preserved modalities is supplied by which vessels?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anterior inferior cerebellar arteries"
+        },
+        {
+          "label": "B",
+          "text": "Anterior spinal artery"
+        },
+        {
+          "label": "C",
+          "text": "Lateral sacral arteries"
+        },
+        {
+          "label": "D",
+          "text": "Pontine arteries"
+        },
+        {
+          "label": "E",
+          "text": "Posterior spinal arteries"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The posterior spinal arteries supply the posterior one-third of the cord, including the dorsal columns, which are spared in anterior spinal artery occlusion.",
+        "whyCorrect": "Bilateral weakness with loss of pain and temperature indicates infarction of the anterior two-thirds of the cord (anterior spinal artery). Vibration and position sense travel in the dorsal columns, which lie in the posterior one-third supplied by the two posterior spinal arteries.",
+        "whyWrongByChoice": {
+          "A": "These basilar branches supply the anteroinferior cerebellum and lateral caudal pons, not the cord.",
+          "B": "This is the vessel that is occluded; it supplies the corticospinal and spinothalamic tracts that are affected.",
+          "C": "These give segmental medullary branches in the sacral region; they do not define the dorsal column territory.",
+          "D": "These small basilar branches supply the pons."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "anterior spinal artery",
+        "posterior spinal arteries",
+        "dorsal columns"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu16-009",
+      "stem": "A 34-year-old woman has headache and confusion. Imaging shows bilateral thalamic venous infarcts and a thrombus in the vessel formed by union of the paired internal cerebral veins. This vessel normally joins the inferior sagittal sinus to form which structure?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cavernous sinus"
+        },
+        {
+          "label": "B",
+          "text": "Sigmoid sinus"
+        },
+        {
+          "label": "C",
+          "text": "Straight sinus"
+        },
+        {
+          "label": "D",
+          "text": "Superior sagittal sinus"
+        },
+        {
+          "label": "E",
+          "text": "Transverse sinus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The great cerebral vein (of Galen) joins the inferior sagittal sinus to form the straight sinus.",
+        "whyCorrect": "The deep cerebral veins drain the thalamus, basal ganglia, and deep white matter. The paired internal cerebral veins unite as the great cerebral vein (vein of Galen), which joins the inferior sagittal sinus to form the straight sinus, draining to the confluence of sinuses.",
+        "whyWrongByChoice": {
+          "A": "This sinus lies beside the sella turcica and receives orbital blood, not the great cerebral vein.",
+          "B": "This is the continuation of the transverse sinus toward the jugular foramen.",
+          "D": "This sinus receives the superficial cerebral veins along the upper margin of the falx cerebri.",
+          "E": "This sinus carries blood away from the confluence of sinuses, downstream of the deep system."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "deep cerebral veins",
+        "vein of Galen",
+        "dural venous sinuses"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-010",
+      "stem": "A 29-year-old woman has a progressive headache and signs of increased intracranial pressure. Venography shows thrombus filling the sinus that runs along the superior attached margin of the falx cerebri. Dysfunction of which structures best explains impaired cerebrospinal fluid absorption?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arachnoid granulations"
+        },
+        {
+          "label": "B",
+          "text": "Inferior petrosal sinuses"
+        },
+        {
+          "label": "C",
+          "text": "Internal cerebral veins"
+        },
+        {
+          "label": "D",
+          "text": "Segmental medullary arteries"
+        },
+        {
+          "label": "E",
+          "text": "Superior ophthalmic veins"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The superior sagittal sinus absorbs CSF through arachnoid granulations, so its thrombosis raises intracranial pressure.",
+        "whyCorrect": "The superior sagittal sinus runs along the superior attached margin of the falx cerebri, receives the superficial cerebral veins, and is a major site of CSF absorption through arachnoid granulations. Thrombosis impairs venous drainage and CSF absorption, raising intracranial pressure.",
+        "whyWrongByChoice": {
+          "B": "These drain the cavernous sinuses and are not a site of CSF absorption.",
+          "C": "These deep veins drain the thalamus and basal ganglia toward the great cerebral vein.",
+          "D": "These arteries reinforce the spinal arteries and have no role in CSF absorption.",
+          "E": "These carry orbital blood to the cavernous sinuses."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "superior sagittal sinus",
+        "CSF absorption",
+        "venous thrombosis"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-011",
+      "stem": "A 24-year-old man develops fever, headache, and swelling around the left eye several days after an untreated infection of the upper lip. Examination shows left proptosis, conjunctival edema, inability to move the left eye, and decreased sensation over the left forehead and cheek. Thrombosis of which venous sinus is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cavernous sinus"
+        },
+        {
+          "label": "B",
+          "text": "Sigmoid sinus"
+        },
+        {
+          "label": "C",
+          "text": "Straight sinus"
+        },
+        {
+          "label": "D",
+          "text": "Superior sagittal sinus"
+        },
+        {
+          "label": "E",
+          "text": "Transverse sinus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Cavernous sinus thrombosis presents with fever, headache, periorbital edema, chemosis, proptosis, ophthalmoplegia, and V1/V2 sensory loss.",
+        "whyCorrect": "Infections of the nose and upper lip can spread through the superior ophthalmic vein to the cavernous sinus. CN III, IV, and VI involvement causes ophthalmoplegia, V1 and V2 involvement reduces facial sensation, and obstructed orbital drainage causes proptosis and chemosis.",
+        "whyWrongByChoice": {
+          "B": "This sinus leads to the internal jugular vein and has no relationship to the nerves of eye movement.",
+          "C": "This sinus drains the deep cerebral veins; its thrombosis would not cause proptosis or ophthalmoplegia.",
+          "D": "Thrombosis here raises intracranial pressure and causes venous infarction, not orbital congestion with cranial nerve palsies.",
+          "E": "This sinus carries blood from the confluence to the sigmoid sinus and is remote from the orbit."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "cavernous sinus thrombosis",
+        "cranial nerves",
+        "danger triangle"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    },
+    {
+      "id": "nu16-012",
+      "stem": "A 64-year-old woman has a sudden unsteady gait and incoordination of the right limbs. MRI shows an acute infarct involving the lateral medulla and the inferior cerebellum. The occluded artery most likely arises from which vessel?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Basilar artery"
+        },
+        {
+          "label": "B",
+          "text": "Internal carotid artery"
+        },
+        {
+          "label": "C",
+          "text": "Posterior cerebral artery"
+        },
+        {
+          "label": "D",
+          "text": "Subclavian artery"
+        },
+        {
+          "label": "E",
+          "text": "Vertebral artery"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "PICA arises from the vertebral artery and supplies the inferior cerebellum and lateral medulla.",
+        "whyCorrect": "Infarction of the lateral medulla with the inferior cerebellum is the territory of the posterior inferior cerebellar artery, which arises from the vertebral artery. Cerebellar artery ischemia causes ataxia, often with brainstem findings.",
+        "whyWrongByChoice": {
+          "A": "Its cerebellar branches (AICA and SCA) supply the pons, midbrain, and anteroinferior or superior cerebellum.",
+          "B": "This vessel supplies the anterior circulation and gives no cerebellar branches.",
+          "C": "This vessel supplies the occipital lobe, inferomedial temporal lobe, thalamus, and midbrain.",
+          "D": "This vessel gives rise to the vertebral artery but not directly to a cerebellar artery."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "PICA",
+        "vertebral artery",
+        "cerebellar arteries"
+      ],
+      "topicId": "cerebrospinal-blood-supply",
+      "topicName": "Cerebrospinal Blood Supply",
+      "tier": "core"
+    }
+  ]
+}
