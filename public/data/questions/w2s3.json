@@ -1705,6 +1705,576 @@
       "hy": true
     },
     {
+      "id": "nu24-001",
+      "stem": "A 24-year-old man is brought to the emergency department after a fall and requires emergent endotracheal intubation. The team wants relaxation of the throat muscles within 1 minute, with return of spontaneous respiratory effort within about 10 minutes if the airway cannot be secured. Which of the following agents best meets these requirements?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atracurium"
+        },
+        {
+          "label": "B",
+          "text": "Cisatracurium"
+        },
+        {
+          "label": "C",
+          "text": "Pancuronium"
+        },
+        {
+          "label": "D",
+          "text": "Succinylcholine"
+        },
+        {
+          "label": "E",
+          "text": "Vecuronium"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The depolarizing agent is the fastest-on, shortest-lasting blocker and is the one usually chosen for intubation.",
+        "whyCorrect": "Succinylcholine acts within 30 to 60 seconds and its effect is gone in 5 to 10 minutes because plasma butyrylcholinesterase hydrolyzes it rapidly. That combination is why it is the agent most often used for endotracheal intubation: if the airway cannot be secured, the patient regains respiratory muscle function quickly.",
+        "whyWrongByChoice": {
+          "A": "Atracurium is a nondepolarizing agent used for surgical paralysis, with a slower onset and a 30- to 60-minute effect.",
+          "B": "Cisatracurium takes 2 to 4 minutes to work and lasts 30 to 60 minutes; it is the usual ICU infusion agent, not an intubating drug.",
+          "C": "Pancuronium is the longest-acting agent, with effects of 60 to 100 minutes or more.",
+          "E": "Vecuronium is a nondepolarizing agent used for surgical and ICU paralysis, with a duration far too long for this purpose."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "intubation",
+        "succinylcholine",
+        "pharmacokinetics"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-002",
+      "stem": "A 62-year-old woman undergoing abdominal surgery is given vecuronium to keep her still. At the motor end plate, which of the following best describes how this drug produces flaccid paralysis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blockade of voltage-gated calcium channels on the nerve terminal"
+        },
+        {
+          "label": "B",
+          "text": "Competitive antagonism at nicotinic receptors on the motor end plate"
+        },
+        {
+          "label": "C",
+          "text": "Inhibition of calcium release from the sarcoplasmic reticulum"
+        },
+        {
+          "label": "D",
+          "text": "Irreversible inhibition of the enzyme that degrades acetylcholine"
+        },
+        {
+          "label": "E",
+          "text": "Sustained agonist activation of receptors on the motor end plate"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Nondepolarizing blockers occupy the Nm receptor without activating it, so the end-plate potential never reaches threshold.",
+        "whyCorrect": "Vecuronium is a nondepolarizing agent. It binds the nicotinic (Nm) receptor on the motor end plate without opening the channel, either preventing the conformational change or physically obstructing the pore. As more receptors are occupied, the end-plate potential stays below threshold, no muscle action potential fires, calcium is not released, and flaccid paralysis results.",
+        "whyWrongByChoice": {
+          "A": "These drugs act on the muscle side of the junction, not on presynaptic calcium entry; aminoglycosides are the agents that reduce transmitter release.",
+          "C": "Calcium release fails only as a downstream consequence of the missing action potential, not through a direct action on the sarcoplasmic reticulum.",
+          "D": "Blocking that enzyme would raise acetylcholine levels and oppose the blockade; it is the basis of reversal, not of the block.",
+          "E": "Sustained activation describes the depolarizing agent succinylcholine, which is a receptor agonist rather than an antagonist."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "nondepolarizing",
+        "mechanism",
+        "Nm receptor"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-003",
+      "stem": "A 45-year-old man receives succinylcholine before a brief procedure. Which of the following laboratory changes is most likely shortly after the drug is given?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreased serum bicarbonate"
+        },
+        {
+          "label": "B",
+          "text": "Decreased serum calcium"
+        },
+        {
+          "label": "C",
+          "text": "Decreased serum magnesium"
+        },
+        {
+          "label": "D",
+          "text": "Increased serum potassium"
+        },
+        {
+          "label": "E",
+          "text": "Increased serum sodium"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Widespread muscle depolarization drives potassium out of myocytes, raising the serum level by roughly 0.5 mEq/L.",
+        "whyCorrect": "Succinylcholine depolarizes muscle cells throughout the body rather than acting only locally. As sodium moves into the cells, potassium leaks out into the circulation, and on this scale the serum concentration rises about 0.5 mEq/L. For that reason the drug should not be used in a patient who is already hyperkalemic.",
+        "whyWrongByChoice": {
+          "A": "Bicarbonate is not among the described effects; the characteristic electrolyte change is in potassium.",
+          "B": "The lecture describes no effect of neuromuscular blockers on serum calcium; calcium changes occur inside the muscle cell.",
+          "C": "Magnesium is not altered by these agents in the lecture's account of their adverse effects.",
+          "E": "Sodium moves into myocytes rather than accumulating in serum, and the shift is far too small to change the measured value."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "succinylcholine",
+        "hyperkalemia",
+        "adverse effects"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-004",
+      "stem": "At the end of a 3-hour operation, a patient paralyzed with cisatracurium still has no respiratory effort. The anesthesiologist wants to restore neuromuscular transmission before extubation. Administration of which of the following is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atropine"
+        },
+        {
+          "label": "B",
+          "text": "Dantrolene"
+        },
+        {
+          "label": "C",
+          "text": "Neostigmine"
+        },
+        {
+          "label": "D",
+          "text": "Pancuronium"
+        },
+        {
+          "label": "E",
+          "text": "Pyridoxine"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Because the blockade is competitive, raising junctional acetylcholine with an acetylcholinesterase inhibitor reverses it.",
+        "whyCorrect": "Nondepolarizing blockade is competitive, so increasing the amount of acetylcholine at the junction can overcome it. Neostigmine is an indirect-acting acetylcholinesterase inhibitor; by preventing breakdown of acetylcholine it lets the transmitter outcompete the drug for the Nm receptor and restores the end-plate potential.",
+        "whyWrongByChoice": {
+          "A": "Atropine blocks muscarinic receptors and does nothing to restore transmission at the skeletal muscle end plate.",
+          "B": "Dantrolene treats malignant hyperthermia, a succinylcholine-related emergency, and does not reverse a competitive block.",
+          "D": "Pancuronium is itself a nondepolarizing blocker and would deepen, not reverse, the paralysis.",
+          "E": "Pyridoxine has no role at the neuromuscular junction in this setting."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "reversal",
+        "neostigmine",
+        "nondepolarizing"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-005",
+      "stem": "An anesthesiologist plans an operation in which the paralytic may need to be reversed by a drug that binds and encapsulates the blocking molecule itself rather than raising transmitter levels. For which of the following agents is this reversal strategy available?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atracurium"
+        },
+        {
+          "label": "B",
+          "text": "Cisatracurium"
+        },
+        {
+          "label": "C",
+          "text": "Mivacurium"
+        },
+        {
+          "label": "D",
+          "text": "Rocuronium"
+        },
+        {
+          "label": "E",
+          "text": "Succinylcholine"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Sugammadex reverses rocuronium and vecuronium by binding the blocker, not by increasing acetylcholine.",
+        "whyCorrect": "Most nondepolarizing blockade is reversed indirectly with an acetylcholinesterase inhibitor such as neostigmine. Rocuronium and vecuronium are the exception: sugammadex binds the blocking agent itself and removes it from the junction, so the drug described in the stem can be used for rocuronium.",
+        "whyWrongByChoice": {
+          "A": "Atracurium is cleared mainly by Hofmann elimination and is reversed pharmacologically with an acetylcholinesterase inhibitor.",
+          "B": "Cisatracurium is not a target of this encapsulating agent; it is reversed with an acetylcholinesterase inhibitor or allowed to degrade.",
+          "C": "Mivacurium blockade is reversed by raising acetylcholine, not by binding the drug molecule.",
+          "E": "Succinylcholine blockade cannot be reversed this way, and an acetylcholinesterase inhibitor would prolong rather than shorten it."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "sugammadex",
+        "reversal",
+        "rocuronium"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
+      "id": "nu24-006",
+      "stem": "A 68-year-old man with end-stage kidney disease on dialysis requires several hours of surgical paralysis. The anesthesiologist chooses an agent whose clearance does not depend on kidney or liver function. Which of the following properties explains that choice?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Biliary excretion of the unchanged drug"
+        },
+        {
+          "label": "B",
+          "text": "Conjugation by hepatic glucuronosyltransferase"
+        },
+        {
+          "label": "C",
+          "text": "Glomerular filtration of the parent compound"
+        },
+        {
+          "label": "D",
+          "text": "Sequestration in adipose tissue with slow release"
+        },
+        {
+          "label": "E",
+          "text": "Spontaneous nonenzymatic degradation in plasma"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Cisatracurium undergoes Hofmann elimination, a spontaneous nonenzymatic breakdown independent of any organ.",
+        "whyCorrect": "Hofmann elimination is spontaneous, nonenzymatic breakdown of the drug in the circulation. Because it requires neither renal nor hepatic function, cisatracurium (and atracurium) are the safest choices in kidney or liver failure, and cisatracurium is the most popular ICU agent.",
+        "whyWrongByChoice": {
+          "A": "Rocuronium is handled primarily by hepatic and biliary routes, which makes it organ-dependent.",
+          "B": "Hepatic enzymatic modification is not the main route of removal for either class of neuromuscular blocker.",
+          "C": "Renal elimination is the pathway for pancuronium, exactly what should be avoided in this patient.",
+          "D": "These drugs are highly ionized and water soluble, so they stay in extracellular fluid rather than accumulating in fat."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cisatracurium",
+        "Hofmann elimination",
+        "renal failure"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-007",
+      "stem": "Immediately after an intravenous induction drug is given, a patient shows brief visible twitching of the chest and limb muscles, followed within a minute by complete flaccid paralysis. Which of the following best explains why the muscle cannot respond to further stimulation at this point?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acetylcholine stores in the nerve terminal have been exhausted"
+        },
+        {
+          "label": "B",
+          "text": "Persistent depolarization keeps voltage-gated sodium channels inactivated"
+        },
+        {
+          "label": "C",
+          "text": "The motor end plate has repolarized and its receptors are desensitized"
+        },
+        {
+          "label": "D",
+          "text": "The sarcoplasmic reticulum can no longer sequester calcium"
+        },
+        {
+          "label": "E",
+          "text": "Transmitter release is blocked at the presynaptic membrane"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "In Phase I block, the end plate stays depolarized so nearby sodium channels cannot reset to fire another action potential.",
+        "whyCorrect": "The fasciculations mark succinylcholine's initial agonist action at Nm receptors. Because the membrane remains depolarized, neighboring voltage-gated sodium channels stay in an inactivated state and cannot reset, so no further action potential can be generated and flaccid paralysis follows.",
+        "whyWrongByChoice": {
+          "A": "Transmitter depletion is the principle behind train-of-four fade, not the cause of the initial depolarizing block.",
+          "C": "Repolarization with receptor desensitization describes Phase II, which requires prolonged or repeated exposure.",
+          "D": "Calcium handling by the sarcoplasmic reticulum is normal; the problem is that no action potential arrives to trigger release.",
+          "E": "Reduced presynaptic release is how aminoglycosides potentiate blockade; the depolarizing agent acts on the muscle receptor."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "phase I block",
+        "fasciculations",
+        "succinylcholine"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "nu24-008",
+      "stem": "A 19-year-old man with a family history of an adverse anesthetic reaction develops a rapidly rising temperature and generalized muscle rigidity shortly after induction with a volatile inhaled anesthetic and a paralytic. Which of the following agents most likely triggered this reaction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cisatracurium"
+        },
+        {
+          "label": "B",
+          "text": "Mivacurium"
+        },
+        {
+          "label": "C",
+          "text": "Pancuronium"
+        },
+        {
+          "label": "D",
+          "text": "Rocuronium"
+        },
+        {
+          "label": "E",
+          "text": "Succinylcholine"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Malignant hyperthermia is triggered in susceptible patients by the depolarizing agent, especially with volatile anesthetics.",
+        "whyCorrect": "In genetically susceptible individuals, succinylcholine can trigger malignant hyperthermia, particularly when it is combined with volatile inhaled anesthetics. The depolarizing agent is also associated with hyperthermia and muscle pain among its other adverse effects.",
+        "whyWrongByChoice": {
+          "A": "Cisatracurium is a nondepolarizing agent whose adverse effects are generally limited to flushing and hypotension.",
+          "B": "Mivacurium is nondepolarizing and is not described as a trigger for this reaction.",
+          "C": "Pancuronium's characteristic adverse effects are tachycardia and increased blood pressure from vagolytic action.",
+          "D": "Rocuronium is notable for anaphylaxis risk rather than for triggering this hypermetabolic reaction."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "malignant hyperthermia",
+        "succinylcholine",
+        "adverse effects"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
+      "id": "nu24-009",
+      "stem": "During a long operation, a patient given a long-acting paralytic develops a heart rate of 118/min and a rise in blood pressure, with no other cause identified. Which of the following agents most likely produced these findings, and by what action?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cisatracurium, through histamine release"
+        },
+        {
+          "label": "B",
+          "text": "Pancuronium, through vagolytic effects"
+        },
+        {
+          "label": "C",
+          "text": "Rocuronium, through beta-adrenergic stimulation"
+        },
+        {
+          "label": "D",
+          "text": "Succinylcholine, through cholinergic receptor activation"
+        },
+        {
+          "label": "E",
+          "text": "Vecuronium, through autonomic ganglion blockade"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Pancuronium is the nondepolarizing agent that raises heart rate and blood pressure, via vagolytic action.",
+        "whyCorrect": "Nondepolarizing agents generally cause minimal cardiovascular effects, with flushing and hypotension from histamine release and autonomic blockade. Pancuronium is the exception: it causes tachycardia and increased blood pressure largely because of vagolytic effects, and it is also the longest-acting agent.",
+        "whyWrongByChoice": {
+          "A": "Histamine release from a nondepolarizing agent causes flushing and hypotension, not hypertension with tachycardia.",
+          "C": "Rocuronium has no described adrenergic stimulant action; its notable risk is anaphylaxis.",
+          "D": "The cholinergic actions of succinylcholine produce bradycardia, especially with repeated doses.",
+          "E": "Autonomic blockade lowers blood pressure rather than raising it, and vecuronium is not singled out for cardiovascular effects."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "pancuronium",
+        "vagolytic",
+        "adverse effects"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
+      "id": "nu24-010",
+      "stem": "Before extubating a patient who received a nondepolarizing paralytic, an anesthesiologist applies four stimuli 0.5 seconds apart to the ulnar nerve and records contraction of the adductor pollicis. Which of the following results best indicates that the patient has recovered adequately?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A ratio of the fourth to the first twitch amplitude of 0.5"
+        },
+        {
+          "label": "B",
+          "text": "A ratio of the fourth to the first twitch amplitude of 0.9"
+        },
+        {
+          "label": "C",
+          "text": "Absence of any twitch response to the four stimuli"
+        },
+        {
+          "label": "D",
+          "text": "Progressive fade, with the fourth twitch half the first"
+        },
+        {
+          "label": "E",
+          "text": "Sustained fasciculations throughout the stimulus train"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A train-of-four ratio of at least 0.9 is the recommended threshold before extubation.",
+        "whyCorrect": "Train-of-four stimulation delivers four stimuli every 0.5 seconds, most often over the ulnar nerve with the response measured in the adductor pollicis. The train-of-four ratio is the amplitude of the fourth twitch divided by that of the first, and a ratio of 0.9 is recommended before extubation.",
+        "whyWrongByChoice": {
+          "A": "A ratio of 0.5 means significant fade persists and the patient is not ready for extubation.",
+          "C": "No twitch response indicates deep blockade, the opposite of recovery.",
+          "D": "Fade of successive twitches reflects residual blockade; a halved fourth twitch is well short of the threshold.",
+          "E": "Fasciculations belong to the initial phase of depolarizing blockade and are not a recovery measure."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "train-of-four",
+        "monitoring",
+        "extubation"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
+      "id": "nu24-011",
+      "stem": "A 56-year-old man with head trauma has been paralyzed with vecuronium for ventilator management. On morning rounds his eyes are open and he appears frightened, with tears and a rising heart rate, but he makes no movement. Which of the following is the most appropriate immediate action?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Add an aminoglycoside to deepen the neuromuscular blockade"
+        },
+        {
+          "label": "B",
+          "text": "Comfort him and immediately increase his sedation"
+        },
+        {
+          "label": "C",
+          "text": "Give an acetylcholinesterase inhibitor to reverse the blockade"
+        },
+        {
+          "label": "D",
+          "text": "Perform train-of-four testing before taking any other step"
+        },
+        {
+          "label": "E",
+          "text": "Switch the paralytic to an agent cleared independently of organs"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A paralyzed patient must stay fully sedated; awareness of paralysis is distressing and failing to sedate is an error.",
+        "whyCorrect": "Patients paralyzed with these agents should remain fully sedated until the drug can be discontinued, because the sensation of paralysis is unnatural and frightening. This patient is aware while paralyzed, so he should be comforted and re-sedated at once; failure to increase sedation as he emerged from his head trauma amounts to a medical error.",
+        "whyWrongByChoice": {
+          "A": "Deepening paralysis without sedation would leave him aware and still paralyzed, worsening the situation.",
+          "C": "He still needs the ventilator and the blockade that allows it; reversal does not address the immediate problem of awareness.",
+          "D": "Monitoring depth of blockade does not relieve his distress, which requires sedation now.",
+          "E": "Changing the blocking agent does nothing for awareness, since none of these drugs provides sedation."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "ICU",
+        "sedation",
+        "case connection"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
+      "id": "nu24-012",
+      "stem": "An ICU patient recovering from surgery is weaned off a nondepolarizing paralytic but remains profoundly weak and cannot be extubated. He has been receiving gentamicin for a gram-negative infection. Which of the following mechanisms best explains the prolonged weakness?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Displacement of the paralytic from plasma protein binding sites"
+        },
+        {
+          "label": "B",
+          "text": "Increased affinity of the paralytic for muscarinic receptors"
+        },
+        {
+          "label": "C",
+          "text": "Inhibition of plasma butyrylcholinesterase activity"
+        },
+        {
+          "label": "D",
+          "text": "Reduced acetylcholine release from the nerve terminal"
+        },
+        {
+          "label": "E",
+          "text": "Slowing of spontaneous drug degradation in the plasma"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Aminoglycosides potentiate neuromuscular blockade by decreasing presynaptic acetylcholine release.",
+        "whyCorrect": "Aminoglycosides such as gentamicin and tobramycin reduce acetylcholine release from presynaptic nerve terminals, which decreases neuromuscular transmission and adds to the blockade already present. The interaction can produce prolonged muscle weakness or even respiratory paralysis.",
+        "whyWrongByChoice": {
+          "A": "These drugs are highly ionized and distribute in extracellular fluid; protein-binding displacement is not the described interaction.",
+          "B": "Neuromuscular blockers act at nicotinic receptors on skeletal muscle, and no change in muscarinic affinity is described.",
+          "C": "That enzyme hydrolyzes succinylcholine; the patient received a nondepolarizing agent, and aminoglycosides act presynaptically.",
+          "E": "Hofmann elimination is spontaneous and nonenzymatic, so it is not slowed by an antibiotic."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "drug interaction",
+        "aminoglycoside",
+        "prolonged blockade"
+      ],
+      "topicId": "neuromuscular-blocking-agents-nmbas",
+      "topicName": "Neuromuscular Blocking Agents (NMBAs)",
+      "tier": "core"
+    },
+    {
       "id": "nu25-001",
       "stem": "A 27-year-old man is brought to the emergency department after being stabbed in the back just to the left of the midline at the T8 level. MRI shows an injury confined to the left half of the spinal cord. Which of the following findings is most likely on examination?",
       "choices": [

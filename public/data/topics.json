@@ -270,6 +270,16 @@
           "hyCoreCount": 5
         },
         {
+          "id": "neuromuscular-blocking-agents-nmbas",
+          "name": "Neuromuscular Blocking Agents (NMBAs)",
+          "sourceFile": "Neuro Brick 24",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        },
+        {
           "id": "spinal-cord-lesions",
           "name": "Spinal Cord Lesions",
           "sourceFile": "Neuro Brick 25",
@@ -285,5 +295,5 @@
       "weekSubtitle": "Spinal Cord Pathways, Pain, Autonomics & Nerve Drugs"
     }
   ],
-  "totalQuestions": 828
+  "totalQuestions": 864
 }
