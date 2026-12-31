@@ -1,0 +1,224 @@
+{
+ "course": "Neuro",
+ "whole": {
+  "file": "neuro.apkg",
+  "cards": 686,
+  "mb": 12.4
+ },
+ "weeks": [
+  {
+   "file": "neuro/week-1.apkg",
+   "cards": 299,
+   "mb": 6.9,
+   "week": 1,
+   "sessions": [
+    {
+     "file": "neuro/week-1-session-1.apkg",
+     "cards": 120,
+     "mb": 2.4,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "neuro/lecture-01.apkg",
+       "cards": 30,
+       "mb": 0.7,
+       "title": "Organizing the Nervous System"
+      },
+      {
+       "file": "neuro/lecture-02.apkg",
+       "cards": 30,
+       "mb": 0.6,
+       "title": "Development of the Nervous System"
+      },
+      {
+       "file": "neuro/lecture-03.apkg",
+       "cards": 30,
+       "mb": 0.8,
+       "title": "Congenital Disorders of the Central Nervous System"
+      },
+      {
+       "file": "neuro/lecture-04.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Cerebral Palsy (CP)"
+      }
+     ]
+    },
+    {
+     "file": "neuro/week-1-session-2.apkg",
+     "cards": 120,
+     "mb": 2.8,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "neuro/lecture-05.apkg",
+       "cards": 12,
+       "mb": 0.1,
+       "title": "Indirect-acting Sympathomimetics"
+      },
+      {
+       "file": "neuro/lecture-06.apkg",
+       "cards": 30,
+       "mb": 1.9,
+       "title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns"
+      },
+      {
+       "file": "neuro/lecture-07.apkg",
+       "cards": 23,
+       "mb": 0.4,
+       "title": "Myelin and Axonal Conduction"
+      },
+      {
+       "file": "neuro/lecture-08.apkg",
+       "cards": 25,
+       "mb": 0.3,
+       "title": "Neuronal Integration"
+      },
+      {
+       "file": "neuro/lecture-09.apkg",
+       "cards": 30,
+       "mb": 0.5,
+       "title": "Synaptic Transmission"
+      }
+     ]
+    },
+    {
+     "file": "neuro/week-1-session-3.apkg",
+     "cards": 59,
+     "mb": 1.8,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "neuro/lecture-10.apkg",
+       "cards": 29,
+       "mb": 0.9,
+       "title": "Cerebral Hemispheres: Structures and Functions"
+      },
+      {
+       "file": "neuro/lecture-11.apkg",
+       "cards": 30,
+       "mb": 1.0,
+       "title": "Introduction to Neuroimaging"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "neuro/week-2.apkg",
+   "cards": 387,
+   "mb": 5.5,
+   "week": 2,
+   "sessions": [
+    {
+     "file": "neuro/week-2-session-1.apkg",
+     "cards": 148,
+     "mb": 2.7,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "neuro/lecture-12.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Ascending Somatosensory Pathways"
+      },
+      {
+       "file": "neuro/lecture-13.apkg",
+       "cards": 30,
+       "mb": 0.5,
+       "title": "Descending Motor Pathways"
+      },
+      {
+       "file": "neuro/lecture-14.apkg",
+       "cards": 28,
+       "mb": 0.4,
+       "title": "Signs of Upper and Lower Motor Neuron Lesions"
+      },
+      {
+       "file": "neuro/lecture-15.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Spinal Reflexes"
+      },
+      {
+       "file": "neuro/lecture-16.apkg",
+       "cards": 30,
+       "mb": 1.3,
+       "title": "Cerebrospinal Blood Supply"
+      }
+     ]
+    },
+    {
+     "file": "neuro/week-2-session-2.apkg",
+     "cards": 110,
+     "mb": 1.1,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "neuro/lecture-17.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Functional Organization of the Autonomic Nervous System"
+      },
+      {
+       "file": "neuro/lecture-18.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Somatosensory Encoding and Perception"
+      },
+      {
+       "file": "neuro/lecture-19.apkg",
+       "cards": 23,
+       "mb": 0.1,
+       "title": "Nociception and Ascending Pain Transmission"
+      },
+      {
+       "file": "neuro/lecture-20.apkg",
+       "cards": 29,
+       "mb": 0.2,
+       "title": "Pain Modulation and Altered Pain Processing"
+      }
+     ]
+    },
+    {
+     "file": "neuro/week-2-session-3.apkg",
+     "cards": 129,
+     "mb": 1.9,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "neuro/lecture-21.apkg",
+       "cards": 30,
+       "mb": 0.6,
+       "title": "Peripheral Neuropathy"
+      },
+      {
+       "file": "neuro/lecture-22.apkg",
+       "cards": 25,
+       "mb": 0.2,
+       "title": "SSRI & SNRI Medications"
+      },
+      {
+       "file": "neuro/lecture-23.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Local Anesthetics"
+      },
+      {
+       "file": "neuro/lecture-24.apkg",
+       "cards": 14,
+       "mb": 0.1,
+       "title": "Neuromuscular Blocking Agents (NMBAs)"
+      },
+      {
+       "file": "neuro/lecture-25.apkg",
+       "cards": 30,
+       "mb": 1.2,
+       "title": "Spinal Cord Lesions"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
