@@ -47,6 +47,11 @@ export const SITE: SiteConfig = {
       "current": false
     },
     {
+      "label": "3D Anatomy",
+      "url": "https://zbenja168.github.io/anatomy-3d/?s=neuro",
+      "current": false
+    },
+    {
       "label": "Brick Buzz",
       "url": "https://zbenja168.github.io/BuzzCards/?c=neuro",
       "current": false
