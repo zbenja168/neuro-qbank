@@ -27,8 +27,8 @@ export const SITE: SiteConfig = {
   "onAccent": "#0f172a",
   "icon": "brain",
   "stripPrefixes": [
-    "Neuro",
-    "NEURO"
+    "NEURO",
+    "Neuro"
   ],
   "siblings": [
     {
@@ -37,13 +37,18 @@ export const SITE: SiteConfig = {
       "current": true
     },
     {
-      "label": "Games",
+      "label": "Study Games",
       "url": "https://zbenja168.github.io/neuro-dragndrop/",
       "current": false
     },
     {
       "label": "Diagram Labeler",
       "url": "https://zbenja168.github.io/neuro-labeler/",
+      "current": false
+    },
+    {
+      "label": "Brick Buzz",
+      "url": "https://zbenja168.github.io/BuzzCards/?c=neuro",
       "current": false
     }
   ]
